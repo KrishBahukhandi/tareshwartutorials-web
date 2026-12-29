@@ -48,7 +48,7 @@ jobs:
           origin = "http://127.0.0.1:8080"
           with urlopen(origin + "/sitemap.xml", timeout=10) as response:
               sitemap = ElementTree.fromstring(response.read())
-          urls = {element.text for element in sitemap.iter("{*}loc")}
+          urls = {element.text for element in sitemap.findall(".//{*}loc")}
           missing = {f"{origin}/notes/{note}" for note in range(6, 242)} - urls
           assert not missing, {"missing": len(missing), "first_sitemap_urls": sorted(urls)[:4]}
           for note, slug in [(58, "consumer-rights"), (212, "rebels-and-the-raj")]:
