@@ -26,8 +26,17 @@ jobs:
             --env DB_URL=pgsql://offline:offline@127.0.0.1:1/offline \
             --env PUBLIC_FILES_DISK=supabase \
             notes-release
-          curl --fail --silent --show-error --max-time 5 --retry 20 --retry-connrefused \
-            http://127.0.0.1:8080/up > /dev/null
+          for attempt in {1..40}; do
+            if curl --fail --silent --max-time 3 http://127.0.0.1:8080/up > /dev/null; then
+              exit 0
+            fi
+            if [ "$(docker inspect --format '{{.State.Running}}' notes-release)" != true ]; then
+              break
+            fi
+            sleep 1
+          done
+          echo "The application did not become healthy." >&2
+          exit 1
       - name: Check the catalog and a real PDF
         run: |
           python3 - <<'PY'
