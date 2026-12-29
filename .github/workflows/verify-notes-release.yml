@@ -1,0 +1,65 @@
+name: Verify notes release
+
+on:
+  push:
+    branches: [main, release/notes-only]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the production image
+        run: docker build --tag notes-release .
+      - name: Boot with bundled notes
+        run: |
+          docker run --detach --name notes-release --publish 127.0.0.1:8080:10000 \
+            --env APP_ENV=production \
+            --env "APP_KEY=base64:$(openssl rand -base64 32)" \
+            --env APP_URL=http://127.0.0.1:8080 \
+            --env DB_CONNECTION=pgsql \
+            --env DB_URL=pgsql://offline:offline@127.0.0.1:1/offline \
+            --env PUBLIC_FILES_DISK=supabase \
+            notes-release
+          curl --fail --silent --show-error --max-time 5 --retry 20 --retry-connrefused \
+            http://127.0.0.1:8080/up > /dev/null
+      - name: Check the catalog and a real PDF
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.error import HTTPError
+          from urllib.request import Request, urlopen
+          from xml.etree import ElementTree
+
+          origin = "http://127.0.0.1:8080"
+          with urlopen(origin + "/sitemap.xml", timeout=10) as response:
+              sitemap = ElementTree.fromstring(response.read())
+          urls = {element.text for element in sitemap.iter("{*}loc")}
+          assert {f"{origin}/notes/{note}" for note in range(6, 242)} <= urls
+          for note, slug in [(58, "consumer-rights"), (212, "rebels-and-the-raj")]:
+              with urlopen(f"{origin}/notes/{note}", timeout=10) as response:
+                  assert b"In this chapter" in response.read()
+              pdf = Path(f"resources/revision/{slug}.pdf").read_bytes()
+              download = f"{origin}/notes/{note}/download"
+              with urlopen(download, timeout=10) as response:
+                  assert response.headers.get_content_type() == "application/pdf"
+                  assert response.headers["Content-Disposition"].startswith("attachment")
+                  assert response.read() == pdf
+              preview = Request(download + "?preview=1", headers={"Range": "bytes=0-63"})
+              with urlopen(preview, timeout=10) as response:
+                  assert response.status == 206 and response.read() == pdf[:64]
+          try:
+              urlopen(origin + "/admin", timeout=10)
+          except HTTPError as error:
+              assert error.code == 404, error.code
+          else:
+              raise AssertionError("The public release exposed admin routes")
+          PY
+      - name: Show container logs on failure
+        if: failure()
+        run: docker logs notes-release

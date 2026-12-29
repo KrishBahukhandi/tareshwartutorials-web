@@ -2,6 +2,9 @@
 
 namespace App\Models;
 
+use App\Support\BundledChapters;
+use App\Support\NoteCatalog;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
@@ -75,41 +78,37 @@ class FreeResource extends Model
         return collect($groups)->flatten()->unique()->values()->all();
     }
 
-    /**
-     * Main subjects for PYQ browsing, per class — matches how CBSE actually
-     * sets board exam papers (e.g. Class 10 Social Science is one combined
-     * paper, unlike the chapter-notes taxonomy which splits it into 4).
-     *
-     * @return string[]
-     */
-    public static function pyqSubjectsForClass(string $class): array
+    protected static function booted(): void
     {
-        return match ($class) {
-            '10' => ['Mathematics', 'Science', 'Social Science', 'English', 'Hindi'],
-            default => static::subjectsForClass($class),
-        };
+        static::saved(fn () => NoteCatalog::forget());
+        static::deleted(fn () => NoteCatalog::forget());
     }
 
-    /**
-     * Subjects with chapter-wise assignment content, per class — currently
-     * limited to NCERT Exemplar Problems, which only cover Maths/Science
-     * subjects (no official equivalent exists for Social Science, languages, etc).
-     *
-     * @return string[]
-     */
-    public static function assignmentSubjectsForClass(string $class): array
+    public function scopeNotes(Builder $query): Builder
     {
-        return match ($class) {
-            '10' => ['Mathematics', 'Science'],
-            '12' => ['Mathematics', 'Physics', 'Chemistry', 'Biology'],
-            default => [],
-        };
+        return $query->where('type', 'note');
     }
 
-    /** Scope: published only. */
-    public function scopePublished($query)
+    public function scopePublishedNotes(Builder $query): Builder
     {
-        return $query->where('is_published', true);
+        return $query->notes()->where('is_published', true);
+    }
+
+    public function isPublishedNote(): bool
+    {
+        return $this->type === 'note' && $this->is_published;
+    }
+
+    public function displayTitle(): string
+    {
+        return preg_replace('/\s*\(Class '.preg_quote($this->class_level, '/').'\)$/i', '', $this->title);
+    }
+
+    public function chapterSlug(): ?string
+    {
+        return BundledChapters::matches($this)
+            ? (BundledChapters::catalog()[$this->getKey()]['slug'] ?? null)
+            : null;
     }
 
     /** Human-readable class label. */

@@ -2,23 +2,15 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Batch;
 use App\Models\FreeResource;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
 
 class SearchController extends Controller
 {
-    /** Words that describe a content type rather than a subject to search for. */
-    private const CATEGORY_WORDS = [
-        'note' => 'notes', 'notes' => 'notes',
-        'pyq' => 'pyqs', 'pyqs' => 'pyqs', 'question' => 'pyqs', 'questions' => 'pyqs', 'previous' => 'pyqs',
-        'assignment' => 'assignments', 'assignments' => 'assignments',
-        'batch' => 'batches', 'batches' => 'batches', 'course' => 'batches', 'courses' => 'batches',
-    ];
-
     /** Generic filler words that carry no search value on their own. */
-    private const STOPWORDS = ['class', 'grade', 'standard', 'for', 'the', 'of', 'in', 'and', 'a', 'to', 'year'];
+    private const STOPWORDS = ['class', 'grade', 'standard', 'for', 'the', 'of', 'in', 'and', 'a', 'to', 'year', 'note', 'notes', 'pdf', 'ncert', 'cbse'];
 
     /** Common informal subject abbreviations mapped to how the subject is actually stored. */
     private const SUBJECT_SYNONYMS = [
@@ -38,110 +30,44 @@ class SearchController extends Controller
 
     public function index(Request $request): View
     {
-        $query = trim((string) $request->query('search'));
+        $query = $request->query('search', '');
+        abort_unless(is_string($query) && mb_strlen($query) <= 120, 400);
+        $query = trim($query);
 
-        $batches = collect();
-        $totalBatches = 0;
-        $notes = collect();
-        $pyqs = collect();
-        $assignments = collect();
+        $results = FreeResource::publishedNotes()->select(['id', 'title', 'subject', 'class_level', 'chapter']);
+        // Keep chapter numbers (including 10–12) distinct from the class filter.
+        $text = preg_replace('/\b(?:chapter|ch)\.?\s*(\d+)\b/iu', 'chapter$1', mb_strtolower($query));
+        $words = preg_split('/[^\p{L}\p{M}\p{N}]+/u', $text, -1, PREG_SPLIT_NO_EMPTY);
 
-        if (mb_strlen($query) >= 2) {
-            [$classLevel, $types, $freeText] = $this->parseQuery($query);
-
-            if (in_array('batches', $types, true)) {
-                $batchQuery = Batch::active()->with(['teachers', 'subjects']);
-
-                if ($classLevel) {
-                    $batchQuery->where('grade', 'Class '.$classLevel);
-                }
-
-                if ($freeText !== '') {
-                    $batchQuery->where(function ($q) use ($freeText): void {
-                        $q->whereLike('name', '%'.$freeText.'%')
-                            ->orWhereHas('subjects', fn ($sq) => $sq->whereLike('name', '%'.$freeText.'%'));
-                    });
-                }
-
-                $totalBatches = (clone $batchQuery)->count();
-                $batches = $batchQuery->orderBy('created_at', 'desc')->take(4)->get();
-            }
-
-            $resourceQuery = FreeResource::published();
-
-            if ($classLevel) {
-                $resourceQuery->where('class_level', $classLevel);
-            }
-
-            if ($freeText !== '') {
-                $resourceQuery->where(function ($q) use ($freeText): void {
-                    $q->whereLike('title', '%'.$freeText.'%')
-                        ->orWhereLike('subject', '%'.$freeText.'%')
-                        ->orWhereLike('chapter', '%'.$freeText.'%')
-                        ->orWhereLike('description', '%'.$freeText.'%');
-                });
-            }
-
-            if (in_array('notes', $types, true)) {
-                $notes = (clone $resourceQuery)->where('type', 'note')->orderBy('subject')->take(8)->get();
-            }
-
-            if (in_array('pyqs', $types, true)) {
-                $pyqs = (clone $resourceQuery)->where('type', 'pyq')->orderBy('subject')->orderByDesc('year')->take(8)->get();
-            }
-
-            if (in_array('assignments', $types, true)) {
-                $assignments = (clone $resourceQuery)->where('type', 'assignment')->orderBy('subject')->take(8)->get();
-            }
-        }
-
-        $hasResults = $totalBatches > 0 || $notes->isNotEmpty() || $pyqs->isNotEmpty() || $assignments->isNotEmpty();
-
-        return view('public.search', compact('query', 'batches', 'totalBatches', 'notes', 'pyqs', 'assignments', 'hasResults'));
-    }
-
-    /**
-     * Break a natural-language query like "class 10 maths notes" into a class
-     * level filter, the content types being asked for, and the remaining free
-     * text to match against subject/title fields.
-     *
-     * @return array{0: ?string, 1: string[], 2: string}
-     */
-    private function parseQuery(string $query): array
-    {
-        $words = preg_split('/\s+/', mb_strtolower($query), -1, PREG_SPLIT_NO_EMPTY);
-
-        $classLevel = null;
-        $types = [];
-        $freeTextWords = [];
-
-        foreach ($words as $word) {
-            $word = trim($word, '.,!?');
-
-            if (preg_match('/^(10|11|12)(th)?$/', $word, $matches)) {
-                $classLevel = $matches[1];
-
-                continue;
-            }
-
-            if (isset(self::CATEGORY_WORDS[$word])) {
-                $types[] = self::CATEGORY_WORDS[$word];
-
-                continue;
-            }
-
+        foreach (array_unique($words) as $word) {
             if (in_array($word, self::STOPWORDS, true)) {
                 continue;
             }
 
-            $freeTextWords[] = self::SUBJECT_SYNONYMS[$word] ?? $word;
+            if (preg_match('/^(?:class)?(10|11|12)(th)?$/', $word, $match)) {
+                $results->where('class_level', $match[1]);
+
+                continue;
+            }
+
+            if (preg_match('/^chapter(\d+)$/', $word, $match)) {
+                $results->whereIn('chapter', [$match[1], 'Chapter '.$match[1], 'Ch '.$match[1]]);
+
+                continue;
+            }
+
+            $pattern = '%'.(self::SUBJECT_SYNONYMS[$word] ?? $word).'%';
+            $results->where(function (Builder $filter) use ($pattern): void {
+                $filter->whereLike('title', $pattern)
+                    ->orWhereLike('subject', $pattern)
+                    ->orWhereLike('chapter', $pattern)
+                    ->orWhereLike('description', $pattern);
+            });
         }
 
-        // No explicit category mentioned — search every category.
-        if (empty($types)) {
-            $types = ['notes', 'pyqs', 'assignments', 'batches'];
-        }
+        $notes = $results->orderBy('class_level')->orderBy('subject')->orderBy('id')
+            ->paginate(20)->appends(['search' => $query]);
 
-        return [$classLevel, array_unique($types), implode(' ', $freeTextWords)];
+        return view('public.search', compact('query', 'notes'));
     }
 }

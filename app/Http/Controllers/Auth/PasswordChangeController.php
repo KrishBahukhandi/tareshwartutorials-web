@@ -26,11 +26,6 @@ class PasswordChangeController extends Controller
         $user->must_change_password = false;
         $user->save();
 
-        return match ($user->role) {
-            'admin' => redirect()->route('admin.dashboard'),
-            'teacher' => redirect()->route('teacher.dashboard'),
-            'student' => redirect()->route('student.dashboard'),
-            default => redirect('/'),
-        };
+        return redirect()->route('admin.dashboard');
     }
 }

@@ -20,10 +20,8 @@ return [
     | Public Files Disk
     |--------------------------------------------------------------------------
     |
-    | The disk used for user-facing files (resource PDFs, profile photos,
-    | batch notes, branding). Local development uses the "public" disk;
-    | production points this at "supabase" since the app host's filesystem
-    | is wiped on every deploy.
+    | The disk used for uploaded files. PDFs in the bundled notes catalog
+    | are served directly from the release and do not use this disk.
     |
     */
 

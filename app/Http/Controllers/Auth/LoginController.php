@@ -12,8 +12,8 @@ class LoginController extends Controller
 {
     public function showForm(): View|RedirectResponse
     {
-        if (Auth::check()) {
-            return $this->redirectByRole();
+        if (Auth::user()?->isAdmin() && Auth::user()->is_active) {
+            return redirect()->route('admin.dashboard');
         }
 
         return view('auth.login');
@@ -26,22 +26,14 @@ class LoginController extends Controller
             'password' => ['required'],
         ]);
 
-        if (Auth::attempt($credentials, $request->boolean('remember'))) {
-            if (! Auth::user()->is_active) {
-                Auth::logout();
-
-                return back()->withErrors([
-                    'email' => 'Your account has been disabled. Please contact the administrator.',
-                ])->onlyInput('email');
-            }
-
+        if (Auth::attempt([...$credentials, 'role' => 'admin', 'is_active' => true], $request->boolean('remember'))) {
             $request->session()->regenerate();
 
             if (Auth::user()->must_change_password) {
                 return redirect()->route('password.change');
             }
 
-            return $this->redirectByRole();
+            return redirect()->route('admin.dashboard');
         }
 
         return back()->withErrors([
@@ -56,15 +48,5 @@ class LoginController extends Controller
         $request->session()->regenerateToken();
 
         return redirect()->route('login');
-    }
-
-    private function redirectByRole(): RedirectResponse
-    {
-        return match (Auth::user()->role) {
-            'admin' => redirect()->route('admin.dashboard'),
-            'teacher' => redirect()->route('teacher.dashboard'),
-            'student' => redirect()->route('student.dashboard'),
-            default => redirect('/'),
-        };
     }
 }

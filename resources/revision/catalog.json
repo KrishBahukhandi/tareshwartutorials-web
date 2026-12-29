@@ -1,0 +1,2229 @@
+{
+    "6": {
+        "title": "Chemical Reactions and Equations",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 1",
+        "file_path": "notes/chemical_reactions_and_equations_class10.pdf",
+        "slug": "chemical-reactions-and-equations-class-10",
+        "description": "Class 10 notes on balancing chemical equations, recognising reaction types, explaining redox and preventing corrosion and rancidity."
+    },
+    "7": {
+        "title": "Acids, Bases and Salts",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 2",
+        "file_path": "notes/acids_bases_and_salts_class10.pdf",
+        "slug": "acids-bases-and-salts-class-10",
+        "description": "Class 10 notes on indicators, acid and base reactions, the pH scale and common salts, with balanced equations and worked questions."
+    },
+    "8": {
+        "title": "Metals and Non-metals",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 3",
+        "file_path": "notes/metals_and_non-metals_class10.pdf",
+        "slug": "metals-and-non-metals-class-10",
+        "description": "Class 10 notes on properties of metals and non-metals, the reactivity series, ionic bonding, metal extraction and corrosion."
+    },
+    "9": {
+        "title": "Carbon and its Compounds",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 4",
+        "file_path": "notes/carbon_and_its_compounds_class10.pdf",
+        "slug": "carbon-and-its-compounds-class-10",
+        "description": "Class 10 notes on carbon bonding, hydrocarbons and functional groups, ethanol and ethanoic acid, and how soaps and detergents clean."
+    },
+    "10": {
+        "title": "Life Processes",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 5",
+        "file_path": "notes/life_processes_class10.pdf",
+        "slug": "life-processes-class-10",
+        "description": "Class 10 notes on nutrition, respiration, transport and excretion in plants and humans, with pathways and practice answers."
+    },
+    "11": {
+        "title": "Control and Coordination",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 6",
+        "file_path": "notes/control_and_coordination_class10.pdf",
+        "slug": "control-and-coordination-class-10",
+        "description": "Class 10 notes on neurons, reflexes, the brain, hormones, and plant responses, with worked pathways and practice questions."
+    },
+    "12": {
+        "title": "How do Organisms Reproduce?",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 7",
+        "file_path": "notes/how_do_organisms_reproduce_class10.pdf",
+        "slug": "how-do-organisms-reproduce-class-10",
+        "description": "Class 10 notes on reproduction, variation, flower structure and fertilisation, and the human reproductive system, with practice answers."
+    },
+    "13": {
+        "title": "Heredity",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 8",
+        "file_path": "notes/heredity_class10.pdf",
+        "slug": "heredity-class-10",
+        "description": "Class 10 heredity notes on genes, alleles, Mendelian crosses, inherited and acquired traits, and chromosomal sex determination."
+    },
+    "14": {
+        "title": "Light – Reflection and Refraction",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 9",
+        "file_path": "notes/light___reflection_and_refraction_class10.pdf",
+        "slug": "light-reflection-and-refraction-class-10",
+        "description": "Class 10 notes on spherical mirrors, refraction, lenses, ray diagrams, sign conventions and worked optics calculations."
+    },
+    "15": {
+        "title": "The Human Eye and the Colourful World",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 10",
+        "file_path": "notes/the_human_eye_and_the_colourful_world_class10.pdf",
+        "slug": "the-human-eye-and-the-colourful-world-class-10",
+        "description": "Class 10 notes on accommodation and defects of vision, prism dispersion, rainbows, atmospheric refraction and scattering."
+    },
+    "16": {
+        "title": "Electricity",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 11",
+        "file_path": "notes/electricity_class10.pdf",
+        "slug": "electricity-class-10",
+        "description": "Class 10 electricity notes on current, voltage, Ohm’s law, resistance networks, the heating effect, power and energy, with solved calculations."
+    },
+    "17": {
+        "title": "Magnetic Effects of Electric Current",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 12",
+        "file_path": "notes/magnetic_effects_of_electric_current_class10.pdf",
+        "slug": "magnetic-effects-of-electric-current-class-10",
+        "description": "Class 10 notes on magnetic fields, current-carrying wires and solenoids, motor action, electromagnetic induction and domestic circuits."
+    },
+    "18": {
+        "title": "Our Environment",
+        "class_level": "10",
+        "subject": "Science",
+        "chapter": "Chapter 13",
+        "file_path": "notes/our_environment_class10.pdf",
+        "slug": "our-environment-class-10",
+        "description": "Class 10 environment notes on ecosystems, food webs, energy transfer, biomagnification, ozone and responsible waste management."
+    },
+    "19": {
+        "title": "Real Numbers",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/real_numbers_class10.pdf",
+        "slug": "real-numbers-class-10",
+        "description": "Real Numbers notes on prime factorisation, HCF and LCM, and proofs of irrationality."
+    },
+    "20": {
+        "title": "Polynomials",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/polynomials_class10.pdf",
+        "slug": "polynomials-class-10",
+        "description": "Polynomials notes on zeros, graphs, factorisation, and the relationship between quadratic zeros and coefficients."
+    },
+    "21": {
+        "title": "Pair of Linear Equations in Two Variables",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/pair_of_linear_equations_in_two_variables_class10.pdf",
+        "slug": "pair-of-linear-equations-in-two-variables-class-10",
+        "description": "Linear equations notes on graphical solutions, consistency, substitution, elimination, and word problems."
+    },
+    "22": {
+        "title": "Quadratic Equations",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/quadratic_equations_class10.pdf",
+        "slug": "quadratic-equations-class-10",
+        "description": "Quadratic equations notes on standard form, factorisation, the quadratic formula, the discriminant, and applications."
+    },
+    "23": {
+        "title": "Arithmetic Progressions",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/arithmetic_progressions_class10.pdf",
+        "slug": "arithmetic-progressions-class-10",
+        "description": "Arithmetic progressions notes on common difference, nth term, sums, and practical problems."
+    },
+    "24": {
+        "title": "Triangles",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/triangles_class10.pdf",
+        "slug": "triangles-class-10",
+        "description": "Triangle similarity notes covering the Basic Proportionality Theorem, its converse, AA, SSS and SAS."
+    },
+    "25": {
+        "title": "Coordinate Geometry",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/coordinate_geometry_class10.pdf",
+        "slug": "coordinate-geometry-class-10",
+        "description": "Coordinate geometry notes on distance, internal division, midpoint, and checking geometric properties."
+    },
+    "26": {
+        "title": "Introduction to Trigonometry",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 8",
+        "file_path": "notes/introduction_to_trigonometry_class10.pdf",
+        "slug": "introduction-to-trigonometry-class-10",
+        "description": "Trigonometry notes on the six ratios, special-angle values, and identities, with worked examples."
+    },
+    "27": {
+        "title": "Some Applications of Trigonometry",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 9",
+        "file_path": "notes/some_applications_of_trigonometry_class10.pdf",
+        "slug": "some-applications-of-trigonometry-class-10",
+        "description": "Heights and distances notes on elevation, depression, and one- or two-triangle trigonometry problems."
+    },
+    "28": {
+        "title": "Circles",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 10",
+        "file_path": "notes/circles_class10.pdf",
+        "slug": "circles-class-10",
+        "description": "Circles notes on tangents, radius perpendicularity, equal tangent lengths, and related proofs."
+    },
+    "29": {
+        "title": "Constructions",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 11",
+        "file_path": "notes/constructions_class10.pdf",
+        "slug": "constructions-class-10",
+        "description": "Older-edition Constructions notes on dividing a segment, constructing similar triangles, and drawing tangents."
+    },
+    "30": {
+        "title": "Areas Related to Circles",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 11",
+        "file_path": "notes/areas_related_to_circles_class10.pdf",
+        "slug": "areas-related-to-circles-class-10",
+        "description": "Circle mensuration notes on arc length, sector and segment areas, and composite figures."
+    },
+    "31": {
+        "title": "Surface Areas and Volumes",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 12",
+        "file_path": "notes/surface_areas_and_volumes_class10.pdf",
+        "slug": "surface-areas-and-volumes-class-10",
+        "description": "Surface areas and volumes notes with a formula table, combined solids, cavities, capacity and unit checks."
+    },
+    "32": {
+        "title": "Statistics",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 13",
+        "file_path": "notes/statistics_class10.pdf",
+        "slug": "statistics-class-10",
+        "description": "Grouped statistics notes on class marks, the three mean methods, cumulative frequency, median and mode."
+    },
+    "33": {
+        "title": "Probability",
+        "class_level": "10",
+        "subject": "Mathematics",
+        "chapter": "Chapter 14",
+        "file_path": "notes/probability_class10.pdf",
+        "slug": "probability-class-10",
+        "description": "Probability notes on sample spaces, equally likely outcomes, complements, coins, dice and cards."
+    },
+    "34": {
+        "title": "The Rise of Nationalism in Europe",
+        "class_level": "10",
+        "subject": "History",
+        "chapter": "Chapter 1",
+        "file_path": "notes/the_rise_of_nationalism_in_europe_class10.pdf",
+        "slug": "the-rise-of-nationalism-in-europe-class-10",
+        "description": "Class 10 European nationalism notes covering the French Revolution, liberalism, unification and nationalist images."
+    },
+    "35": {
+        "title": "Nationalism in India",
+        "class_level": "10",
+        "subject": "History",
+        "chapter": "Chapter 2",
+        "file_path": "notes/nationalism_in_india_class10.pdf",
+        "slug": "nationalism-in-india-class-10",
+        "description": "Class 10 Nationalism in India notes on satyagraha, Non-Cooperation, Civil Disobedience and collective belonging."
+    },
+    "36": {
+        "title": "The Making of a Global World",
+        "class_level": "10",
+        "subject": "History",
+        "chapter": "Chapter 3",
+        "file_path": "notes/the_making_of_a_global_world_class10.pdf",
+        "slug": "the-making-of-a-global-world-class-10",
+        "description": "Class 10 The Making of a Global World notes on early exchange, nineteenth-century trade, the Depression and Bretton Woods."
+    },
+    "37": {
+        "title": "The Age of Industrialisation",
+        "class_level": "10",
+        "subject": "History",
+        "chapter": "Chapter 4",
+        "file_path": "notes/the_age_of_industrialisation_class10.pdf",
+        "slug": "the-age-of-industrialisation-class-10",
+        "description": "Class 10 Age of Industrialisation notes on production before factories, industrial labour, India’s textile economy and markets."
+    },
+    "38": {
+        "title": "Print Culture and the Modern World",
+        "class_level": "10",
+        "subject": "History",
+        "chapter": "Chapter 5",
+        "file_path": "notes/print_culture_and_the_modern_world_class10.pdf",
+        "slug": "print-culture-and-the-modern-world-class-10",
+        "description": "Class 10 Print Culture notes on early printing, Europe’s print revolution, print in India, reform and censorship."
+    },
+    "39": {
+        "title": "Resources and Development",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 1",
+        "file_path": "notes/resources_and_development_class10.pdf",
+        "slug": "resources-and-development-class-10",
+        "description": "Class 10 Resources and Development notes on resource categories, land use, Indian soils and sustainable planning."
+    },
+    "40": {
+        "title": "Forest and Wildlife Resources",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 2",
+        "file_path": "notes/forest_and_wildlife_resources_class10.pdf",
+        "slug": "forest-and-wildlife-resources-class-10",
+        "description": "Class 10 Forest and Wildlife Resources notes on biodiversity, species loss, legal protection and community conservation."
+    },
+    "41": {
+        "title": "Water Resources",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 3",
+        "file_path": "notes/water_resources_class10.pdf",
+        "slug": "water-resources-class-10",
+        "description": "Class 10 Water Resources notes on water scarcity, multipurpose projects, water conflicts and rainwater harvesting."
+    },
+    "42": {
+        "title": "Agriculture",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 4",
+        "file_path": "notes/agriculture_class10.pdf",
+        "slug": "agriculture-class-10",
+        "description": "Class 10 Agriculture notes on farming systems, crop seasons, major crops and support for farmers."
+    },
+    "43": {
+        "title": "Minerals and Energy Resources",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 5",
+        "file_path": "notes/minerals_and_energy_resources_class10.pdf",
+        "slug": "minerals-and-energy-resources-class-10",
+        "description": "Class 10 Minerals and Energy Resources notes on mineral occurrence, Indian examples, energy sources and conservation."
+    },
+    "44": {
+        "title": "Manufacturing Industries",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 6",
+        "file_path": "notes/manufacturing_industries_class10.pdf",
+        "slug": "manufacturing-industries-class-10",
+        "description": "Class 10 Manufacturing Industries notes on industrial location, major industries, economic linkages and pollution control."
+    },
+    "45": {
+        "title": "Lifelines of National Economy",
+        "class_level": "10",
+        "subject": "Geography",
+        "chapter": "Chapter 7",
+        "file_path": "notes/lifelines_of_national_economy_class10.pdf",
+        "slug": "lifelines-of-national-economy-class-10",
+        "description": "Class 10 Lifelines of National Economy notes on transport, communication, trade, tourism and map preparation."
+    },
+    "46": {
+        "title": "Power Sharing",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 1",
+        "file_path": "notes/power_sharing_class10.pdf",
+        "slug": "power-sharing-class-10",
+        "description": "Class 10 Power Sharing notes covering Belgium, Sri Lanka, majority rule and forms of power sharing."
+    },
+    "47": {
+        "title": "Federalism",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 2",
+        "file_path": "notes/federalism_class10.pdf",
+        "slug": "federalism-class-10",
+        "description": "Class 10 Federalism notes on Union and State powers, linguistic states, coalitions and local government."
+    },
+    "48": {
+        "title": "Democracy and Diversity",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 3",
+        "file_path": "notes/democracy_and_diversity_class10.pdf",
+        "slug": "democracy-and-diversity-class-10",
+        "description": "Legacy Class 10 Democracy and Diversity chapter notes on social differences, overlapping identities and political responses."
+    },
+    "49": {
+        "title": "Gender, Religion and Caste",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 4",
+        "file_path": "notes/gender_religion_and_caste_class10.pdf",
+        "slug": "gender-religion-and-caste-class-10",
+        "description": "Class 10 Gender, Religion and Caste notes on representation, secular government, inequality and democratic politics."
+    },
+    "50": {
+        "title": "Popular Struggles and Movements",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 5",
+        "file_path": "notes/popular_struggles_and_movements_class10.pdf",
+        "slug": "popular-struggles-and-movements-class-10",
+        "description": "Legacy Class 10 Popular Struggles and Movements notes on Nepal, Bolivia and collective influence over public decisions."
+    },
+    "51": {
+        "title": "Political Parties",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 6",
+        "file_path": "notes/political_parties_class10.pdf",
+        "slug": "political-parties-class-10",
+        "description": "Class 10 Political Parties notes on functions, party systems, challenges and reforms."
+    },
+    "52": {
+        "title": "Outcomes of Democracy",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 7",
+        "file_path": "notes/outcomes_of_democracy_class10.pdf",
+        "slug": "outcomes-of-democracy-class-10",
+        "description": "Class 10 Outcomes of Democracy notes on accountability, growth, inequality, diversity, dignity and freedom."
+    },
+    "53": {
+        "title": "Challenges to Democracy",
+        "class_level": "10",
+        "subject": "Political Science",
+        "chapter": "Chapter 8",
+        "file_path": "notes/challenges_to_democracy_class10.pdf",
+        "slug": "challenges-to-democracy-class-10",
+        "description": "Legacy Class 10 Challenges to Democracy notes on foundational change, expansion, deepening and democratic reform."
+    },
+    "54": {
+        "title": "Development",
+        "class_level": "10",
+        "subject": "Economics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/development_class10.pdf",
+        "slug": "development-class-10",
+        "description": "Class 10 Development notes on conflicting goals, average income, human development, public services and sustainability."
+    },
+    "55": {
+        "title": "Sectors of the Indian Economy",
+        "class_level": "10",
+        "subject": "Economics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/sectors_of_the_indian_economy_class10.pdf",
+        "slug": "sectors-of-the-indian-economy-class-10",
+        "description": "Class 10 Sectors of the Indian Economy notes covering GDP, types of work, underemployment, ownership and job protection."
+    },
+    "56": {
+        "title": "Money and Credit",
+        "class_level": "10",
+        "subject": "Economics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/money_and_credit_class10.pdf",
+        "slug": "money-and-credit-class-10",
+        "description": "Class 10 Money and Credit notes on barter, bank deposits, borrowing terms, formal credit and self-help groups."
+    },
+    "57": {
+        "title": "Globalisation and the Indian Economy",
+        "class_level": "10",
+        "subject": "Economics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/globalisation_and_the_indian_economy_class10.pdf",
+        "slug": "globalisation-and-the-indian-economy-class-10",
+        "description": "Class 10 Globalisation notes on multinational companies, foreign trade, investment, technology, WTO and fair globalisation."
+    },
+    "58": {
+        "title": "Consumer Rights",
+        "class_level": "10",
+        "subject": "Economics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/consumer_rights_class10.pdf",
+        "slug": "consumer-rights",
+        "description": "Class 10 Consumer Rights notes on the six rights, consumer movement, quality marks and redressal, with worked examples and practice questions."
+    },
+    "59": {
+        "title": "A Letter to God",
+        "class_level": "10",
+        "subject": "English",
+        "chapter": "Chapter 1",
+        "file_path": "notes/a_letter_to_god_class10.pdf",
+        "slug": "a-letter-to-god-class-10",
+        "description": "Class 10 First Flight notes on Lencho, the postmaster, generosity and dramatic irony."
+    },
+    "60": {
+        "title": "Nelson Mandela: Long Walk to Freedom",
+        "class_level": "10",
+        "subject": "English",
+        "chapter": "Chapter 2",
+        "file_path": "notes/nelson_mandela_long_walk_to_freedom_class10.pdf",
+        "slug": "nelson-mandela-long-walk-to-freedom-class-10",
+        "description": "Class 10 notes on Mandela’s inauguration, apartheid, courage and freedom."
+    },
+    "61": {
+        "title": "Two Stories about Flying",
+        "class_level": "10",
+        "subject": "English",
+        "chapter": "Chapter 3",
+        "file_path": "notes/two_stories_about_flying_class10.pdf",
+        "slug": "two-stories-about-flying-class-10",
+        "description": "Class 10 notes comparing His First Flight by Liam O’Flaherty and The Black Aeroplane by Frederick Forsyth."
+    },
+    "62": {
+        "title": "From the Diary of Anne Frank",
+        "class_level": "10",
+        "subject": "English",
+        "chapter": "Chapter 4",
+        "file_path": "notes/from_the_diary_of_anne_frank_class10.pdf",
+        "slug": "from-the-diary-of-anne-frank-class-10",
+        "description": "Class 10 notes on Anne Frank’s diary, Kitty, narration and the classroom episode."
+    },
+    "63": {
+        "title": "The Hundred Dresses",
+        "class_level": "10",
+        "subject": "English",
+        "chapter": "Chapter 5",
+        "file_path": "notes/the_hundred_dresses_class10.pdf",
+        "slug": "the-hundred-dresses-class-10",
+        "description": "Older First Flight edition notes on Eleanor Estes’s The Hundred Dresses, Parts I and II."
+    },
+    "64": {
+        "title": "Surdas ke Pad",
+        "class_level": "10",
+        "subject": "Hindi",
+        "chapter": "Chapter 1",
+        "file_path": "notes/surdas_ke_pad_class10.pdf",
+        "slug": "surdas-ke-pad-class-10",
+        "description": "सूरदास के पद। गोपियों का विरह, उद्धव का योग-संदेश और व्यंग्य।"
+    },
+    "65": {
+        "title": "Ram-Lakshman-Parashuram Samvad",
+        "class_level": "10",
+        "subject": "Hindi",
+        "chapter": "Chapter 2",
+        "file_path": "notes/ram_lakshman_parashuram_samvad_class10.pdf",
+        "slug": "ram-lakshman-parashuram-samvad-class-10",
+        "description": "राम-लक्ष्मण-परशुराम संवाद। प्रसंग, चरित्र, व्यंग्य और उत्तर-अभ्यास।"
+    },
+    "66": {
+        "title": "Savaiya",
+        "class_level": "10",
+        "subject": "Hindi",
+        "chapter": "Chapter 3",
+        "file_path": "notes/savaiya_class10.pdf",
+        "slug": "savaiya-class-10",
+        "description": "देव के सवैया और कवित्त। कृष्ण का रूप, वसंत का मानवीकरण और चाँदनी।"
+    },
+    "67": {
+        "title": "Atmakathya",
+        "class_level": "10",
+        "subject": "Hindi",
+        "chapter": "Chapter 4",
+        "file_path": "notes/atmakathya_class10.pdf",
+        "slug": "atmakathya-class-10",
+        "description": "आत्मकथ्य के अध्ययन नोट्स। जयशंकर प्रसाद की स्मृति, निजता और काव्य-भाषा।"
+    },
+    "68": {
+        "title": "Utsah",
+        "class_level": "10",
+        "subject": "Hindi",
+        "chapter": "Chapter 5",
+        "file_path": "notes/utsah_class10.pdf",
+        "slug": "utsah-class-10",
+        "description": "निराला की उत्साह कविता। बादल का बिंब, नवजीवन, परिवर्तन और अभ्यास।"
+    },
+    "69": {
+        "title": "Shuchiparyavaranam",
+        "class_level": "10",
+        "subject": "Sanskrit",
+        "chapter": "Chapter 1",
+        "file_path": "notes/shuchiparyavaranam_class10.pdf",
+        "slug": "shuchiparyavaranam-class-10",
+        "description": "शुचिपर्यावरणम्। पर्यावरण-गीत का भाव, शब्द-अभ्यास तथा संस्कृत उत्तर।"
+    },
+    "70": {
+        "title": "Buddhirbalavati Sada",
+        "class_level": "10",
+        "subject": "Sanskrit",
+        "chapter": "Chapter 2",
+        "file_path": "notes/buddhirbalavati_sada_class10.pdf",
+        "slug": "buddhirbalavati-sada-class-10",
+        "description": "बुद्धिर्बलवती सदा। बुद्धिमती, व्याघ्र और शृगाल की कथा, व्याकरण और प्रश्न।"
+    },
+    "71": {
+        "title": "Vyayamah Sarvada Pathyah",
+        "class_level": "10",
+        "subject": "Sanskrit",
+        "chapter": "Chapter 3",
+        "file_path": "notes/vyayamah_sarvada_pathyah_class10.pdf",
+        "slug": "vyayamah-sarvada-pathyah-class-10",
+        "description": "व्यायामः सर्वदा पथ्यः। पुराने शेमुषी पाठ का भाव और संस्कृत अभ्यास।"
+    },
+    "72": {
+        "title": "Shishulalanam",
+        "class_level": "10",
+        "subject": "Sanskrit",
+        "chapter": "Chapter 3",
+        "file_path": "notes/shishulalanam_class10.pdf",
+        "slug": "shishulalanam-class-10",
+        "description": "शिशुलालनम्। कुन्दमाला का नाट्यांश, राम और कुश-लव का संवाद तथा द्विवचन।"
+    },
+    "73": {
+        "title": "Janani Tulyavatsala",
+        "class_level": "10",
+        "subject": "Sanskrit",
+        "chapter": "Chapter 4",
+        "file_path": "notes/janani_tulyavatsala_class10.pdf",
+        "slug": "janani-tulyavatsala-class-10",
+        "description": "जननी तुल्यवत्सला। सुरभि, इन्द्र और किसान का प्रसंग, करुणा और व्याकरण।"
+    },
+    "74": {
+        "title": "Kinematics",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/kinematics_class11.pdf",
+        "slug": "kinematics-class-11",
+        "description": "Study position and velocity graphs, vector motion, projectile calculations and uniform circular motion."
+    },
+    "75": {
+        "title": "Laws of Motion",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/laws_of_motion_class11.pdf",
+        "slug": "laws-of-motion-class-11",
+        "description": "Draw free-body diagrams, choose the right friction model and analyse equilibrium or acceleration."
+    },
+    "76": {
+        "title": "Work, Energy and Power",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/work_energy_and_power_class11.pdf",
+        "slug": "work-energy-and-power-class-11",
+        "description": "Use work and energy to relate force, speed, height and spring compression."
+    },
+    "77": {
+        "title": "Thermodynamics",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/thermodynamics_class11.pdf",
+        "slug": "thermodynamics-physics-class-11",
+        "description": "Use heat, energy and pressure–volume diagrams to analyse thermodynamic processes."
+    },
+    "78": {
+        "title": "Electromagnetism",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/electromagnetism_class11.pdf",
+        "slug": "electromagnetism-class-11",
+        "description": "Connect electric fields, current and magnetic forces to electromagnetic induction and waves.",
+        "curriculum_label": "Class XII material"
+    },
+    "79": {
+        "title": "Optics",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/optics_class11.pdf",
+        "slug": "optics-class-11",
+        "description": "Choose between ray and wave models, then solve refraction, image and interference problems.",
+        "curriculum_label": "Class XII material"
+    },
+    "80": {
+        "title": "Modern Physics",
+        "class_level": "11",
+        "subject": "Physics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/modern_physics_class11.pdf",
+        "slug": "modern-physics-class-11",
+        "description": "Apply photon and matter-wave equations, hydrogen energy levels and basic semiconductor ideas.",
+        "curriculum_label": "Class XII material"
+    },
+    "81": {
+        "title": "Structure of Atom",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 1",
+        "file_path": "notes/structure_of_atom_class11.pdf",
+        "slug": "structure-of-atom-class-11",
+        "description": "Connect electron configurations, atomic spectra and quantum numbers to the structure of atoms."
+    },
+    "82": {
+        "title": "Chemical Bonding",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 2",
+        "file_path": "notes/chemical_bonding_class11.pdf",
+        "slug": "chemical-bonding-class-11",
+        "description": "Use Lewis structures, VSEPR, hybridisation and molecular orbitals to explain molecular properties."
+    },
+    "83": {
+        "title": "States of Matter",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 3",
+        "file_path": "notes/states_of_matter_class11.pdf",
+        "slug": "states-of-matter-class-11",
+        "description": "Understand gas laws, kinetic ideas, real-gas deviations and properties of liquids.",
+        "curriculum_label": "Formative and supplementary"
+    },
+    "84": {
+        "title": "Thermodynamics",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 4",
+        "file_path": "notes/thermodynamics_class11.pdf",
+        "slug": "thermodynamics-chemistry-class-11",
+        "description": "Track chemical energy changes with the first law, Hess’s law and Gibbs energy."
+    },
+    "85": {
+        "title": "Equilibrium",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 5",
+        "file_path": "notes/equilibrium_class11.pdf",
+        "slug": "equilibrium-class-11",
+        "description": "Compare Q and K, reason about equilibrium shifts and calculate basic ionic equilibria."
+    },
+    "86": {
+        "title": "Organic Chemistry - Basic Principles",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 6",
+        "file_path": "notes/organic_chemistry_basic_principles_class11.pdf",
+        "slug": "organic-chemistry-basic-principles-class-11",
+        "description": "Name organic molecules, identify isomers and use electronic effects to explain reactions."
+    },
+    "87": {
+        "title": "Hydrocarbons",
+        "class_level": "11",
+        "subject": "Chemistry",
+        "chapter": "Chapter 7",
+        "file_path": "notes/hydrocarbons_class11.pdf",
+        "slug": "hydrocarbons-class-11",
+        "description": "Distinguish hydrocarbon families and predict common addition, substitution and oxidation reactions."
+    },
+    "88": {
+        "title": "Sets and Functions",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/sets_and_functions_class11.pdf",
+        "slug": "sets-and-functions-class-11",
+        "description": "Work with set operations, domains and ranges, function graphs and trigonometric identities."
+    },
+    "89": {
+        "title": "Algebra",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/algebra_class11.pdf",
+        "slug": "algebra-class-11",
+        "description": "Study complex arithmetic, linear inequalities, permutations, combinations and progressions."
+    },
+    "90": {
+        "title": "Coordinate Geometry",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/coordinate_geometry_class11.pdf",
+        "slug": "coordinate-geometry-class-11",
+        "description": "Find equations and distances for lines, identify standard conics and calculate distances in space."
+    },
+    "91": {
+        "title": "Calculus",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/calculus_class11.pdf",
+        "slug": "calculus-class-11",
+        "description": "Evaluate elementary limits and use first principles and derivative rules to analyse rates of change."
+    },
+    "92": {
+        "title": "Mathematical Reasoning",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/mathematical_reasoning_class11.pdf",
+        "slug": "mathematical-reasoning-class-11",
+        "description": "Use statements, quantifiers, implication and proof to explain mathematical conclusions.",
+        "curriculum_label": "Older-edition topic"
+    },
+    "93": {
+        "title": "Statistics",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/statistics_class11.pdf",
+        "slug": "statistics-class-11",
+        "description": "Compute and interpret range, mean deviation, population variance and standard deviation."
+    },
+    "94": {
+        "title": "Probability",
+        "class_level": "11",
+        "subject": "Mathematics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/probability_class11.pdf",
+        "slug": "probability-class-11",
+        "description": "Build sample spaces, classify events and find probabilities using complements and addition rules."
+    },
+    "95": {
+        "title": "Diversity in Living World",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 1",
+        "file_path": "notes/diversity_in_living_world_class11.pdf",
+        "slug": "diversity-in-living-world-class-11",
+        "description": "Classification, domains, major plant groups and animal body plans with identification practice."
+    },
+    "96": {
+        "title": "Structural Organisation",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 2",
+        "file_path": "notes/structural_organisation_class11.pdf",
+        "slug": "structural-organisation-class-11",
+        "description": "Flowering-plant organs and tissue sections, Solanaceae characters and frog organ systems."
+    },
+    "97": {
+        "title": "Cell: Structure and Functions",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 3",
+        "file_path": "notes/cell_structure_and_functions_class11.pdf",
+        "slug": "cell-structure-and-functions-class-11",
+        "description": "Cell organisation, biomolecules, enzymes and comparisons of mitosis and meiosis."
+    },
+    "98": {
+        "title": "Plant Physiology",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 4",
+        "file_path": "notes/plant_physiology_class11.pdf",
+        "slug": "plant-physiology-class-11",
+        "description": "Photosynthesis, respiration, growth regulators and quantitative plant-physiology examples."
+    },
+    "99": {
+        "title": "Human Physiology",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 5",
+        "file_path": "notes/human_physiology_class11.pdf",
+        "slug": "human-physiology-class-11",
+        "description": "Six human physiology chapters, with breathing, circulation, excretion, movement and control."
+    },
+    "100": {
+        "title": "Genetics and Evolution",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 6",
+        "file_path": "notes/genetics_and_evolution_class11.pdf",
+        "slug": "genetics-and-evolution-class-11",
+        "description": "Inheritance patterns, chromosomes and molecular information, natural selection and evolution practice.",
+        "curriculum_label": "Class XII material"
+    },
+    "101": {
+        "title": "Ecology",
+        "class_level": "11",
+        "subject": "Biology",
+        "chapter": "Chapter 7",
+        "file_path": "notes/ecology_class11.pdf",
+        "slug": "ecology-class-11",
+        "description": "Population growth and interactions, ecosystem energy flow and biodiversity conservation.",
+        "curriculum_label": "Class XII material"
+    },
+    "102": {
+        "title": "Nature and Purpose of Business",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 1",
+        "file_path": "notes/nature_and_purpose_of_business_class11.pdf",
+        "slug": "nature-and-purpose-of-business-class-11",
+        "description": "Study the nature of business, industry and commerce, objectives, risk and the historical role of trade."
+    },
+    "103": {
+        "title": "Forms of Business Organisation",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 2",
+        "file_path": "notes/forms_of_business_organisation_class11.pdf",
+        "slug": "forms-of-business-organisation-class-11",
+        "description": "Compare sole proprietorship, family business, partnership, cooperatives and company structures using decision cases."
+    },
+    "104": {
+        "title": "Business Environment",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 3",
+        "file_path": "notes/business_environment_class11.pdf",
+        "slug": "business-environment-class-11",
+        "description": "Recognise economic, social, technological, political and legal forces and apply them to business decisions.",
+        "curriculum_label": "Class XII material"
+    },
+    "105": {
+        "title": "Principles of Management",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 4",
+        "file_path": "notes/principles_of_management_class11.pdf",
+        "slug": "principles-of-management-class-11",
+        "description": "Apply Fayol’s management principles and Taylor’s scientific management to decision cases.",
+        "curriculum_label": "Class XII material"
+    },
+    "106": {
+        "title": "Financial Management",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 5",
+        "file_path": "notes/financial_management_class11.pdf",
+        "slug": "financial-management-class-11",
+        "description": "Compare investment, financing and dividend decisions, leverage and working capital.",
+        "curriculum_label": "Class XII material"
+    },
+    "107": {
+        "title": "Marketing",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 6",
+        "file_path": "notes/marketing_class11.pdf",
+        "slug": "marketing-class-11",
+        "description": "Distinguish marketing and selling, compare marketing philosophies, and apply the 4Ps.",
+        "curriculum_label": "Class XII material"
+    },
+    "108": {
+        "title": "Consumer Protection",
+        "class_level": "11",
+        "subject": "Business Studies",
+        "chapter": "Chapter 7",
+        "file_path": "notes/consumer_protection_class11.pdf",
+        "slug": "consumer-protection-class-11",
+        "description": "Apply consumer rights to Business Studies cases and distinguish individual redress from consumer-wide enforcement.",
+        "curriculum_label": "Class XII material"
+    },
+    "109": {
+        "title": "Basic Accounting Terms",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 1",
+        "file_path": "notes/basic_accounting_terms_class11.pdf",
+        "slug": "basic-accounting-terms-class-11",
+        "description": "Build accounting vocabulary and classify business events with a worked accounting equation."
+    },
+    "110": {
+        "title": "Theory Base of Accounting",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 2",
+        "file_path": "notes/theory_base_of_accounting_class11.pdf",
+        "slug": "theory-base-of-accounting-class-11",
+        "description": "Apply accounting concepts, cash and accrual bases, standards and elementary GST principles."
+    },
+    "111": {
+        "title": "Recording of Transactions",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 3",
+        "file_path": "notes/recording_of_transactions_class11.pdf",
+        "slug": "recording-of-transactions-class-11",
+        "description": "Prepare journals, ledgers and special-purpose books from business documents with GST-style examples."
+    },
+    "112": {
+        "title": "Bank Reconciliation Statement",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 4",
+        "file_path": "notes/bank_reconciliation_statement_class11.pdf",
+        "slug": "bank-reconciliation-statement-class-11",
+        "description": "Reconcile adjusted cash book and bank statement balances, including time differences and overdrafts."
+    },
+    "113": {
+        "title": "Depreciation",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 5",
+        "file_path": "notes/depreciation_class11.pdf",
+        "slug": "depreciation-class-11",
+        "description": "Calculate and record straight-line and written-down-value depreciation, disposal, provisions and reserves."
+    },
+    "114": {
+        "title": "Financial Statements",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 6",
+        "file_path": "notes/financial_statements_class11.pdf",
+        "slug": "financial-statements-class-11",
+        "description": "Prepare trading, profit and loss and balance-sheet figures for a sole proprietor, including adjustments."
+    },
+    "115": {
+        "title": "Partnership Accounts",
+        "class_level": "11",
+        "subject": "Accountancy",
+        "chapter": "Chapter 7",
+        "file_path": "notes/partnership_accounts_class11.pdf",
+        "slug": "partnership-accounts-class-11",
+        "description": "Study appropriation, changes in profit-sharing ratio, goodwill and dissolution of partnership firms.",
+        "curriculum_label": "Class XII material"
+    },
+    "116": {
+        "title": "Introduction to Microeconomics",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/introduction_to_microeconomics_class11.pdf",
+        "slug": "introduction-to-microeconomics-class-11",
+        "description": "Understand scarcity, opportunity cost and production possibility curves with examples and exam practice."
+    },
+    "117": {
+        "title": "Consumer Behaviour",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/consumer_behaviour_class11.pdf",
+        "slug": "consumer-behaviour-class-11",
+        "description": "Study utility, consumer equilibrium, demand curves and price elasticity with solved numeric examples."
+    },
+    "118": {
+        "title": "Producer Behaviour and Supply",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/producer_behaviour_and_supply_class11.pdf",
+        "slug": "producer-behaviour-and-supply-class-11",
+        "description": "Use production, cost and revenue schedules to find equilibrium and understand supply."
+    },
+    "119": {
+        "title": "Forms of Market",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/forms_of_market_class11.pdf",
+        "slug": "forms-of-market-class-11",
+        "description": "Compare market forms and solve perfect-competition equilibria, ceilings and floors."
+    },
+    "120": {
+        "title": "National Income Accounting",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/national_income_accounting_class11.pdf",
+        "slug": "national-income-accounting-class-11",
+        "description": "Calculate GDP and national income using value added, income and expenditure, with solved conversions.",
+        "curriculum_label": "Class XII material"
+    },
+    "121": {
+        "title": "Money and Banking",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/money_and_banking_class11.pdf",
+        "slug": "money-and-banking-class-11",
+        "description": "Explain money, the creation of bank deposits and central-bank policy using the textbook model.",
+        "curriculum_label": "Class XII material"
+    },
+    "122": {
+        "title": "Indian Economic Development",
+        "class_level": "11",
+        "subject": "Economics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/indian_economic_development_class11.pdf",
+        "slug": "indian-economic-development-class-11",
+        "description": "Trace Indian planning and reforms, and compare development outcomes beyond aggregate income.",
+        "curriculum_label": "Class XII material"
+    },
+    "123": {
+        "title": "Early Societies",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 1",
+        "file_path": "notes/early_societies_class11.pdf",
+        "slug": "early-societies-class-11",
+        "description": "Class 11 world history notes on Mesopotamian cities, trade, writing and how historians use tablets."
+    },
+    "124": {
+        "title": "Empires",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 2",
+        "file_path": "notes/empires_class11.pdf",
+        "slug": "empires-class-11",
+        "description": "Class 11 notes comparing the Roman and Mongol empires, their economies, institutions, routes and historical sources."
+    },
+    "125": {
+        "title": "Changing Traditions",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 3",
+        "file_path": "notes/changing_traditions_class11.pdf",
+        "slug": "changing-traditions-class-11",
+        "description": "Class 11 notes on Europe’s three orders, feudal relationships, the Renaissance, religious reform and scientific change."
+    },
+    "126": {
+        "title": "Towards Modernisation",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 4",
+        "file_path": "notes/towards_modernisation_class11.pdf",
+        "slug": "towards-modernisation-class-11",
+        "description": "Class 11 notes on settler colonialism and Indigenous displacement, along with Japan’s and China’s paths to modernisation."
+    },
+    "127": {
+        "title": "Colonialism and the Countryside",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 5",
+        "file_path": "notes/colonialism_and_the_countryside_class11.pdf",
+        "slug": "colonialism-and-the-countryside-class-11",
+        "description": "Notes on colonial agrarian change, Bengal’s Permanent Settlement, the Santhals, Deccan debt and official archives.",
+        "curriculum_label": "Class XII material"
+    },
+    "128": {
+        "title": "Rebels and the Raj",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 6",
+        "file_path": "notes/rebels_and_the_raj_class11.pdf",
+        "slug": "rebels-and-the-raj-class-11",
+        "description": "Notes on the 1857 uprising, rebel networks, annexation of Awadh, repression and historical representations.",
+        "curriculum_label": "Class XII material"
+    },
+    "129": {
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "class_level": "11",
+        "subject": "History",
+        "chapter": "Chapter 7",
+        "file_path": "notes/mahatma_gandhi_and_the_nationalist_movement_class11.pdf",
+        "slug": "mahatma-gandhi-and-the-nationalist-movement-class-11",
+        "description": "Notes on Gandhi’s methods, mass movements, the Salt March, Quit India and how historians read movement records.",
+        "curriculum_label": "Class XII material"
+    },
+    "130": {
+        "title": "Geography as a Discipline",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 1",
+        "file_path": "notes/geography_as_a_discipline_class11.pdf",
+        "slug": "geography-as-a-discipline-class-11",
+        "description": "Class 11 Geography notes on the discipline, spatial patterns, scale, branch connections and geographical enquiry."
+    },
+    "131": {
+        "title": "The Earth",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 2",
+        "file_path": "notes/the_earth_class11.pdf",
+        "slug": "the-earth-class-11",
+        "description": "Class 11 notes on Earth formation and layers, seismic evidence, continental drift, seafloor spreading and plate tectonics."
+    },
+    "132": {
+        "title": "Landforms",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 3",
+        "file_path": "notes/landforms_class11.pdf",
+        "slug": "landforms-class-11",
+        "description": "Class 11 notes on weathering, mass movement, soil formation and river and wind landforms, with a sediment case study."
+    },
+    "133": {
+        "title": "Climate",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 4",
+        "file_path": "notes/climate_class11.pdf",
+        "slug": "climate-class-11",
+        "description": "Class 11 notes on the atmosphere, radiation, temperature, circulation, humidity, precipitation and a heat-budget exercise."
+    },
+    "134": {
+        "title": "Water (Oceans)",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 5",
+        "file_path": "notes/water_oceans__class11.pdf",
+        "slug": "water-oceans-class-11",
+        "description": "Class 11 notes on water cycle, ocean-floor features, temperature, salinity, waves, tides and currents."
+    },
+    "135": {
+        "title": "Life on the Earth",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 6",
+        "file_path": "notes/life_on_the_earth_class11.pdf",
+        "slug": "life-on-the-earth-class-11",
+        "description": "Class 11 Geography project notes on biodiversity, threats, conservation strategies and original fieldwork interpretation."
+    },
+    "136": {
+        "title": "India - Physical Environment",
+        "class_level": "11",
+        "subject": "Geography",
+        "chapter": "Chapter 7",
+        "file_path": "notes/india_physical_environment_class11.pdf",
+        "slug": "india-physical-environment-class-11",
+        "description": "Class 11 notes on India’s location, physiographic regions, rivers, monsoon, natural vegetation and disaster geography."
+    },
+    "137": {
+        "title": "Political Theory: An Introduction",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 1",
+        "file_path": "notes/political_theory_an_introduction_class11.pdf",
+        "slug": "political-theory-an-introduction-class-11",
+        "description": "Class 11 Political Theory notes on politics, normative claims, contrasting ideals and testing arguments through public decisions."
+    },
+    "138": {
+        "title": "Freedom",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 2",
+        "file_path": "notes/freedom_class11.pdf",
+        "slug": "freedom-class-11",
+        "description": "Class 11 notes on freedom, justified limits, Mill’s harm principle and positive and negative liberty."
+    },
+    "139": {
+        "title": "Equality",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 3",
+        "file_path": "notes/equality_class11.pdf",
+        "slug": "equality-class-11",
+        "description": "Class 11 notes on moral equality, opportunity, dimensions of inequality, feminism, socialism and corrective measures."
+    },
+    "140": {
+        "title": "Social Justice",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 4",
+        "file_path": "notes/social_justice_class11.pdf",
+        "slug": "social-justice-class-11",
+        "description": "Class 11 Social Justice notes on equal treatment, proportionality, special needs, Rawls and public policy."
+    },
+    "141": {
+        "title": "Rights",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 5",
+        "file_path": "notes/rights_class11.pdf",
+        "slug": "rights-class-11",
+        "description": "Class 11 Rights notes on justified claims, moral and legal status, kinds of rights and responsibilities."
+    },
+    "142": {
+        "title": "Citizenship",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 6",
+        "file_path": "notes/citizenship_class11.pdf",
+        "slug": "citizenship-class-11",
+        "description": "Class 11 Citizenship notes on equal membership, migrants, refugees, universal citizenship and global commitments."
+    },
+    "143": {
+        "title": "Nationalism",
+        "class_level": "11",
+        "subject": "Political Science",
+        "chapter": "Chapter 7",
+        "file_path": "notes/nationalism_class11.pdf",
+        "slug": "nationalism-class-11",
+        "description": "Class 11 Nationalism notes on nation and state, self-determination, anti-colonial solidarity and pluralism."
+    },
+    "144": {
+        "title": "Reading Comprehension",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 1",
+        "file_path": "notes/reading_comprehension_class11.pdf",
+        "slug": "reading-comprehension-class-11",
+        "description": "Unseen passages, interpretation of data, note-making and summary with original practice."
+    },
+    "145": {
+        "title": "Creative Writing Skills",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 2",
+        "file_path": "notes/creative_writing_skills_class11.pdf",
+        "slug": "creative-writing-skills-class-11",
+        "description": "Classified advertisements, posters, speeches and debates with original models and format tips."
+    },
+    "146": {
+        "title": "Grammar",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 3",
+        "file_path": "notes/grammar_class11.pdf",
+        "slug": "grammar-class-11",
+        "description": "Tenses, clauses, ordering words and sentence transformations with original answers."
+    },
+    "147": {
+        "title": "Literature - Prose",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 4",
+        "file_path": "notes/literature_prose_class11.pdf",
+        "slug": "literature-prose-class-11",
+        "description": "Prescribed Hornbill prose overview with thematic comparisons and model literary answers."
+    },
+    "148": {
+        "title": "Literature - Poetry",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 5",
+        "file_path": "notes/literature_poetry_class11.pdf",
+        "slug": "literature-poetry-class-11",
+        "description": "Five prescribed Hornbill poems, with imagery, voice and comparative answer practice."
+    },
+    "149": {
+        "title": "Supplementary Reader",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 6",
+        "file_path": "notes/supplementary_reader_class11.pdf",
+        "slug": "supplementary-reader-class-11",
+        "description": "Class XI Snapshots stories and play, with genre comparisons and original model answers."
+    },
+    "150": {
+        "title": "Listening and Speaking Skills",
+        "class_level": "11",
+        "subject": "English",
+        "chapter": "Chapter 7",
+        "file_path": "notes/listening_and_speaking_skills_class11.pdf",
+        "slug": "listening-and-speaking-skills-class-11",
+        "description": "Listening for purpose, evidence and detail; structured speaking and project practice."
+    },
+    "151": {
+        "title": "Gadya Khand",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 1",
+        "file_path": "notes/gadya_khand_class11.pdf",
+        "slug": "gadya-khand-class-11",
+        "description": "आरोह भाग 1 के गद्य की पाठवार समझ, प्रसंग और नमूना उत्तर।"
+    },
+    "152": {
+        "title": "Kavya Khand",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 2",
+        "file_path": "notes/kavya_khand_class11.pdf",
+        "slug": "kavya-khand-class-11",
+        "description": "आरोह भाग 1 काव्य खंड के निर्धारित कवियों, बिंबों और तुलना के उत्तर।"
+    },
+    "153": {
+        "title": "Vyakaran",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 3",
+        "file_path": "notes/vyakaran_class11.pdf",
+        "slug": "vyakaran-class-11",
+        "description": "रूप, वाक्य-संगति, विराम और संपादन का व्यावहारिक हिंदी अभ्यास।",
+        "curriculum_label": "Language practice"
+    },
+    "154": {
+        "title": "Rachna",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 4",
+        "file_path": "notes/rachna_class11.pdf",
+        "slug": "rachna-class-11",
+        "description": "रचनात्मक लेखन और औपचारिक पत्र के प्रारूप, नमूने और संपादन।"
+    },
+    "155": {
+        "title": "Apthit Gadyansh",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 5",
+        "file_path": "notes/apthit_gadyansh_class11.pdf",
+        "slug": "apthit-gadyansh-class-11",
+        "description": "अपठित गद्यांश और पद्यांश की तकनीक, मौलिक अभ्यास और उत्तर।"
+    },
+    "156": {
+        "title": "Abhivyakti aur Madhyam",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 6",
+        "file_path": "notes/abhivyakti_aur_madhyam_class11.pdf",
+        "slug": "abhivyakti-aur-madhyam-class-11",
+        "description": "अभिव्यक्ति और माध्यम के निर्धारित पाठ, पत्रकारिता, डायरी और कार्यालयी लेखन।"
+    },
+    "157": {
+        "title": "Vitan",
+        "class_level": "11",
+        "subject": "Hindi",
+        "chapter": "Chapter 7",
+        "file_path": "notes/vitan_class11.pdf",
+        "slug": "vitan-class-11",
+        "description": "वितान भाग 1 के संगीत, जल-संरक्षण और आत्मकथा पाठों के अध्ययन नोट्स।"
+    },
+    "158": {
+        "title": "Kinematics",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/kinematics_class12.pdf",
+        "slug": "kinematics-class-12",
+        "description": "Study position and velocity graphs, vector motion, projectile calculations and uniform circular motion.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "159": {
+        "title": "Laws of Motion",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/laws_of_motion_class12.pdf",
+        "slug": "laws-of-motion-class-12",
+        "description": "Draw free-body diagrams, choose the right friction model and analyse equilibrium or acceleration.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "160": {
+        "title": "Work, Energy and Power",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/work_energy_and_power_class12.pdf",
+        "slug": "work-energy-and-power-class-12",
+        "description": "Use work and energy to relate force, speed, height and spring compression.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "161": {
+        "title": "Thermodynamics",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/thermodynamics_class12.pdf",
+        "slug": "thermodynamics-physics-class-12",
+        "description": "Use heat, energy and pressure–volume diagrams to analyse thermodynamic processes.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "162": {
+        "title": "Electromagnetism",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/electromagnetism_class12.pdf",
+        "slug": "electromagnetism-class-12",
+        "description": "Connect electric fields, current and magnetic forces to electromagnetic induction and waves.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "163": {
+        "title": "Optics",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/optics_class12.pdf",
+        "slug": "optics-class-12",
+        "description": "Choose between ray and wave models, then solve refraction, image and interference problems.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "164": {
+        "title": "Modern Physics",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/modern_physics_class12.pdf",
+        "slug": "modern-physics-class-12",
+        "description": "Apply photon and matter-wave equations, hydrogen energy levels and basic semiconductor ideas.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "165": {
+        "title": "Structure of Atom",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 1",
+        "file_path": "notes/structure_of_atom_class12.pdf",
+        "slug": "structure-of-atom-class-12",
+        "description": "Connect electron configurations, atomic spectra and quantum numbers to the structure of atoms.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "166": {
+        "title": "Chemical Bonding",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 2",
+        "file_path": "notes/chemical_bonding_class12.pdf",
+        "slug": "chemical-bonding-class-12",
+        "description": "Use Lewis structures, VSEPR, hybridisation and molecular orbitals to explain molecular properties.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "167": {
+        "title": "States of Matter",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 3",
+        "file_path": "notes/states_of_matter_class12.pdf",
+        "slug": "states-of-matter-class-12",
+        "description": "Understand gas laws, kinetic ideas, real-gas deviations and properties of liquids.",
+        "curriculum_label": "Supplementary topic"
+    },
+    "168": {
+        "title": "Thermodynamics",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 4",
+        "file_path": "notes/thermodynamics_class12.pdf",
+        "slug": "thermodynamics-chemistry-class-12",
+        "description": "Track chemical energy changes with the first law, Hess’s law and Gibbs energy.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "169": {
+        "title": "Equilibrium",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 5",
+        "file_path": "notes/equilibrium_class12.pdf",
+        "slug": "equilibrium-class-12",
+        "description": "Compare Q and K, reason about equilibrium shifts and calculate basic ionic equilibria.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "170": {
+        "title": "Organic Chemistry - Basic Principles",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 6",
+        "file_path": "notes/organic_chemistry_basic_principles_class12.pdf",
+        "slug": "organic-chemistry-basic-principles-class-12",
+        "description": "Name organic molecules, identify isomers and use electronic effects to explain reactions.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "171": {
+        "title": "Hydrocarbons",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 7",
+        "file_path": "notes/hydrocarbons_class12.pdf",
+        "slug": "hydrocarbons-class-12",
+        "description": "Distinguish hydrocarbon families and predict common addition, substitution and oxidation reactions.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "172": {
+        "title": "Sets and Functions",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/sets_and_functions_class12.pdf",
+        "slug": "sets-and-functions-class-12",
+        "description": "Work with set operations, domains and ranges, function graphs and trigonometric identities.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "173": {
+        "title": "Algebra",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/algebra_class12.pdf",
+        "slug": "algebra-class-12",
+        "description": "Study complex arithmetic, linear inequalities, permutations, combinations and progressions.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "174": {
+        "title": "Coordinate Geometry",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/coordinate_geometry_class12.pdf",
+        "slug": "coordinate-geometry-class-12",
+        "description": "Find equations and distances for lines, identify standard conics and calculate distances in space.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "175": {
+        "title": "Calculus",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/calculus_class12.pdf",
+        "slug": "calculus-class-12",
+        "description": "Evaluate elementary limits and use first principles and derivative rules to analyse rates of change.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "176": {
+        "title": "Mathematical Reasoning",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/mathematical_reasoning_class12.pdf",
+        "slug": "mathematical-reasoning-class-12",
+        "description": "Use statements, quantifiers, implication and proof to explain mathematical conclusions.",
+        "curriculum_label": "Supplementary topic"
+    },
+    "177": {
+        "title": "Statistics",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/statistics_class12.pdf",
+        "slug": "statistics-class-12",
+        "description": "Compute and interpret range, mean deviation, population variance and standard deviation.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "178": {
+        "title": "Probability",
+        "class_level": "12",
+        "subject": "Mathematics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/probability_class12.pdf",
+        "slug": "probability-class-12",
+        "description": "Build sample spaces, classify events and find probabilities using complements and addition rules.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "179": {
+        "title": "Diversity in Living World",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 1",
+        "file_path": "notes/diversity_in_living_world_class12.pdf",
+        "slug": "diversity-in-living-world-class-12",
+        "description": "Classification, domains, major plant groups and animal body plans with identification practice.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "180": {
+        "title": "Structural Organisation",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 2",
+        "file_path": "notes/structural_organisation_class12.pdf",
+        "slug": "structural-organisation-class-12",
+        "description": "Flowering-plant organs and tissue sections, Solanaceae characters and frog organ systems.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "181": {
+        "title": "Cell: Structure and Functions",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 3",
+        "file_path": "notes/cell_structure_and_functions_class12.pdf",
+        "slug": "cell-structure-and-functions-class-12",
+        "description": "Cell organisation, biomolecules, enzymes and comparisons of mitosis and meiosis.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "182": {
+        "title": "Plant Physiology",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 4",
+        "file_path": "notes/plant_physiology_class12.pdf",
+        "slug": "plant-physiology-class-12",
+        "description": "Photosynthesis, respiration, growth regulators and quantitative plant-physiology examples.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "183": {
+        "title": "Human Physiology",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 5",
+        "file_path": "notes/human_physiology_class12.pdf",
+        "slug": "human-physiology-class-12",
+        "description": "Six human physiology chapters, with breathing, circulation, excretion, movement and control.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "184": {
+        "title": "Genetics and Evolution",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 6",
+        "file_path": "notes/genetics_and_evolution_class12.pdf",
+        "slug": "genetics-and-evolution-class-12",
+        "description": "Inheritance patterns, chromosomes and molecular information, natural selection and evolution practice.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "185": {
+        "title": "Ecology",
+        "class_level": "12",
+        "subject": "Biology",
+        "chapter": "Chapter 7",
+        "file_path": "notes/ecology_class12.pdf",
+        "slug": "ecology-class-12",
+        "description": "Population growth and interactions, ecosystem energy flow and biodiversity conservation.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "186": {
+        "title": "Nature and Purpose of Business",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 1",
+        "file_path": "notes/nature_and_purpose_of_business_class12.pdf",
+        "slug": "nature-and-purpose-of-business-class-12",
+        "description": "Study the nature of business, industry and commerce, objectives, risk and the historical role of trade.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "187": {
+        "title": "Forms of Business Organisation",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 2",
+        "file_path": "notes/forms_of_business_organisation_class12.pdf",
+        "slug": "forms-of-business-organisation-class-12",
+        "description": "Compare sole proprietorship, family business, partnership, cooperatives and company structures using decision cases.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "188": {
+        "title": "Business Environment",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 3",
+        "file_path": "notes/business_environment_class12.pdf",
+        "slug": "business-environment-class-12",
+        "description": "Recognise economic, social, technological, political and legal forces and apply them to business decisions.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "189": {
+        "title": "Principles of Management",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 4",
+        "file_path": "notes/principles_of_management_class12.pdf",
+        "slug": "principles-of-management-class-12",
+        "description": "Apply Fayol’s management principles and Taylor’s scientific management to decision cases.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "190": {
+        "title": "Financial Management",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 5",
+        "file_path": "notes/financial_management_class12.pdf",
+        "slug": "financial-management-class-12",
+        "description": "Compare investment, financing and dividend decisions, leverage and working capital.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "191": {
+        "title": "Marketing",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 6",
+        "file_path": "notes/marketing_class12.pdf",
+        "slug": "marketing-class-12",
+        "description": "Distinguish marketing and selling, compare marketing philosophies, and apply the 4Ps.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "192": {
+        "title": "Consumer Protection",
+        "class_level": "12",
+        "subject": "Business Studies",
+        "chapter": "Chapter 7",
+        "file_path": "notes/consumer_protection_class12.pdf",
+        "slug": "consumer-protection-class-12",
+        "description": "Apply consumer rights to Business Studies cases and distinguish individual redress from consumer-wide enforcement.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "193": {
+        "title": "Basic Accounting Terms",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 1",
+        "file_path": "notes/basic_accounting_terms_class12.pdf",
+        "slug": "basic-accounting-terms-class-12",
+        "description": "Build accounting vocabulary and classify business events with a worked accounting equation.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "194": {
+        "title": "Theory Base of Accounting",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 2",
+        "file_path": "notes/theory_base_of_accounting_class12.pdf",
+        "slug": "theory-base-of-accounting-class-12",
+        "description": "Apply accounting concepts, cash and accrual bases, standards and elementary GST principles.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "195": {
+        "title": "Recording of Transactions",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 3",
+        "file_path": "notes/recording_of_transactions_class12.pdf",
+        "slug": "recording-of-transactions-class-12",
+        "description": "Prepare journals, ledgers and special-purpose books from business documents with GST-style examples.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "196": {
+        "title": "Bank Reconciliation Statement",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 4",
+        "file_path": "notes/bank_reconciliation_statement_class12.pdf",
+        "slug": "bank-reconciliation-statement-class-12",
+        "description": "Reconcile adjusted cash book and bank statement balances, including time differences and overdrafts.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "197": {
+        "title": "Depreciation",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 5",
+        "file_path": "notes/depreciation_class12.pdf",
+        "slug": "depreciation-class-12",
+        "description": "Calculate and record straight-line and written-down-value depreciation, disposal, provisions and reserves.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "198": {
+        "title": "Financial Statements",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 6",
+        "file_path": "notes/financial_statements_class12.pdf",
+        "slug": "financial-statements-class-12",
+        "description": "Prepare trading, profit and loss and balance-sheet figures for a sole proprietor, including adjustments.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "199": {
+        "title": "Partnership Accounts",
+        "class_level": "12",
+        "subject": "Accountancy",
+        "chapter": "Chapter 7",
+        "file_path": "notes/partnership_accounts_class12.pdf",
+        "slug": "partnership-accounts-class-12",
+        "description": "Study appropriation, changes in profit-sharing ratio, goodwill and dissolution of partnership firms.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "200": {
+        "title": "Introduction to Microeconomics",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/introduction_to_microeconomics_class12.pdf",
+        "slug": "introduction-to-microeconomics-class-12",
+        "description": "Understand scarcity, opportunity cost and production possibility curves with examples and exam practice.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "201": {
+        "title": "Consumer Behaviour",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/consumer_behaviour_class12.pdf",
+        "slug": "consumer-behaviour-class-12",
+        "description": "Study utility, consumer equilibrium, demand curves and price elasticity with solved numeric examples.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "202": {
+        "title": "Producer Behaviour and Supply",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/producer_behaviour_and_supply_class12.pdf",
+        "slug": "producer-behaviour-and-supply-class-12",
+        "description": "Use production, cost and revenue schedules to find equilibrium and understand supply.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "203": {
+        "title": "Forms of Market",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/forms_of_market_class12.pdf",
+        "slug": "forms-of-market-class-12",
+        "description": "Compare market forms and solve perfect-competition equilibria, ceilings and floors.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "204": {
+        "title": "National Income Accounting",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/national_income_accounting_class12.pdf",
+        "slug": "national-income-accounting-class-12",
+        "description": "Calculate GDP and national income using value added, income and expenditure, with solved conversions.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "205": {
+        "title": "Money and Banking",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/money_and_banking_class12.pdf",
+        "slug": "money-and-banking-class-12",
+        "description": "Explain money, the creation of bank deposits and central-bank policy using the textbook model.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "206": {
+        "title": "Indian Economic Development",
+        "class_level": "12",
+        "subject": "Economics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/indian_economic_development_class12.pdf",
+        "slug": "indian-economic-development-class-12",
+        "description": "Trace Indian planning and reforms, and compare development outcomes beyond aggregate income.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "207": {
+        "title": "Early Societies",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 1",
+        "file_path": "notes/early_societies_class12.pdf",
+        "slug": "early-societies-class-12",
+        "description": "world history notes on Mesopotamian cities, trade, writing and how historians use tablets.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "208": {
+        "title": "Empires",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 2",
+        "file_path": "notes/empires_class12.pdf",
+        "slug": "empires-class-12",
+        "description": "notes comparing the Roman and Mongol empires, their economies, institutions, routes and historical sources.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "209": {
+        "title": "Changing Traditions",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 3",
+        "file_path": "notes/changing_traditions_class12.pdf",
+        "slug": "changing-traditions-class-12",
+        "description": "notes on Europe’s three orders, feudal relationships, the Renaissance, religious reform and scientific change.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "210": {
+        "title": "Towards Modernisation",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 4",
+        "file_path": "notes/towards_modernisation_class12.pdf",
+        "slug": "towards-modernisation-class-12",
+        "description": "notes on settler colonialism and Indigenous displacement, along with Japan’s and China’s paths to modernisation.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "211": {
+        "title": "Colonialism and the Countryside",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 9",
+        "file_path": "notes/colonialism_and_the_countryside_class12.pdf",
+        "slug": "colonialism-and-the-countryside-class-12",
+        "description": "Notes on colonial agrarian change, Bengal’s Permanent Settlement, the Santhals, Deccan debt and official archives.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "212": {
+        "title": "Rebels and the Raj",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 10",
+        "file_path": "notes/rebels_and_the_raj_class12.pdf",
+        "slug": "rebels-and-the-raj",
+        "description": "Class 12 Rebels and the Raj notes on the revolt of 1857, Awadh, rebel proclamations, British rule and visual sources, with a timeline and practice answers."
+    },
+    "213": {
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "class_level": "12",
+        "subject": "History",
+        "chapter": "Chapter 11",
+        "file_path": "notes/mahatma_gandhi_and_the_nationalist_movement_class12.pdf",
+        "slug": "mahatma-gandhi-and-the-nationalist-movement-class-12",
+        "description": "Notes on Gandhi’s methods, mass movements, the Salt March, Quit India and how historians read movement records.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "214": {
+        "title": "Geography as a Discipline",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 1",
+        "file_path": "notes/geography_as_a_discipline_class12.pdf",
+        "slug": "geography-as-a-discipline-class-12",
+        "description": "Geography notes on the discipline, spatial patterns, scale, branch connections and geographical enquiry.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "215": {
+        "title": "The Earth",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 2",
+        "file_path": "notes/the_earth_class12.pdf",
+        "slug": "the-earth-class-12",
+        "description": "notes on Earth formation and layers, seismic evidence, continental drift, seafloor spreading and plate tectonics.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "216": {
+        "title": "Landforms",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 3",
+        "file_path": "notes/landforms_class12.pdf",
+        "slug": "landforms-class-12",
+        "description": "notes on weathering, mass movement, soil formation and river and wind landforms, with a sediment case study.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "217": {
+        "title": "Climate",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 4",
+        "file_path": "notes/climate_class12.pdf",
+        "slug": "climate-class-12",
+        "description": "notes on the atmosphere, radiation, temperature, circulation, humidity, precipitation and a heat-budget exercise.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "218": {
+        "title": "Water (Oceans)",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 5",
+        "file_path": "notes/water_oceans__class12.pdf",
+        "slug": "water-oceans-class-12",
+        "description": "notes on water cycle, ocean-floor features, temperature, salinity, waves, tides and currents.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "219": {
+        "title": "Life on the Earth",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 6",
+        "file_path": "notes/life_on_the_earth_class12.pdf",
+        "slug": "life-on-the-earth-class-12",
+        "description": "Geography project notes on biodiversity, threats, conservation strategies and original fieldwork interpretation.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "220": {
+        "title": "India - Physical Environment",
+        "class_level": "12",
+        "subject": "Geography",
+        "chapter": "Chapter 7",
+        "file_path": "notes/india_physical_environment_class12.pdf",
+        "slug": "india-physical-environment-class-12",
+        "description": "notes on India’s location, physiographic regions, rivers, monsoon, natural vegetation and disaster geography.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "221": {
+        "title": "Political Theory: An Introduction",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 1",
+        "file_path": "notes/political_theory_an_introduction_class12.pdf",
+        "slug": "political-theory-an-introduction-class-12",
+        "description": "Political Theory notes on politics, normative claims, contrasting ideals and testing arguments through public decisions.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "222": {
+        "title": "Freedom",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 2",
+        "file_path": "notes/freedom_class12.pdf",
+        "slug": "freedom-class-12",
+        "description": "notes on freedom, justified limits, Mill’s harm principle and positive and negative liberty.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "223": {
+        "title": "Equality",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 3",
+        "file_path": "notes/equality_class12.pdf",
+        "slug": "equality-class-12",
+        "description": "notes on moral equality, opportunity, dimensions of inequality, feminism, socialism and corrective measures.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "224": {
+        "title": "Social Justice",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 4",
+        "file_path": "notes/social_justice_class12.pdf",
+        "slug": "social-justice-class-12",
+        "description": "Social Justice notes on equal treatment, proportionality, special needs, Rawls and public policy.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "225": {
+        "title": "Rights",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 5",
+        "file_path": "notes/rights_class12.pdf",
+        "slug": "rights-class-12",
+        "description": "Rights notes on justified claims, moral and legal status, kinds of rights and responsibilities.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "226": {
+        "title": "Citizenship",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 6",
+        "file_path": "notes/citizenship_class12.pdf",
+        "slug": "citizenship-class-12",
+        "description": "Citizenship notes on equal membership, migrants, refugees, universal citizenship and global commitments.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "227": {
+        "title": "Nationalism",
+        "class_level": "12",
+        "subject": "Political Science",
+        "chapter": "Chapter 7",
+        "file_path": "notes/nationalism_class12.pdf",
+        "slug": "nationalism-class-12",
+        "description": "Nationalism notes on nation and state, self-determination, anti-colonial solidarity and pluralism.",
+        "curriculum_label": "Class XI foundation"
+    },
+    "228": {
+        "title": "Reading Comprehension",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 1",
+        "file_path": "notes/reading_comprehension_class12.pdf",
+        "slug": "reading-comprehension-class-12",
+        "description": "Class 12 unseen passage, case-based comprehension, inference and vocabulary with model answers.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "229": {
+        "title": "Creative Writing Skills",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 2",
+        "file_path": "notes/creative_writing_skills_class12.pdf",
+        "slug": "creative-writing-skills-class-12",
+        "description": "Class 12 notices, invitations and replies, letters, reports and articles with worked formats.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "230": {
+        "title": "Grammar",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 3",
+        "file_path": "notes/grammar_class12.pdf",
+        "slug": "grammar-class-12",
+        "description": "Grammar and proofreading practice for Class 12 formal writing, with short editing exercises.",
+        "curriculum_label": "Supplementary topic"
+    },
+    "231": {
+        "title": "Literature - Prose",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 4",
+        "file_path": "notes/literature_prose_class12.pdf",
+        "slug": "literature-prose-class-12",
+        "description": "Class 12 Flamingo prose guides covering all eight selections with thematic comparisons and model answers.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "232": {
+        "title": "Literature - Poetry",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 5",
+        "file_path": "notes/literature_poetry_class12.pdf",
+        "slug": "literature-poetry-class-12",
+        "description": "Class 12 Flamingo poetry notes on imagery, voice and the five prescribed poems with model answers.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "233": {
+        "title": "Supplementary Reader",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 6",
+        "file_path": "notes/supplementary_reader_class12.pdf",
+        "slug": "supplementary-reader-class-12",
+        "description": "Class 12 Vistas notes on all six selections, including the two pieces in Memories of Childhood.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "234": {
+        "title": "Listening and Speaking Skills",
+        "class_level": "12",
+        "subject": "English",
+        "chapter": "Chapter 7",
+        "file_path": "notes/listening_and_speaking_skills_class12.pdf",
+        "slug": "listening-and-speaking-skills-class-12",
+        "description": "Class 12 English listening, speaking and project preparation with an original oral exercise.",
+        "curriculum_label": "Class XII study guide"
+    },
+    "235": {
+        "title": "Gadya Khand",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 1",
+        "file_path": "notes/gadya_khand_class12.pdf",
+        "slug": "gadya-khand-class-12",
+        "description": "आरोह भाग 2 के निर्धारित गद्य-पाठों की प्रसंगवार समझ और नमूना उत्तर।",
+        "curriculum_label": "Class XII study guide"
+    },
+    "236": {
+        "title": "Kavya Khand",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 2",
+        "file_path": "notes/kavya_khand_class12.pdf",
+        "slug": "kavya-khand-class-12",
+        "description": "आरोह भाग 2 काव्य के निर्धारित पाठ, भाव, बिंब और मॉडल प्रश्न।",
+        "curriculum_label": "Class XII study guide"
+    },
+    "237": {
+        "title": "Vyakaran",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 3",
+        "file_path": "notes/vyakaran_class12.pdf",
+        "slug": "vyakaran-class-12",
+        "description": "कक्षा 12 के लेखन के लिए व्याकरण, वाक्य-संगति और संपादन का अभ्यास।",
+        "curriculum_label": "Supplementary topic"
+    },
+    "238": {
+        "title": "Rachna",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 4",
+        "file_path": "notes/rachna_class12.pdf",
+        "slug": "rachna-class-12",
+        "description": "अप्रत्याशित विषयों पर 120 शब्दों का सृजनात्मक लेखन, रूपरेखा और मौलिक मॉडल।",
+        "curriculum_label": "Class XII study guide"
+    },
+    "239": {
+        "title": "Apthit Gadyansh",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 5",
+        "file_path": "notes/apthit_gadyansh_class12.pdf",
+        "slug": "apthit-gadyansh-class-12",
+        "description": "कक्षा 12 अपठित गद्य और पद्य के लिए बोध, अनुमान और उत्तर सहित मौलिक अंश।",
+        "curriculum_label": "Class XII study guide"
+    },
+    "240": {
+        "title": "Abhivyakti aur Madhyam",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 6",
+        "file_path": "notes/abhivyakti_aur_madhyam_class12.pdf",
+        "slug": "abhivyakti-aur-madhyam-class-12",
+        "description": "कक्षा 12 अभिव्यक्ति और माध्यम के पाठ 3, 4, 5, 11, 12 और 13 का अभ्यास।",
+        "curriculum_label": "Class XII study guide"
+    },
+    "241": {
+        "title": "Vitan",
+        "class_level": "12",
+        "subject": "Hindi",
+        "chapter": "Chapter 7",
+        "file_path": "notes/vitan_class12.pdf",
+        "slug": "vitan-class-12",
+        "description": "वितान भाग 2 के निर्धारित पाठ सिल्वर वैडिंग, जूझ और अतीत में दबे पाँव।",
+        "curriculum_label": "Class XII study guide"
+    }
+}

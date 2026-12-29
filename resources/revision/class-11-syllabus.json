@@ -1,0 +1,62 @@
+{
+    "Physics": {
+        "coverage": "Kinematics, laws of motion, work and energy, and thermodynamics. Electromagnetism, optics and modern physics are marked as Class XII material.",
+        "gaps": "Units and measurements, rotational motion, gravitation, properties of matter, kinetic theory, oscillations and waves.",
+        "source": "Physics"
+    },
+    "Chemistry": {
+        "coverage": "Atomic structure, bonding, thermodynamics, equilibrium, organic principles and hydrocarbons. Gas laws and ideal-gas deviations are formative topics. The liquid-state material is additional reading.",
+        "gaps": "Basic concepts and stoichiometry, periodicity and redox reactions.",
+        "source": "Chemistry"
+    },
+    "Mathematics": {
+        "coverage": "Sets and functions, selected algebra, coordinate geometry, limits and derivatives, statistics and probability. Mathematical Reasoning is an older-edition guide.",
+        "gaps": "The broad guides group several chapters together. Use the official syllabus and textbook exercises to check the full subtopic list and practice requirements.",
+        "source": "Maths"
+    },
+    "Biology": {
+        "coverage": "Unit guides for all five Class XI theory units, from diversity through human physiology. Genetics and Evolution and Ecology are marked as Class XII material.",
+        "gaps": "Use the prescribed textbook for full chapter diagrams, examples of organisms and the separate practical syllabus.",
+        "source": "Biology"
+    },
+    "Accountancy": {
+        "coverage": "Accounting terms and theory, transactions, bank reconciliation, depreciation and sole-proprietor financial statements. Partnership accounting is marked as Class XII material.",
+        "gaps": "Check trial balance and rectification, provisions and reserves, incomplete records, and project work separately.",
+        "source": "Accountancy"
+    },
+    "Business Studies": {
+        "coverage": "Foundations of business and forms of business organisation. Five other existing guides cover Class XII topics such as marketing and management.",
+        "gaps": "Public and global enterprises, business services, emerging modes, social responsibility, sources of business finance, small business, trade and project work.",
+        "source": "BusinessStudies"
+    },
+    "Economics": {
+        "coverage": "Four guides cover the Introductory Microeconomics strand. National income, money and banking, and Indian Economic Development are Class XII guides.",
+        "gaps": "Statistics for Economics is a separate Class XI strand worth 40 of the 80 theory marks. Its data, averages, correlation and index-number topics need their own coverage.",
+        "source": "Economics"
+    },
+    "History": {
+        "coverage": "The four broad World History sections guide you through the seven prescribed themes. Three Indian History guides remain accessible as Class XII material.",
+        "gaps": "Practise the specified map work and project separately from the world-history theme notes.",
+        "source": "History"
+    },
+    "Geography": {
+        "coverage": "Guides for physical geography and India’s physical environment. The biodiversity and conservation topic has an internal assessment component.",
+        "gaps": "Check the assessed maps, practical work and project tasks separately. The broad guides bring together material from several textbook chapters.",
+        "source": "Geography"
+    },
+    "Political Science": {
+        "coverage": "Seven guides on Political Theory, from its introduction through Nationalism.",
+        "gaps": "Secularism and the entire Indian Constitution at Work book sit outside the original chapter list.",
+        "source": "PoliticalScience"
+    },
+    "English": {
+        "coverage": "Reading, note-making, grammar, writing, all prescribed Hornbill and Snapshots selections, and listening and speaking. These are English Core study guides.",
+        "gaps": "Use your school’s assigned project and the CBSE internal assessment criteria alongside these notes.",
+        "source": "English_Core"
+    },
+    "Hindi": {
+        "coverage": "हिंदी (आधार) के अपठित बोध, लेखन, आरोह भाग 1 और वितान भाग 1 की अध्ययन सामग्री। व्याकरण का पन्ना भाषा-अभ्यास के लिए है।",
+        "gaps": "श्रवण, वाचन और विद्यालय का निर्धारित परियोजना कार्य अलग से करें। निर्धारित और हटाए गए अंशों की पुष्टि पाठ्यक्रम से करें।",
+        "source": "Hindi_Core"
+    }
+}

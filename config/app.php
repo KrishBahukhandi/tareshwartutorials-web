@@ -13,6 +13,8 @@ return [
     |
     */
 
+    'bundled_notes_only' => env('BUNDLED_NOTES_ONLY', false),
+
     'name' => env('APP_NAME', 'Laravel'),
 
     /*

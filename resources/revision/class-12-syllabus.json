@@ -1,0 +1,62 @@
+{
+    "Physics": {
+        "coverage": "The Electromagnetism, Optics and Modern Physics guides group all nine Class XII units. Mechanics and thermodynamics entries are Class XI foundations.",
+        "gaps": "Use the official chapter list for detailed derivations, diagrams and the separate practical syllabus.",
+        "source": "Physics"
+    },
+    "Chemistry": {
+        "coverage": "The existing URLs cover Class XI foundations and supplementary gas and liquid properties. The guides connect those concepts to Class XII examples.",
+        "gaps": "Class XII still needs its own guides on Solutions, Electrochemistry, Chemical Kinetics, d- and f-Block Elements, Coordination Compounds, Haloalkanes and Haloarenes, Alcohols, Phenols and Ethers, Aldehydes, Ketones and Carboxylic Acids, Amines, and Biomolecules.",
+        "source": "Chemistry"
+    },
+    "Mathematics": {
+        "coverage": "Relations and inverse trigonometric functions, matrices and determinants, calculus and probability have Class XII coverage. Coordinate Geometry introduces Class XII spatial lines. Mathematical Reasoning and Statistics are foundation or supplementary topics.",
+        "gaps": "Vectors and Three-Dimensional Geometry need a dedicated guide. The legacy catalog has no Linear Programming entry.",
+        "source": "Maths"
+    },
+    "Biology": {
+        "coverage": "Genetics and Evolution and Ecology and Environment match Class XII units. The other five Biology guides are Class XI foundations.",
+        "gaps": "Reproduction, Biology and Human Welfare, and Biotechnology and Its Applications lack dedicated guides here. Check the practical syllabus separately.",
+        "source": "Biology"
+    },
+    "Accountancy": {
+        "coverage": "Partnership Accounts covers key Class XII topics. Financial Statements introduces the analysis of company statements and cash flow. The other guides cover Class XI accounting fundamentals.",
+        "gaps": "The catalog lacks a dedicated Accounting for Companies guide on shares and debentures. Check the complete Financial Statement Analysis or Computerised Accounting option listed by your school.",
+        "source": "Accountancy"
+    },
+    "Business Studies": {
+        "coverage": "The Class XII guides cover business environment, management principles, financial management, marketing and consumer protection. Two guides cover Class XI foundations.",
+        "gaps": "The legacy catalog lacks dedicated entries on the nature and significance of management, planning, organising, staffing, directing, controlling and financial markets.",
+        "source": "BusinessStudies"
+    },
+    "Economics": {
+        "coverage": "Class XII coverage includes national income, money and banking, and an Indian Economic Development guide. The four microeconomics entries are Class XI foundations.",
+        "gaps": "Determination of Income and Employment, Government Budget and the Economy, and Balance of Payments need dedicated entries. Use the syllabus for the full Indian Economic Development topic list.",
+        "source": "Economics"
+    },
+    "History": {
+        "coverage": "Class XII themes 9–11 cover the colonial countryside, the 1857 rebellion and the nationalist movement. The four world-history guides are Class XI foundations.",
+        "gaps": "Themes 1–8 and Framing the Constitution lack dedicated guides. Use the official syllabus for the prescribed maps and project.",
+        "source": "History"
+    },
+    "Geography": {
+        "coverage": "The existing guides are Class XI physical geography foundations. They connect landforms, climate and other topics to settlement, trade and resource use.",
+        "gaps": "Fundamentals of Human Geography and India: People and Economy are the Class XII theory books. Check the official theory, map and practical requirements.",
+        "source": "Geography"
+    },
+    "Political Science": {
+        "coverage": "These seven Political Theory entries are Class XI foundations with case applications relevant to Class XII.",
+        "gaps": "Contemporary World Politics and Politics in India Since Independence are the two Class XII books. Neither has a dedicated guide series in the legacy catalog.",
+        "source": "PoliticalScience"
+    },
+    "English": {
+        "coverage": "English Core guides cover reading, writing, the prescribed Flamingo and Vistas selections, and speaking and listening. The grammar guide supports editing and written accuracy.",
+        "gaps": "Use your school’s project instructions alongside the CBSE assessment criteria.",
+        "source": "English_Core"
+    },
+    "Hindi": {
+        "coverage": "हिंदी (आधार) के अपठित बोध, लेखन, आरोह भाग 2 और वितान भाग 2 की अध्ययन सामग्री। व्याकरण का पन्ना भाषा-अभ्यास के लिए है।",
+        "gaps": "श्रवण, वाचन और विद्यालय का निर्धारित परियोजना कार्य अलग से करें। निर्धारित पाठों की पुष्टि पाठ्यक्रम से करें।",
+        "source": "Hindi_Core"
+    }
+}

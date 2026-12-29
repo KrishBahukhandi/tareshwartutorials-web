@@ -8,18 +8,32 @@ PORT="${PORT:-10000}"
 sed -i "s/Listen 80/Listen ${PORT}/" /etc/apache2/ports.conf
 sed -i "s/__PORT__/${PORT}/" /etc/apache2/sites-available/000-default.conf
 
-# Config/route/view caches depend on real env vars, which only exist at
-# runtime on Render (not during `docker build`), so caching happens here.
-php artisan config:cache
-php artisan route:cache
-php artisan view:cache
+if [ "${NOTES_RUNTIME:-bundled}" = "bundled" ]; then
+    export BUNDLED_NOTES_ONLY=true
+    export DB_CONNECTION=sqlite
+    export DB_URL=
+    export DB_DATABASE="$PWD/storage/app/private/notes.sqlite"
+    export FILESYSTEM_DISK=local
+    export PUBLIC_FILES_DISK=public
+    export CACHE_STORE=file
+    export SESSION_DRIVER=file
+    export QUEUE_CONNECTION=sync
+    export APP_DEBUG=false
 
-# Safe to run on every boot: Laravel's migrator only applies pending
-# migrations, so this is a no-op once the schema is already current.
-php artisan migrate --force
+    install -d -o www-data -g www-data "$(dirname "$DB_DATABASE")"
+    touch "$DB_DATABASE"
+    chown www-data:www-data "$DB_DATABASE"
+fi
 
-# Only meaningful when PUBLIC_FILES_DISK=public; harmless otherwise.
-php artisan storage:link || true
+php artisan config:cache --no-interaction
+php artisan migrate --force --no-interaction
+php artisan db:seed --class=ChapterNotesSeeder --force --no-interaction
+php artisan route:cache --no-interaction
+php artisan view:cache --no-interaction
+
+if [ "${NOTES_RUNTIME:-bundled}" != "bundled" ]; then
+    php artisan storage:link --no-interaction
+fi
 
 # Render's free tier spins the service down after ~15 min without inbound
 # traffic, giving the next visitor a 20s+ cold start. Requesting our own

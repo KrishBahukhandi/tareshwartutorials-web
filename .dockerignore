@@ -24,3 +24,8 @@ npm-debug.log
 *.md
 .editorconfig
 .styleci.yml
+
+bootstrap/cache/*.php
+database/*.sqlite*
+public/build
+public/hot

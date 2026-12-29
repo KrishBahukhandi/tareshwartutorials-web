@@ -9,11 +9,11 @@ COPY . .
 RUN composer dump-autoload --optimize --no-dev
 
 # ─── Stage 2: Frontend assets (Vite + Tailwind) ────────────────────────────
-FROM node:20-alpine AS node
+FROM node:22-alpine AS node
 
 WORKDIR /app
 COPY package.json package-lock.json* ./
-RUN npm install
+RUN npm ci
 
 COPY . .
 RUN npm run build
@@ -36,6 +36,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         zip \
         intl \
         opcache \
+    && php -r 'exit(extension_loaded("pdo_sqlite") ? 0 : 1);' \
     && a2enmod rewrite \
     && mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini" \
     && rm -rf /var/lib/apt/lists/*

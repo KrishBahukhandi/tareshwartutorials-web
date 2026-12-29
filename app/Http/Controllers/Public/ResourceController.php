@@ -4,140 +4,98 @@ namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
 use App\Models\FreeResource;
+use App\Support\BundledChapters;
+use App\Support\NoteCatalog;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\View\View;
+use League\Flysystem\FilesystemException;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class ResourceController extends Controller
 {
-    /** Browse notes — filter by class + subject. */
+    public function home(): View
+    {
+        $notes = NoteCatalog::all();
+        $classes = $notes->groupBy('class_level');
+        $featured = $notes->sortByDesc(fn (FreeResource $note): int => $note->view_count + $note->download_count)
+            ->unique('subject')->take(6);
+
+        return view('public.home', compact('classes', 'featured'));
+    }
+
     public function index(Request $request): View
     {
         $classLevel = $request->query('class', '10');
         $subject = $request->query('subject');
+        abort_unless(is_string($classLevel) && in_array($classLevel, ['10', '11', '12'], true), 404);
+        abort_if($subject !== null && ! is_string($subject), 404);
 
-        $query = FreeResource::published()
-            ->where('class_level', $classLevel)
-            ->orderBy('subject')
-            ->orderBy('chapter');
-
+        $subjects = NoteCatalog::all()->where('class_level', $classLevel)->groupBy('subject');
         if ($subject) {
-            $query->where('subject', $subject);
+            abort_unless($subjects->has($subject) || in_array($subject, FreeResource::subjectsForClass($classLevel), true), 404);
         }
 
-        $resources = $query->get();
-        $taxonomy = FreeResource::ncertSubjectsByClass();
-        $subjects = FreeResource::subjectsForClass($classLevel);
+        $syllabus = BundledChapters::syllabus($classLevel);
 
-        return view('public.resources.index', compact(
-            'resources', 'taxonomy', 'classLevel', 'subject', 'subjects'
-        ));
+        return view('public.resources.index', compact('subjects', 'classLevel', 'subject', 'syllabus'));
     }
 
-    /** Browse PYQs — pick a subject, then filter by class + subject. */
-    public function pyqs(Request $request): View
-    {
-        $classLevel = $request->query('class', '10');
-
-        // Ensure only class 10 and 12 are valid for PYQs based on user request
-        if (! in_array($classLevel, ['10', '12'])) {
-            $classLevel = '10';
-        }
-
-        $subjects = FreeResource::pyqSubjectsForClass($classLevel);
-
-        $subject = $request->query('subject');
-        if ($subject && ! in_array($subject, $subjects)) {
-            $subject = null;
-        }
-
-        $counts = FreeResource::published()
-            ->where('type', 'pyq')
-            ->where('class_level', $classLevel)
-            ->selectRaw('subject, count(*) as aggregate')
-            ->groupBy('subject')
-            ->pluck('aggregate', 'subject');
-
-        $resources = collect();
-
-        if ($subject) {
-            $resources = FreeResource::published()
-                ->where('type', 'pyq')
-                ->where('class_level', $classLevel)
-                ->where('subject', $subject)
-                ->orderBy('year', 'desc')
-                ->get();
-        }
-
-        return view('public.resources.pyqs', compact('resources', 'classLevel', 'subject', 'subjects', 'counts'));
-    }
-
-    /** Browse Assignments — pick a subject, then filter by class + subject. */
-    public function assignments(Request $request): View
-    {
-        $classLevel = $request->query('class', '10');
-
-        if (! in_array($classLevel, ['10', '12'])) {
-            $classLevel = '10';
-        }
-
-        $subjects = FreeResource::assignmentSubjectsForClass($classLevel);
-
-        $subject = $request->query('subject');
-        if ($subject && ! in_array($subject, $subjects)) {
-            $subject = null;
-        }
-
-        $counts = FreeResource::published()
-            ->where('type', 'assignment')
-            ->where('class_level', $classLevel)
-            ->selectRaw('subject, count(*) as aggregate')
-            ->groupBy('subject')
-            ->pluck('aggregate', 'subject');
-
-        $resources = collect();
-
-        if ($subject) {
-            $resources = FreeResource::published()
-                ->where('type', 'assignment')
-                ->where('class_level', $classLevel)
-                ->where('subject', $subject)
-                ->orderBy('chapter')
-                ->get();
-        }
-
-        return view('public.resources.assignments', compact('resources', 'classLevel', 'subject', 'subjects', 'counts'));
-    }
-
-    /** View a single resource — inline PDF viewer. */
     public function show(FreeResource $freeResource): View
     {
-        $isAdminPreview = auth()->check() && auth()->user()->isAdmin();
-
-        abort_unless($freeResource->is_published || $isAdminPreview, 404);
-
-        // Increment the view count for real public views only, not admin previews.
-        if ($freeResource->is_published) {
-            $freeResource->increment('view_count');
-        }
-
-        $related = FreeResource::published()
+        abort_unless($freeResource->isPublishedNote(), 404);
+        $related = NoteCatalog::all()
             ->where('class_level', $freeResource->class_level)
             ->where('subject', $freeResource->subject)
-            ->where('id', '!=', $freeResource->id)
-            ->limit(5)
-            ->get();
+            ->where('id', '!=', $freeResource->id);
+
+        if (! config('app.bundled_notes_only')) {
+            defer(fn () => FreeResource::whereKey($freeResource)->toBase()->increment('view_count'));
+        }
 
         return view('public.resources.show', compact('freeResource', 'related'));
     }
 
-    /** Direct PDF download. */
-    public function download(FreeResource $freeResource): StreamedResponse
+    public function download(Request $request, FreeResource $freeResource): StreamedResponse|BinaryFileResponse|Response
     {
-        abort_unless($freeResource->is_published, 404);
-        $freeResource->increment('download_count');
+        abort_unless($freeResource->isPublishedNote(), 404);
 
-        return Storage::disk(config('filesystems.public_files'))->download($freeResource->file_path);
+        $disposition = $request->boolean('preview') ? 'inline' : 'attachment';
+        $chapter = $freeResource->chapterSlug();
+        if ($chapter) {
+            $response = response()->download(resource_path("revision/{$chapter}.pdf"), "{$chapter}.pdf", [], $disposition);
+        } else {
+            $response = $this->storedPdf($freeResource, $disposition);
+        }
+
+        if (! config('app.bundled_notes_only') && $disposition === 'attachment' && $response->isSuccessful() && ! $request->isMethod('HEAD')) {
+            defer(fn () => FreeResource::whereKey($freeResource)->toBase()->increment('download_count'));
+        }
+
+        return $response;
+    }
+
+    private function storedPdf(FreeResource $freeResource, string $disposition): StreamedResponse|Response
+    {
+        try {
+            $stream = Storage::disk(config('filesystems.public_files'))->readStream($freeResource->file_path);
+        } catch (FilesystemException $exception) {
+            report($exception);
+            $stream = null;
+        }
+
+        if (! is_resource($stream)) {
+            return response()->view('errors.404', ['note' => $freeResource], 404);
+        }
+
+        return response()->streamDownload(function () use ($stream): void {
+            try {
+                fpassthru($stream);
+            } finally {
+                fclose($stream);
+            }
+        }, basename($freeResource->file_path), ['Content-Type' => 'application/pdf'], $disposition);
     }
 }

@@ -13,7 +13,7 @@ class ForgotPasswordController extends Controller
 {
     public function show(): View|RedirectResponse
     {
-        if (Auth::check()) {
+        if (Auth::user()?->isAdmin() && Auth::user()->is_active) {
             return redirect()->route('login');
         }
 
@@ -26,7 +26,7 @@ class ForgotPasswordController extends Controller
             'email' => ['required', 'email'],
         ]);
 
-        $status = Password::sendResetLink($request->only('email'));
+        $status = Password::sendResetLink([...$request->only('email'), 'role' => 'admin', 'is_active' => true]);
 
         return $status === Password::RESET_LINK_SENT
             ? back()->with('status', __($status))

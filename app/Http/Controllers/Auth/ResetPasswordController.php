@@ -15,7 +15,7 @@ class ResetPasswordController extends Controller
 {
     public function show(Request $request, string $token): View|RedirectResponse
     {
-        if (Auth::check()) {
+        if (Auth::user()?->isAdmin() && Auth::user()->is_active) {
             return redirect()->route('login');
         }
 
@@ -34,7 +34,7 @@ class ResetPasswordController extends Controller
         ]);
 
         $status = PasswordBroker::reset(
-            $request->only('email', 'password', 'password_confirmation', 'token'),
+            [...$request->only('email', 'password', 'password_confirmation', 'token'), 'role' => 'admin', 'is_active' => true],
             function (User $user) use ($request): void {
                 $user->forceFill([
                     'password' => $request->password,
