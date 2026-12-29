@@ -21,7 +21,7 @@ jobs:
           docker run --detach --name notes-release --publish 127.0.0.1:8080:10000 \
             --env APP_ENV=production \
             --env "APP_KEY=base64:$(openssl rand -base64 32)" \
-            --env APP_URL=http://127.0.0.1:8080 \
+            --env NOTES_PUBLIC_URL=http://127.0.0.1:8080 \
             --env DB_CONNECTION=pgsql \
             --env DB_URL=pgsql://offline:offline@127.0.0.1:1/offline \
             --env PUBLIC_FILES_DISK=supabase \
@@ -49,7 +49,8 @@ jobs:
           with urlopen(origin + "/sitemap.xml", timeout=10) as response:
               sitemap = ElementTree.fromstring(response.read())
           urls = {element.text for element in sitemap.iter("{*}loc")}
-          assert {f"{origin}/notes/{note}" for note in range(6, 242)} <= urls
+          missing = {f"{origin}/notes/{note}" for note in range(6, 242)} - urls
+          assert not missing, {"missing": len(missing), "first_sitemap_urls": sorted(urls)[:4]}
           for note, slug in [(58, "consumer-rights"), (212, "rebels-and-the-raj")]:
               with urlopen(f"{origin}/notes/{note}", timeout=10) as response:
                   assert b"In this chapter" in response.read()

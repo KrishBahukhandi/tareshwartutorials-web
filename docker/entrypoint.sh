@@ -19,6 +19,7 @@ if [ "${NOTES_RUNTIME:-bundled}" = "bundled" ]; then
     export SESSION_DRIVER=file
     export QUEUE_CONNECTION=sync
     export APP_DEBUG=false
+    export APP_URL="${NOTES_PUBLIC_URL:-https://app.tareshwartutorials.com}"
 
     install -d -o www-data -g www-data "$(dirname "$DB_DATABASE")"
     touch "$DB_DATABASE"

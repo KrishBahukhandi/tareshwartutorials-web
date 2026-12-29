@@ -7,6 +7,7 @@ use App\Policies\EnrollmentPolicy;
 use Illuminate\Database\Eloquent\Builder as EloquentBuilder;
 use Illuminate\Database\Query\Builder as QueryBuilder;
 use Illuminate\Support\Facades\Gate;
+use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
 
 class AppServiceProvider extends ServiceProvider
@@ -25,6 +26,12 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Gate::policy(Enrollment::class, EnrollmentPolicy::class);
+
+        if (config('app.bundled_notes_only')) {
+            $origin = config('app.url');
+            URL::useOrigin($origin);
+            URL::forceScheme(parse_url($origin, PHP_URL_SCHEME));
+        }
 
         $this->registerCaseInsensitiveLikeMacros();
     }
