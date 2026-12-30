@@ -1,5 +1,6 @@
 @section('outline')
     <ol>
+        <li><a href="#project">Consumer Rights project checklist</a></li>
         <li><a href="#marketplace">Consumers in the marketplace</a></li>
         <li><a href="#movement">The consumer movement</a></li>
         <li><a href="#rights">The six consumer rights</a></li>
@@ -12,6 +13,20 @@
     <summary>In this chapter</summary>
     @yield('outline')
 </details>
+
+<p class="takeaway"><strong>CBSE Class 10 project work, 2026–27.</strong> Consumer Rights is one of the Social Science project options. Use the <a href="#project">project checklist</a> to plan your own investigation, and follow your teacher’s instructions for the final submission.</p>
+
+<div id="project" class="mt-8 scroll-mt-24 border-t border-(--line) pt-6 print:hidden" role="region" aria-labelledby="consumer-project-heading">
+    <h2 id="consumer-project-heading">Consumer Rights project checklist</h2>
+    <p><strong>Example research question.</strong> Can a shopper compare a packaged product’s price and quantity using only the information on its label?</p>
+    <ol>
+        <li><strong>Collect two examples.</strong> Choose two similar products of different sizes. Note the listed quantity, price and one other detail, such as the best-before date. You can use packaging already at home.</li>
+        <li><strong>Compare what you found.</strong> Make a table with one row per product. If quantities differ, calculate the cost per 100 g by dividing the price by the weight in grams and multiplying by 100. Keep personal details out of any photos or receipts.</li>
+        <li><strong>Connect your evidence to a right.</strong> Explain how the right to be informed helps someone compare the products. Identify one missing or hard-to-read detail, or explain which label makes comparison easier.</li>
+        <li><strong>Write your conclusion.</strong> Answer your research question using one finding. Add one action a shopper can take, then list the labels or other sources you used.</li>
+    </ol>
+    <p class="source"><a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf#page=2">CBSE Class 10 Social Science syllabus and project options</a></p>
+</div>
 
 <section id="marketplace">
     <h2>Consumers in the marketplace</h2>

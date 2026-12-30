@@ -12,6 +12,7 @@ use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\Support\Facades\Route;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 // Public reads need no session or cookies, even when the session store is remote.
 Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, PreventRequestForgery::class])
@@ -21,6 +22,12 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
         Route::get('/search', [SearchController::class, 'index'])->name('search');
         Route::get('/notes/{freeResource}', [ResourceController::class, 'show'])->whereNumber('freeResource')->name('notes.show');
         Route::get('/notes/{freeResource}/download', [ResourceController::class, 'download'])->whereNumber('freeResource')->name('notes.download');
+        Route::view('/practice/class-12-history-sample', 'public.practice.history-sample')->name('practice.history.sample');
+        Route::get('/practice/class-12-history-sample/download', fn (): BinaryFileResponse => response()->download(
+            resource_path('revision/class-12-history-practice-sample.pdf'),
+            'class-12-history-practice-sample.pdf',
+            ['Content-Type' => 'application/pdf', 'X-Robots-Tag' => 'noindex'],
+        ))->name('practice.history.sample.download');
         Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
         Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
         Route::view('/terms', 'public.terms')->name('terms');

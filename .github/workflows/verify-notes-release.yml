@@ -37,7 +37,7 @@ jobs:
           done
           echo "The application did not become healthy." >&2
           exit 1
-      - name: Check the catalog and a real PDF
+      - name: Check the catalog and bundled PDFs
         run: |
           python3 - <<'PY'
           from pathlib import Path
@@ -74,6 +74,18 @@ jobs:
               preview = Request(download + "?preview=1", headers={"Range": "bytes=0-63"})
               with urlopen(preview, timeout=10) as response:
                   assert response.status == 206 and response.read() == pdf[:64]
+          sample = f"{origin}/practice/class-12-history-sample"
+          assert sample in urls
+          with urlopen(f"{origin}/notes/58", timeout=10) as response:
+              assert b"Consumer Rights project checklist" in response.read()
+          with urlopen(f"{origin}/notes/212", timeout=10) as response:
+              assert sample.encode() in response.read()
+          with urlopen(sample, timeout=10) as response:
+              assert b"Model answers and marking points" in response.read()
+          with urlopen(sample + "/download", timeout=10) as response:
+              assert response.headers.get_content_type() == "application/pdf"
+              assert response.headers["Content-Disposition"].startswith("attachment")
+              assert response.read() == Path("resources/revision/class-12-history-practice-sample.pdf").read_bytes()
           try:
               urlopen(origin + "/admin", timeout=10)
           except HTTPError as error:

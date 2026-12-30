@@ -115,6 +115,36 @@ test('the chapter pages and PDFs work at their original URLs without a storage s
     [212, 'Rebels and the Raj', 'rebels-and-the-raj', 'The Azamgarh Proclamation', 'class 12 history chapter 10'],
 ]);
 
+test('priority chapters offer free project and history practice resources', function () {
+    $this->seed(ChapterNotesSeeder::class);
+    config(['app.bundled_notes_only' => true, 'filesystems.public_files' => 'offline']);
+    $sample = route('practice.history.sample');
+    $download = route('practice.history.sample.download');
+
+    $this->get('/notes/58')->assertOk()
+        ->assertSee('CBSE Class 10 project work, 2026–27')
+        ->assertSee('Consumer Rights project checklist')
+        ->assertSee('href="#project"', false);
+    $this->get('/notes/212')->assertOk()
+        ->assertSee('href="'.$sample.'"', false)
+        ->assertSee('href="'.$download.'"', false)
+        ->assertSee('href="'.route('notes.download', 212).'"', false);
+
+    $this->get($sample.'?ref=chapter')->assertOk()
+        ->assertCookieMissing(config('session.cookie'))
+        ->assertSee('<link rel="canonical" href="'.$sample.'">', false)
+        ->assertSeeInOrder(['Practice questions', 'Model answers and marking points', '₹199 planned price'])
+        ->assertSee($download);
+    $this->get('/sitemap.xml')->assertOk()->assertSee($sample.'</loc>', false);
+
+    $file = $this->get($download)->assertOk()
+        ->assertDownload('class-12-history-practice-sample.pdf')
+        ->assertHeader('Content-Type', 'application/pdf')
+        ->assertCookieMissing(config('session.cookie'))
+        ->baseResponse->getFile();
+    expect(file_get_contents($file->getRealPath(), false, null, 0, 5))->toBe('%PDF-');
+});
+
 test('all legacy lessons and new chapters work without a storage service', function () {
     $this->seed(ChapterNotesSeeder::class);
     $notes = FreeResource::orderBy('id')->get();

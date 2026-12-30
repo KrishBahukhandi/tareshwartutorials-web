@@ -9,7 +9,10 @@ class SitemapController extends Controller
 {
     public function index(): Response
     {
-        $urls = [['loc' => route('home')]];
+        $urls = [
+            ['loc' => route('home')],
+            ['loc' => route('practice.history.sample')],
+        ];
         foreach (NoteCatalog::all()->groupBy('class_level') as $class => $notes) {
             $urls[] = ['loc' => route('notes.index', ['class' => $class])];
             foreach ($notes->pluck('subject')->unique() as $subject) {

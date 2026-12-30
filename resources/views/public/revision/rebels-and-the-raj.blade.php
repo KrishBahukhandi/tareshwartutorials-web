@@ -14,6 +14,15 @@
     @yield('outline')
 </details>
 
+<div class="mt-8 border-t border-(--line) pt-6 print:hidden" role="region" aria-labelledby="history-practice-heading">
+    <h2 id="history-practice-heading">Practise Rebels and the Raj</h2>
+    <p>Try a 25-minute set with three original board-style questions on Awadh, historical sources and how the revolt of 1857 spread. Check your work against the model answers and the 15-mark breakdown.</p>
+    <div class="mt-4 flex flex-wrap gap-3">
+        <a class="button" href="{{ route('practice.history.sample') }}">Try the free sample</a>
+        <a class="button secondary" href="{{ route('practice.history.sample.download') }}"><x-icon name="download"/> Download practice PDF</a>
+    </div>
+</div>
+
 <section id="meerut">
     <h2>From Meerut to Delhi</h2>
     <p>Why did soldiers who had just defied their officers in Meerut travel to Delhi to seek the support of an elderly emperor with little military power?</p>

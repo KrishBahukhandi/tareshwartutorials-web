@@ -376,6 +376,15 @@ h2 { font-size: clamp(1.45rem, 2.35vw, 1.85rem); }
 }
 @media print {
     body:has(.revision) { page: chapter; }
+    body:has(.practice-sample) { page: practice; }
+    @page practice {
+        size: A4;
+        margin: 20mm 19mm 19mm;
+        @top-left { content: "Tareshwar Tutorials"; font: bold 10pt Arial, sans-serif; color: #6043d7; }
+        @top-right { content: "HISTORY PRACTICE"; font: 8pt Arial, sans-serif; letter-spacing: 1.5pt; color: #666679; }
+        @bottom-left { content: "app.tareshwartutorials.com"; font: 9pt Arial, sans-serif; color: #666679; }
+        @bottom-right { content: counter(page) "  /  " counter(pages); font: bold 9pt Arial, sans-serif; color: #6043d7; }
+    }
     @page chapter {
         size: A4;
         margin: 20mm 19mm 19mm;
