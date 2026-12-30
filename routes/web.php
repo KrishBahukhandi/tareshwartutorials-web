@@ -28,6 +28,18 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
             'class-12-history-practice-sample.pdf',
             ['Content-Type' => 'application/pdf', 'X-Robots-Tag' => 'noindex'],
         ))->name('practice.history.sample.download');
+        Route::view('/practice/class-12-history', 'public.practice.history-part-3')->name('practice.history.part-three');
+        Route::get('/practice/class-12-history/download', fn (): BinaryFileResponse => response()->download(
+            resource_path('revision/class-12-history-part-3-practice.pdf'),
+            'class-12-history-part-3-practice.pdf',
+            ['Content-Type' => 'application/pdf', 'X-Robots-Tag' => 'noindex'],
+        ))->name('practice.history.part-three.download');
+        Route::view('/projects/class-10-consumer-rights', 'public.practice.consumer-rights-worksheet')->name('projects.consumer-rights');
+        Route::get('/projects/class-10-consumer-rights/download', fn (): BinaryFileResponse => response()->download(
+            resource_path('revision/class-10-consumer-rights-worksheet.pdf'),
+            'class-10-consumer-rights-worksheet.pdf',
+            ['Content-Type' => 'application/pdf', 'X-Robots-Tag' => 'noindex'],
+        ))->name('projects.consumer-rights.download');
         Route::get('/sitemap.xml', [SitemapController::class, 'index'])->name('sitemap');
         Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
         Route::view('/terms', 'public.terms')->name('terms');

@@ -26,16 +26,17 @@ beforeEach(function () {
 });
 
 test('the public catalog is session free and invalidated when notes change', function () {
-    $this->get('/')->assertOk()->assertCookieMissing(config('session.cookie'))->assertDontSee('Consumer Rights');
-    $note = libraryNote();
-    $this->get('/')->assertOk()->assertSee('Consumer Rights')->assertDontSee('Batches');
+    $title = 'Evidence and Redressal';
+    $this->get('/')->assertOk()->assertCookieMissing(config('session.cookie'))->assertDontSee($title);
+    $note = libraryNote(['title' => $title]);
+    $this->get('/')->assertOk()->assertSee($title)->assertDontSee('Batches');
     $this->get('/notes?class=10')->assertOk()->assertSee('Economics');
     $note->update(['is_published' => false]);
-    $this->get('/')->assertDontSee('Consumer Rights');
+    $this->get('/')->assertDontSee($title);
     $note->update(['is_published' => true]);
-    $this->get('/')->assertSee('Consumer Rights');
+    $this->get('/')->assertSee($title);
     $note->delete();
-    $this->get('/')->assertDontSee('Consumer Rights');
+    $this->get('/')->assertDontSee($title);
 });
 
 test('class and subject links have unique canonicals and chapters sort numerically', function () {
@@ -133,8 +134,10 @@ test('priority chapters offer free project and history practice resources', func
     $this->get($sample.'?ref=chapter')->assertOk()
         ->assertCookieMissing(config('session.cookie'))
         ->assertSee('<link rel="canonical" href="'.$sample.'">', false)
-        ->assertSeeInOrder(['Practice questions', 'Model answers and marking points', '₹199 planned price'])
-        ->assertSee($download);
+        ->assertSeeInOrder(['Practice questions', 'Model answers and marking points', 'Open the full practice pack'])
+        ->assertSee($download)
+        ->assertSee(route('practice.history.part-three'))
+        ->assertDontSee('₹199');
     $this->get('/sitemap.xml')->assertOk()->assertSee($sample.'</loc>', false);
 
     $file = $this->get($download)->assertOk()
@@ -144,6 +147,34 @@ test('priority chapters offer free project and history practice resources', func
         ->baseResponse->getFile();
     expect(file_get_contents($file->getRealPath(), false, null, 0, 5))->toBe('%PDF-');
 });
+
+test('free study resources are discoverable and downloadable in bundled mode', function (
+    string $route, string $note, string $subject, string $heading, string $filename
+) {
+    $this->seed(ChapterNotesSeeder::class);
+    config(['app.bundled_notes_only' => true, 'filesystems.public_files' => 'offline']);
+    $page = route($route);
+    $download = route($route.'.download');
+
+    foreach (['/', $note, $subject] as $path) {
+        $this->get($path)->assertOk()->assertSee($page);
+    }
+    $this->get($page)->assertOk()
+        ->assertSee('<link rel="canonical" href="'.$page.'">', false)
+        ->assertSee($heading)
+        ->assertSee($download)
+        ->assertCookieMissing(config('session.cookie'));
+    $this->get('/sitemap.xml')->assertOk()->assertSee($page.'</loc>', false);
+    $file = $this->get($download)->assertOk()
+        ->assertDownload($filename)
+        ->assertHeader('Content-Type', 'application/pdf')
+        ->assertCookieMissing(config('session.cookie'))
+        ->baseResponse->getFile();
+    expect(file_get_contents($file->getRealPath(), false, null, 0, 5))->toBe('%PDF-');
+})->with([
+    ['practice.history.part-three', '/notes/212', '/notes?class=12&subject=History', 'Theme 12 model answers', 'class-12-history-part-3-practice.pdf'],
+    ['projects.consumer-rights', '/notes/58', '/notes?class=10&subject=Economics', 'Record your evidence', 'class-10-consumer-rights-worksheet.pdf'],
+]);
 
 test('all legacy lessons and new chapters work without a storage service', function () {
     $this->seed(ChapterNotesSeeder::class);

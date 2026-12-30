@@ -65,9 +65,9 @@
         </div>
 
         <div class="mt-8 border-t border-(--line) pt-5 print:hidden">
-            <p><strong>Class 12 History Part III practice pack · ₹199 planned price</strong></p>
-            <p class="muted mt-2">The full pack is in preparation. This sample is free.</p>
-            <a class="text-link mt-4" href="{{ route('notes.index', ['class' => 12, 'subject' => 'History']) }}">Browse free Class 12 History notes <x-icon name="arrow"/></a>
+            <p><strong>Keep practising with the free Class 12 History Part III pack.</strong></p>
+            <p class="muted mt-2">Work through all four themes, then try the timed set.</p>
+            <a class="text-link mt-4" href="{{ route('practice.history.part-three') }}">Open the full practice pack <x-icon name="arrow"/></a>
         </div>
     </article>
 @endsection

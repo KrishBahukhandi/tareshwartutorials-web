@@ -13,6 +13,11 @@
             <a class="text-link mt-4" href="{{ route('notes.index', ['class' => $classLevel]) }}">All Class {{ $classLevel }} subjects <x-icon name="arrow"/></a>
         @endif
     </div>
+    @if($classLevel === '12' && $subject === 'History')
+        <a class="text-link mb-6" href="{{ route('practice.history.part-three') }}">Free Class 12 History Part III practice pack <x-icon name="arrow"/></a>
+    @elseif($classLevel === '10' && $subject === 'Economics')
+        <a class="text-link mb-6" href="{{ route('projects.consumer-rights') }}">Free Class 10 Consumer Rights project worksheet <x-icon name="arrow"/></a>
+    @endif
     @if($syllabus && (!$subject || isset($syllabus[$subject])))
         <details class="mb-8 max-w-[820px] rounded-xl border border-(--line) bg-(--surface) px-4 py-3 sm:px-6">
             <summary class="cursor-pointer font-semibold">CBSE Class {{ $classLevel }} syllabus check for 2026–27</summary>

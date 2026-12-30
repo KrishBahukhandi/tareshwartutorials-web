@@ -25,6 +25,10 @@
         <li><strong>Connect your evidence to a right.</strong> Explain how the right to be informed helps someone compare the products. Identify one missing or hard-to-read detail, or explain which label makes comparison easier.</li>
         <li><strong>Write your conclusion.</strong> Answer your research question using one finding. Add one action a shopper can take, then list the labels or other sources you used.</li>
     </ol>
+    <div class="mt-4 flex flex-wrap gap-3">
+        <a class="button" href="{{ route('projects.consumer-rights') }}">Open project worksheet</a>
+        <a class="button secondary" href="{{ route('projects.consumer-rights.download') }}"><x-icon name="download"/> Download free worksheet</a>
+    </div>
     <p class="source"><a href="https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/SocialScience_SecP1X_2026-27.pdf#page=2">CBSE Class 10 Social Science syllabus and project options</a></p>
 </div>
 

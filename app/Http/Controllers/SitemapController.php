@@ -12,6 +12,8 @@ class SitemapController extends Controller
         $urls = [
             ['loc' => route('home')],
             ['loc' => route('practice.history.sample')],
+            ['loc' => route('practice.history.part-three')],
+            ['loc' => route('projects.consumer-rights')],
         ];
         foreach (NoteCatalog::all()->groupBy('class_level') as $class => $notes) {
             $urls[] = ['loc' => route('notes.index', ['class' => $class])];

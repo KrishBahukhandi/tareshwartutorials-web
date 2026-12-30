@@ -381,7 +381,7 @@ h2 { font-size: clamp(1.45rem, 2.35vw, 1.85rem); }
         size: A4;
         margin: 20mm 19mm 19mm;
         @top-left { content: "Tareshwar Tutorials"; font: bold 10pt Arial, sans-serif; color: #6043d7; }
-        @top-right { content: "HISTORY PRACTICE"; font: 8pt Arial, sans-serif; letter-spacing: 1.5pt; color: #666679; }
+        @top-right { content: "STUDY RESOURCE"; font: 8pt Arial, sans-serif; letter-spacing: 1.5pt; color: #666679; }
         @bottom-left { content: "app.tareshwartutorials.com"; font: 9pt Arial, sans-serif; color: #666679; }
         @bottom-right { content: counter(page) "  /  " counter(pages); font: bold 9pt Arial, sans-serif; color: #6043d7; }
     }
@@ -430,4 +430,9 @@ h2 { font-size: clamp(1.45rem, 2.35vw, 1.85rem); }
     .revision .takeaway { margin-top: 14pt; padding: 10pt 13pt; }
     .revision .source { font-size: 9.5pt; margin-top: 16pt; }
     .revision tr, .revision .takeaway, .source { break-inside: avoid; }
+    .history-practice .revision { font-size: 10.5pt; }
+    .history-practice .revision p,
+    .history-practice .revision section :is(ol, ul) { margin-top: 5pt; line-height: 1.36; }
+    .history-practice .revision li { break-inside: avoid; }
+    .history-practice .revision li + li { margin-top: 4pt; }
 }

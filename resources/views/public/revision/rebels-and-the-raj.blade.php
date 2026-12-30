@@ -18,9 +18,10 @@
     <h2 id="history-practice-heading">Practise Rebels and the Raj</h2>
     <p>Try a 25-minute set with three original board-style questions on Awadh, historical sources and how the revolt of 1857 spread. Check your work against the model answers and the 15-mark breakdown.</p>
     <div class="mt-4 flex flex-wrap gap-3">
-        <a class="button" href="{{ route('practice.history.sample') }}">Try the free sample</a>
-        <a class="button secondary" href="{{ route('practice.history.sample.download') }}"><x-icon name="download"/> Download practice PDF</a>
+        <a class="button" href="{{ route('practice.history.sample') }}">Try the 15-mark set</a>
+        <a class="button secondary" href="{{ route('practice.history.sample.download') }}"><x-icon name="download"/> Download set PDF</a>
     </div>
+    <a class="text-link mt-4" href="{{ route('practice.history.part-three') }}">Free practice pack for all four Part III themes <x-icon name="arrow"/></a>
 </div>
 
 <section id="meerut">

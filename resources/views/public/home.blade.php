@@ -37,6 +37,27 @@
             @endforeach
         </div>
     </section>
+    <section class="home-section" aria-labelledby="free-practice">
+        <h2 id="free-practice">Free practice and worksheets</h2>
+        <div class="mt-4 grid max-w-[980px] gap-3 sm:grid-cols-2">
+            <a class="subject-card" href="{{ route('practice.history.part-three') }}">
+                <x-note-icon subject="History"/>
+                <span class="grow">
+                    <strong>Class 12 History practice pack</strong>
+                    <span class="metadata">Part III questions, answers and timed practice</span>
+                </span>
+                <x-icon name="arrow"/>
+            </a>
+            <a class="subject-card" href="{{ route('projects.consumer-rights') }}">
+                <x-note-icon subject="Economics"/>
+                <span class="grow">
+                    <strong>Class 10 Consumer Rights worksheet</strong>
+                    <span class="metadata">Project planner and printable evidence table</span>
+                </span>
+                <x-icon name="arrow"/>
+            </a>
+        </div>
+    </section>
     @if($featured->isNotEmpty())
         <section class="home-section" aria-labelledby="featured">
             <div class="section-heading">
