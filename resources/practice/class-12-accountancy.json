@@ -1,0 +1,767 @@
+[
+    {
+        "title": "Partnership Accounts: Fundamentals",
+        "note_id": 199,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "Leena and Dev share residual profit in a 3:2 ratio. The firm earns ₹90,000 before appropriations. Leena receives a salary of ₹15,000 and Dev receives interest on capital of ₹10,000. How much residual profit is credited to Dev?",
+                "options": [
+                    "₹36,000",
+                    "₹26,000",
+                    "₹30,000",
+                    "₹39,000"
+                ],
+                "answer": 1,
+                "explanation": "After deducting ₹15,000 and ₹10,000, the residual profit is ₹65,000. Dev’s 2/5 share is ₹26,000, separate from his interest on capital."
+            },
+            {
+                "prompt": "A firm uses fixed capital accounts. Where should a partner’s ordinary cash drawings be debited?",
+                "options": [
+                    "The partner’s fixed capital account",
+                    "The partner’s loan account",
+                    "The partner’s current account",
+                    "The other partners’ current accounts"
+                ],
+                "answer": 2,
+                "explanation": "A fixed capital account shows permanent capital changes. Ordinary drawings go to the partner’s current account, alongside usual profit and interest adjustments."
+            },
+            {
+                "prompt": "A partnership agreement provides interest on a partner’s loan and salary to a partner. Which treatment is correct when preparing the profit and loss and appropriation accounts?",
+                "options": [
+                    "Both amounts are appropriations.",
+                    "Both amounts are charges.",
+                    "Loan interest is an appropriation and partner salary is a charge.",
+                    "Loan interest is a charge and partner salary is an appropriation."
+                ],
+                "answer": 3,
+                "explanation": "Interest on a partner’s loan is charged to profit before appropriations. Salary to a partner is provided in the profit and loss appropriation account."
+            },
+            {
+                "prompt": "Nila, Kabir and Farah share profits 3:2:1. Farah is guaranteed ₹15,000 by Kabir alone. The profit to be shared is ₹60,000. What is Kabir’s final profit share?",
+                "options": [
+                    "₹15,000",
+                    "₹20,000",
+                    "₹17,000",
+                    "₹25,000"
+                ],
+                "answer": 0,
+                "explanation": "Kabir initially receives ₹20,000 and Farah ₹10,000. Kabir alone covers Farah’s ₹5,000 shortfall, leaving him ₹15,000."
+            }
+        ]
+    },
+    {
+        "title": "Goodwill: Nature and Valuation",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A firm earned adjusted profits of ₹60,000, ₹72,000 and ₹84,000 over three years. What is its goodwill at two years’ purchase of average profit?",
+                "options": [
+                    "₹1,68,000",
+                    "₹72,000",
+                    "₹2,16,000",
+                    "₹1,44,000"
+                ],
+                "answer": 3,
+                "explanation": "The three profits total ₹2,16,000, making the average ₹72,000. Multiplying by two gives ₹1,44,000."
+            },
+            {
+                "prompt": "Average maintainable profit is ₹1,05,000. Capital employed is ₹8,00,000 and the normal rate of return is 10%. Find goodwill at three years’ purchase of super profit.",
+                "options": [
+                    "₹3,15,000",
+                    "₹75,000",
+                    "₹25,000",
+                    "₹2,40,000"
+                ],
+                "answer": 1,
+                "explanation": "Normal profit is 10% of ₹8,00,000, or ₹80,000. Super profit is ₹25,000, so three years’ purchase gives ₹75,000."
+            },
+            {
+                "prompt": "Under the capitalisation of average profit method, annual maintainable profit is ₹96,000 and the normal rate of return is 12%. If actual capital employed is ₹6,50,000, what is goodwill?",
+                "options": [
+                    "₹1,50,000",
+                    "₹8,00,000",
+                    "₹54,000",
+                    "₹2,50,000"
+                ],
+                "answer": 0,
+                "explanation": "Capitalised business value is ₹96,000 divided by 0.12, or ₹8,00,000. Deducting capital employed leaves ₹1,50,000 as goodwill."
+            },
+            {
+                "prompt": "An unusually large, one-off award was included in the latest reported profit. When estimating average maintainable profit, how should the award be treated?",
+                "options": [
+                    "Add it to that year’s reported profit again.",
+                    "Count it as a reduction in normal profit on capital.",
+                    "Remove it from that year’s reported profit.",
+                    "Keep it in the average because all past income recurs."
+                ],
+                "answer": 2,
+                "explanation": "Maintainable profit estimates normal future earnings. Deducting a non-recurring gain prevents it from inflating that estimate."
+            }
+        ]
+    },
+    {
+        "title": "Change in Profit-Sharing Ratio",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A and B change their profit-sharing ratio from 3:2 to 1:1. Who sacrifices, and by what fraction of total profit?",
+                "options": [
+                    "A sacrifices 1/10.",
+                    "B sacrifices 1/10.",
+                    "A sacrifices 1/5.",
+                    "B sacrifices 1/5."
+                ],
+                "answer": 0,
+                "explanation": "A’s share falls from 3/5 to 1/2. Old share minus new share is 3/5 − 1/2 = 1/10."
+            },
+            {
+                "prompt": "A and B previously shared profit 4:1 and now share it 3:2. At the date of change an asset is revalued downward by ₹25,000. If the loss is recorded, how much is debited to A’s capital account?",
+                "options": [
+                    "₹15,000",
+                    "₹10,000",
+                    "₹5,000",
+                    "₹20,000"
+                ],
+                "answer": 3,
+                "explanation": "Revaluation gains and losses on existing assets belong to the old partnership. A bears 4/5 of ₹25,000, or ₹20,000."
+            },
+            {
+                "prompt": "Ria and Sam change their profit ratio from 2:1 to 1:1. They decide to distribute the ₹48,000 general reserve that exists just before the change. How is it credited?",
+                "options": [
+                    "Ria ₹24,000 and Sam ₹24,000",
+                    "Ria ₹16,000 and Sam ₹32,000",
+                    "Ria ₹32,000 and Sam ₹16,000",
+                    "Ria ₹48,000 and Sam nil"
+                ],
+                "answer": 2,
+                "explanation": "Accumulated reserves that are distributed go to the old partners in their old profit ratio. Two-thirds and one-third of ₹48,000 are ₹32,000 and ₹16,000."
+            },
+            {
+                "prompt": "After a change in ratio, A gains 1/6 and B sacrifices 1/6. The firm’s goodwill is valued at ₹90,000 and is not to be raised in the books. What is the direct adjustment?",
+                "options": [
+                    "Debit B’s capital ₹15,000 and credit A’s capital ₹15,000.",
+                    "Debit A’s capital ₹15,000 and credit B’s capital ₹15,000.",
+                    "Debit A’s capital ₹90,000 and credit B’s capital ₹90,000.",
+                    "Credit both capital accounts with ₹15,000 each."
+                ],
+                "answer": 1,
+                "explanation": "The gaining partner compensates the sacrificing partner for the gain. One-sixth of the firm’s goodwill is ₹15,000."
+            }
+        ]
+    },
+    {
+        "title": "Admission of a Partner",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A and B share profits 3:2. C is admitted for one-fifth, acquired from A and B in their old profit ratio. What is the new ratio A:B:C?",
+                "options": [
+                    "3:2:1",
+                    "4:4:2",
+                    "12:8:5",
+                    "10:10:5"
+                ],
+                "answer": 2,
+                "explanation": "A and B retain four-fifths together and split it 3:2, giving 12/25 and 8/25. C’s 1/5 is 5/25."
+            },
+            {
+                "prompt": "C brings a ₹40,000 premium for goodwill on admission. A and B sacrifice in a 3:1 ratio. How much premium is credited to B?",
+                "options": [
+                    "₹10,000",
+                    "₹30,000",
+                    "₹20,000",
+                    "₹40,000"
+                ],
+                "answer": 0,
+                "explanation": "The amount brought as premium is credited to sacrificing partners in their sacrificing ratio. B receives 1/4 of ₹40,000."
+            },
+            {
+                "prompt": "On admission, equipment rises by ₹18,000 and an existing liability rises by ₹6,000. A and B previously shared profits 2:1. What amount is credited to B for revaluation?",
+                "options": [
+                    "₹6,000",
+                    "₹4,000",
+                    "₹8,000",
+                    "₹12,000"
+                ],
+                "answer": 1,
+                "explanation": "The equipment gain is offset by the increased liability. Net gain is ₹12,000, and B’s old share is one-third."
+            },
+            {
+                "prompt": "C’s capital is fixed at ₹60,000 for a 1/4 share. All partners agree to match their capitals to their new profit shares, and A’s share is 1/2. What should A’s capital be?",
+                "options": [
+                    "₹90,000",
+                    "₹1,50,000",
+                    "₹2,40,000",
+                    "₹1,20,000"
+                ],
+                "answer": 3,
+                "explanation": "If ₹60,000 represents one-quarter, implied total capital is ₹2,40,000. One-half of that amount is ₹1,20,000."
+            }
+        ]
+    },
+    {
+        "title": "Retirement and Death of a Partner",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A, B and C shared profits 5:3:2. C retires and A and B agree to share 3:2. What is A:B’s gaining ratio?",
+                "options": [
+                    "5:3",
+                    "3:2",
+                    "2:1",
+                    "1:1"
+                ],
+                "answer": 3,
+                "explanation": "A’s gain is 3/5 − 5/10 = 1/10. B’s gain is 2/5 − 3/10 = 1/10. Their gains are equal."
+            },
+            {
+                "prompt": "A partner with a 1/5 share dies six months into the accounting year. The deed bases profit to the date of death on last year’s ₹2,40,000 profit, apportioned by time. What share of estimated profit is credited to the deceased partner?",
+                "options": [
+                    "₹48,000",
+                    "₹24,000",
+                    "₹12,000",
+                    "₹1,20,000"
+                ],
+                "answer": 1,
+                "explanation": "Six months of estimated firm profit is ₹1,20,000. The deceased partner’s one-fifth share is ₹24,000."
+            },
+            {
+                "prompt": "R retires with ₹84,000 due after all adjustments. The firm pays ₹30,000 immediately and agrees to pay the balance later. Into which account is the remaining ₹54,000 transferred?",
+                "options": [
+                    "R’s drawings account",
+                    "The firm’s goodwill account",
+                    "R’s loan account",
+                    "The profit and loss appropriation account"
+                ],
+                "answer": 2,
+                "explanation": "Unpaid amounts agreed to be settled later are a liability of the reconstituted firm. They are transferred from the retiring partner’s capital to their loan account."
+            },
+            {
+                "prompt": "A retiring partner’s share of goodwill is ₹36,000. X and Y gain in a 2:1 ratio, and goodwill is adjusted through capital accounts. What adjustment is made to X’s capital?",
+                "options": [
+                    "Debit ₹24,000.",
+                    "Credit ₹24,000.",
+                    "Debit ₹12,000.",
+                    "Credit ₹36,000."
+                ],
+                "answer": 0,
+                "explanation": "Gaining partners are debited for the compensation owed to the retiring partner. X bears two-thirds of ₹36,000."
+            }
+        ]
+    },
+    {
+        "title": "Dissolution of a Partnership Firm",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "On dissolution, assets with a book value of ₹1,10,000 are transferred to the realisation account and sold for ₹90,000. An external liability of ₹30,000 is paid at book value. Realisation expenses are ₹4,000. What is the result on realisation?",
+                "options": [
+                    "Loss of ₹24,000",
+                    "Loss of ₹20,000",
+                    "Profit of ₹24,000",
+                    "Loss of ₹54,000"
+                ],
+                "answer": 0,
+                "explanation": "The liability produces no gain or loss at book value. The assets produce a ₹20,000 loss and expenses add ₹4,000."
+            },
+            {
+                "prompt": "A partner takes over inventory for an agreed value of ₹9,000 on dissolution. Which entry records the takeover?",
+                "options": [
+                    "Debit realisation and credit the partner’s capital ₹9,000.",
+                    "Debit bank and credit realisation ₹9,000.",
+                    "Debit the partner’s capital and credit realisation ₹9,000.",
+                    "Debit realisation and credit inventory ₹9,000."
+                ],
+                "answer": 2,
+                "explanation": "The partner receives a firm asset, so their capital is reduced. Realisation is credited with the agreed amount."
+            },
+            {
+                "prompt": "An unrecorded asset sells for ₹7,500 cash on dissolution. Which accounts record the proceeds?",
+                "options": [
+                    "Debit realisation and credit bank ₹7,500.",
+                    "Debit bank and credit realisation ₹7,500.",
+                    "Debit the asset and credit bank ₹7,500.",
+                    "Debit bank and credit all partners’ capital accounts directly."
+                ],
+                "answer": 1,
+                "explanation": "Cash received increases bank. The credit goes to realisation because the sale is a dissolution transaction."
+            },
+            {
+                "prompt": "After settling outside liabilities, a dissolved firm must repay a partner’s loan and return partners’ capital. Which takes priority?",
+                "options": [
+                    "Partners’ capital",
+                    "Partners’ drawings",
+                    "Both share the available cash equally from the outset",
+                    "The partner’s loan"
+                ],
+                "answer": 3,
+                "explanation": "Dissolution settlement pays outside debts first, then advances owed to partners, and then partners’ capital."
+            }
+        ]
+    },
+    {
+        "title": "Accounting for Share Capital",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A company issues 2,000 shares with face value ₹10 at ₹12 each, fully paid. What is the credit to Securities Premium Reserve for this issue?",
+                "options": [
+                    "₹20,000",
+                    "₹24,000",
+                    "₹4,000",
+                    "₹2,000"
+                ],
+                "answer": 2,
+                "explanation": "Premium per share is ₹12 − ₹10 = ₹2. For 2,000 shares the total premium is ₹4,000."
+            },
+            {
+                "prompt": "A company allots 6,000 shares pro rata to applicants for 9,000 shares. Meera applies for 450 shares. How many shares does she receive?",
+                "options": [
+                    "450 shares",
+                    "225 shares",
+                    "675 shares",
+                    "300 shares"
+                ],
+                "answer": 3,
+                "explanation": "The allotment fraction is 6,000/9,000 or 2/3. Applying it to 450 gives 300 shares."
+            },
+            {
+                "prompt": "A fully called ₹10 share was forfeited after the holder paid only ₹7. The share is reissued as fully paid for ₹8. What amount goes to Capital Reserve for this share?",
+                "options": [
+                    "₹2",
+                    "₹5",
+                    "₹7",
+                    "₹3"
+                ],
+                "answer": 1,
+                "explanation": "The ₹2 reissue discount is deducted from the ₹7 amount forfeited on that share. The remaining ₹5 is capital profit."
+            },
+            {
+                "prompt": "A shareholder pays a future call before the company makes that call. How should the advance ordinarily be classified until the related call is made?",
+                "options": [
+                    "As a liability in Calls in Advance",
+                    "As part of called-up share capital",
+                    "As securities premium",
+                    "As revenue from operations"
+                ],
+                "answer": 0,
+                "explanation": "The advance concerns an uncalled amount. It stays in Calls in Advance until adjusted against the call when made."
+            }
+        ]
+    },
+    {
+        "title": "Accounting for Debentures",
+        "note_id": null,
+        "track": null,
+        "questions": [
+            {
+                "prompt": "A company issues 1,000 debentures of ₹100 each at ₹96, redeemable at ₹105. What is the total loss on issue to recognise when the debentures are allotted?",
+                "options": [
+                    "₹4,000",
+                    "₹9,000",
+                    "₹5,000",
+                    "₹1,000"
+                ],
+                "answer": 1,
+                "explanation": "Each debenture has a ₹4 issue discount and a ₹5 redemption premium. The total loss is 1,000 × ₹9."
+            },
+            {
+                "prompt": "A company has ₹5,00,000 of 8% debentures outstanding for six months of the year. What interest accrues for those six months?",
+                "options": [
+                    "₹20,000",
+                    "₹40,000",
+                    "₹10,000",
+                    "₹80,000"
+                ],
+                "answer": 0,
+                "explanation": "Annual debenture interest is ₹40,000. A half-year accrual is ₹20,000."
+            },
+            {
+                "prompt": "A company purchases equipment costing ₹1,00,000 and pays entirely with 10% debentures of ₹100 each issued at ₹125. How many debentures are issued?",
+                "options": [
+                    "1,000",
+                    "1,250",
+                    "800",
+                    "750"
+                ],
+                "answer": 2,
+                "explanation": "The issue price, not face value, determines the consideration. ₹1,00,000 divided by ₹125 equals 800 debentures."
+            },
+            {
+                "prompt": "At allotment, a company records ₹18,000 loss on issue of debentures and has ₹10,000 available in Securities Premium Reserve. Under the treatment prescribed in the syllabus, how much is charged as finance cost?",
+                "options": [
+                    "₹10,000",
+                    "₹18,000",
+                    "₹28,000",
+                    "₹8,000"
+                ],
+                "answer": 3,
+                "explanation": "Use the ₹10,000 Securities Premium Reserve first. The remaining ₹8,000 is charged as finance cost in the year of allotment."
+            }
+        ]
+    },
+    {
+        "title": "Financial Statements of a Company",
+        "note_id": null,
+        "track": "financial-statements",
+        "questions": [
+            {
+                "prompt": "A trading company is preparing its statement of profit and loss. Which item ordinarily appears as revenue from operations?",
+                "options": [
+                    "Proceeds from issuing equity shares",
+                    "A loan received from a bank",
+                    "Sales of goods from its regular trading activity",
+                    "Sale proceeds of an old office building"
+                ],
+                "answer": 2,
+                "explanation": "Sales from the company’s usual business are revenue from operations. Issuing shares, borrowing and disposing of an office building are different types of transactions."
+            },
+            {
+                "prompt": "A company expects to collect trade receivables from routine sales within its normal operating cycle. Under which broad balance-sheet group do these receivables belong?",
+                "options": [
+                    "Non-current assets",
+                    "Current assets",
+                    "Current liabilities",
+                    "Equity"
+                ],
+                "answer": 1,
+                "explanation": "Receivables expected to be realised during the normal operating cycle are current assets."
+            },
+            {
+                "prompt": "Which pair belongs under current assets for a trading company whose normal operating cycle is 12 months?",
+                "options": [
+                    "Share capital and trade receivables",
+                    "Trade payables and a long-term bank loan",
+                    "Freehold land and goods for resale",
+                    "Goods for resale and cash in hand"
+                ],
+                "answer": 3,
+                "explanation": "Inventory held for resale within the operating cycle and cash in hand are current assets. Land used in the business is generally non-current."
+            },
+            {
+                "prompt": "Which statement shows a company’s assets, liabilities and equity at one specified date?",
+                "options": [
+                    "The balance sheet",
+                    "The statement of profit and loss",
+                    "The cash flow statement",
+                    "The comparative revenue statement"
+                ],
+                "answer": 0,
+                "explanation": "The balance sheet is a position statement at a date. Profit and cash flows are measured over a period."
+            }
+        ]
+    },
+    {
+        "title": "Comparative and Common-Size Statements",
+        "note_id": null,
+        "track": "financial-statements",
+        "questions": [
+            {
+                "prompt": "A company’s revenue from operations rose from ₹8,00,000 to ₹9,20,000. What percentage increase appears in a comparative statement?",
+                "options": [
+                    "13.04%",
+                    "15%",
+                    "12%",
+                    "20%"
+                ],
+                "answer": 1,
+                "explanation": "A comparative percentage uses the earlier amount as its base. ₹1,20,000 divided by ₹8,00,000 gives 15%."
+            },
+            {
+                "prompt": "In a common-size statement of profit and loss, revenue from operations is ₹12,00,000 and cost of goods sold is ₹7,80,000. What percentage is shown for cost of goods sold?",
+                "options": [
+                    "65%",
+                    "35%",
+                    "153.85%",
+                    "78%"
+                ],
+                "answer": 0,
+                "explanation": "Revenue from operations is normally the 100% base. ₹7,80,000 divided by ₹12,00,000 is 65%."
+            },
+            {
+                "prompt": "A company’s revenue and expenses both double from one year to the next. If expenses were 60% of revenue in year one, what does the common-size statement show in year two?",
+                "options": [
+                    "Expenses rise to 120% of revenue.",
+                    "Expenses fall to 30% of revenue.",
+                    "Expenses remain 60% of revenue.",
+                    "Expenses rise to 100% of revenue."
+                ],
+                "answer": 2,
+                "explanation": "Both numerator and denominator double, leaving their ratio at 60%. A comparative statement would still show increases in absolute amounts."
+            },
+            {
+                "prompt": "Which question cannot reliably be answered from common-size percentages alone?",
+                "options": [
+                    "What share of revenue went to salaries?",
+                    "Did inventory form a larger percentage of assets?",
+                    "Which of two expenses formed a larger share of revenue?",
+                    "How many rupees did total revenue increase?"
+                ],
+                "answer": 3,
+                "explanation": "Common-size statements show relative proportions. An absolute change requires the actual rupee amounts or their base totals."
+            }
+        ]
+    },
+    {
+        "title": "Accounting Ratios",
+        "note_id": null,
+        "track": "financial-statements",
+        "questions": [
+            {
+                "prompt": "Current assets total ₹2,40,000, including ₹75,000 inventory and ₹15,000 prepaid expenses. Current liabilities total ₹1,00,000. What is the quick ratio?",
+                "options": [
+                    "2.4:1",
+                    "1.65:1",
+                    "0.9:1",
+                    "1.5:1"
+                ],
+                "answer": 3,
+                "explanation": "Quick assets exclude inventory and prepaid expenses, giving ₹1,50,000. Divide that by current liabilities of ₹1,00,000."
+            },
+            {
+                "prompt": "Cost of revenue from operations is ₹9,00,000. Opening inventory is ₹1,20,000 and closing inventory is ₹1,80,000. What is inventory turnover?",
+                "options": [
+                    "5 times",
+                    "7.5 times",
+                    "6 times",
+                    "3 times"
+                ],
+                "answer": 2,
+                "explanation": "Average inventory is ₹1,50,000. Divide cost of revenue from operations of ₹9,00,000 by this average."
+            },
+            {
+                "prompt": "Net revenue from operations is ₹10,00,000 and cost of revenue from operations is ₹7,20,000. What is the gross profit ratio?",
+                "options": [
+                    "72%",
+                    "28%",
+                    "38.89%",
+                    "7.2%"
+                ],
+                "answer": 1,
+                "explanation": "Gross profit is ₹2,80,000. Gross profit ratio is gross profit divided by net revenue from operations, expressed as a percentage."
+            },
+            {
+                "prompt": "Profit before interest and tax is ₹2,10,000 and interest on long-term debt is ₹35,000. What is the interest coverage ratio?",
+                "options": [
+                    "6 times",
+                    "5 times",
+                    "7 times",
+                    "16.67 times"
+                ],
+                "answer": 0,
+                "explanation": "Interest coverage uses profit before interest and tax divided by interest on long-term debt, giving ₹2,10,000 ÷ ₹35,000 = 6."
+            }
+        ]
+    },
+    {
+        "title": "Cash Flow Statement",
+        "note_id": null,
+        "track": "financial-statements",
+        "questions": [
+            {
+                "prompt": "Net profit before tax is ₹1,50,000. Depreciation is ₹20,000, inventory increases by ₹8,000, and trade payables decrease by ₹7,000. With no other adjustments or tax paid, what is cash flow from operating activities under the indirect method?",
+                "options": [
+                    "₹1,55,000",
+                    "₹1,85,000",
+                    "₹1,71,000",
+                    "₹1,35,000"
+                ],
+                "answer": 0,
+                "explanation": "Add back non-cash depreciation. Deduct the increase in inventory and the decrease in trade payables, giving ₹1,50,000 + ₹20,000 − ₹8,000 − ₹7,000."
+            },
+            {
+                "prompt": "A manufacturer sells old machinery for ₹65,000. It had a book value of ₹50,000. What amount is shown as an investing cash inflow?",
+                "options": [
+                    "₹15,000",
+                    "₹50,000",
+                    "₹80,000",
+                    "₹65,000"
+                ],
+                "answer": 3,
+                "explanation": "Investing cash flow records the actual cash proceeds of ₹65,000. The ₹15,000 accounting gain is separately removed when reconciling operating profit under the indirect method."
+            },
+            {
+                "prompt": "Which transaction produces a financing cash inflow?",
+                "options": [
+                    "Buying equipment for cash",
+                    "Issuing equity shares for cash",
+                    "Collecting amounts due from trade customers",
+                    "Purchasing a long-term investment for cash"
+                ],
+                "answer": 1,
+                "explanation": "A cash issue of shares raises funds from owners. Equipment and investment purchases are investing outflows, and collections from customers are operating inflows."
+            },
+            {
+                "prompt": "A company obtains a delivery vehicle by issuing shares directly to the vendor, with no cash exchanged. What effect does that transaction have on the cash flow statement’s inflows and outflows?",
+                "options": [
+                    "It is an investing cash outflow only.",
+                    "It is a financing cash inflow only.",
+                    "It appears in neither cash inflows nor cash outflows.",
+                    "It appears as equal financing inflow and investing outflow."
+                ],
+                "answer": 2,
+                "explanation": "Only movements of cash and cash equivalents are counted in cash flows. An exchange of shares for a vehicle is non-cash."
+            }
+        ]
+    },
+    {
+        "title": "Computerised Accounting System: Overview",
+        "note_id": null,
+        "track": "computerised-accounting",
+        "questions": [
+            {
+                "prompt": "A school chooses an off-the-shelf accounting program designed for many small organisations, without changes to its code. Which type of accounting package is it using?",
+                "options": [
+                    "A tailored package",
+                    "A generic package",
+                    "A custom-written ledger",
+                    "A spreadsheet chart"
+                ],
+                "answer": 1,
+                "explanation": "A generic package is designed for a broad range of users. Tailored software is developed to suit an organisation’s particular requirements."
+            },
+            {
+                "prompt": "In a computerised accounting system, a clerk enters an approved ₹2,500 payment voucher. The software posts it and produces an updated ledger report. Which describes the report within the input–process–output model?",
+                "options": [
+                    "Output",
+                    "Input",
+                    "Processing rule",
+                    "Source document"
+                ],
+                "answer": 0,
+                "explanation": "Voucher data are input, posting them is processing, and the resulting ledger report is output."
+            },
+            {
+                "prompt": "A business needs a completely new accounting package to match its unusual approval structure and reporting requirements. What kind of package best fits this need?",
+                "options": [
+                    "An unmodified generic package",
+                    "A blank trial balance",
+                    "An off-the-shelf spreadsheet chart",
+                    "A tailored package"
+                ],
+                "answer": 3,
+                "explanation": "A tailored package is created to match the organisation’s particular processes, in contrast with a generic package designed for typical users."
+            },
+            {
+                "prompt": "Which statement identifies a benefit of a properly configured computerised accounting system?",
+                "options": [
+                    "It determines the true meaning of every unclear source document.",
+                    "It eliminates the need to verify unusual entries.",
+                    "Recorded vouchers can update linked reports consistently.",
+                    "It guarantees that all input figures are correct."
+                ],
+                "answer": 2,
+                "explanation": "A computerised system consistently applies its posting rules and updates reports. Users still need to enter and verify accurate information."
+            }
+        ]
+    },
+    {
+        "title": "Accounting Applications of Spreadsheets",
+        "note_id": null,
+        "track": "computerised-accounting",
+        "questions": [
+            {
+                "prompt": "A reconciliation worksheet starts with the bank column cash-book balance of ₹18,400. A ₹2,600 payment cheque recorded in the cash book has not been presented. A ₹1,000 deposit in the cash book has not been credited by the bank. With no other differences, what bank statement balance should the sheet calculate?",
+                "options": [
+                    "₹16,800",
+                    "₹22,000",
+                    "₹14,800",
+                    "₹20,000"
+                ],
+                "answer": 3,
+                "explanation": "From the cash-book balance, add the unpresented payment of ₹2,600 and deduct the uncleared deposit of ₹1,000. The bank statement balance is ₹20,000."
+            },
+            {
+                "prompt": "An asset worksheet shows cost ₹50,000 and residual value ₹5,000 in two input cells. Its useful life is five years. What annual straight-line depreciation should the linked formula return?",
+                "options": [
+                    "₹10,000",
+                    "₹11,000",
+                    "₹9,000",
+                    "₹45,000"
+                ],
+                "answer": 2,
+                "explanation": "Straight-line depreciation divides depreciable cost by useful life. The formula calculates (₹50,000 − ₹5,000) ÷ 5 = ₹9,000."
+            },
+            {
+                "prompt": "When a scheduled loan payment totals ₹12,000, the spreadsheet shows interest of ₹2,400 on that row. What amount reduces outstanding principal?",
+                "options": [
+                    "₹9,600",
+                    "₹14,400",
+                    "₹12,000",
+                    "₹2,400"
+                ],
+                "answer": 0,
+                "explanation": "Only the payment amount left after interest reduces loan principal. That is ₹12,000 − ₹2,400."
+            },
+            {
+                "prompt": "A student wants to show how a firm’s current ratio changed in chronological order over five years. Which spreadsheet chart is best suited to showing that trend?",
+                "options": [
+                    "A pie chart of the ratios",
+                    "A line chart",
+                    "An organisational hierarchy chart",
+                    "A histogram of transaction amounts"
+                ],
+                "answer": 1,
+                "explanation": "A line chart connects the ratios in time order and makes their movement over the years easy to see."
+            }
+        ]
+    },
+    {
+        "title": "Using a Computerised Accounting System",
+        "note_id": null,
+        "track": "computerised-accounting",
+        "questions": [
+            {
+                "prompt": "A chart of accounts uses 1000 for assets and 1100 for current assets. Which account is sensibly grouped beneath current assets?",
+                "options": [
+                    "1110 Equity Share Capital",
+                    "1110 Long-term Loan Payable",
+                    "1110 Cash at Bank",
+                    "1110 Rent Expense"
+                ],
+                "answer": 2,
+                "explanation": "Cash at bank is an asset. A hierarchical account code can group related ledger accounts beneath the current-assets heading."
+            },
+            {
+                "prompt": "In a computerised accounting system, a rule rejects a blank voucher date. A reviewer then compares the recorded date to the approved source document. Which pair correctly names these activities?",
+                "options": [
+                    "The rule performs validation and the reviewer performs verification.",
+                    "The rule performs verification and the reviewer performs validation.",
+                    "Both activities are verification only.",
+                    "Both activities are report generation."
+                ],
+                "answer": 0,
+                "explanation": "Validation checks whether entry rules have been met. Verification checks the recorded value against its actual source."
+            },
+            {
+                "prompt": "Interest of ₹3,000 was earned by the year-end but has not been received or recorded. Which adjusting entry should be entered before generating the reports?",
+                "options": [
+                    "Debit bank and credit Interest Income ₹3,000.",
+                    "Debit Interest Income and credit Interest Receivable ₹3,000.",
+                    "Debit Interest Expense and credit Interest Payable ₹3,000.",
+                    "Debit Interest Receivable and credit Interest Income ₹3,000."
+                ],
+                "answer": 3,
+                "explanation": "Accrual accounting recognises income when earned. In the absence of cash received, the debit is to Interest Receivable."
+            },
+            {
+                "prompt": "Which configuration best supports accountability when several authorised employees use the same accounting system?",
+                "options": [
+                    "A shared administrator login for all employees",
+                    "Individual logins with role-based permissions and an audit trail",
+                    "Giving every user permission to modify every posted voucher without logging changes",
+                    "Deleting transaction histories after printing month-end reports"
+                ],
+                "answer": 1,
+                "explanation": "Individual access and appropriately limited permissions separate responsibilities. The audit trail records who took each action and when."
+            }
+        ]
+    }
+]

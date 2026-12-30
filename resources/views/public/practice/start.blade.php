@@ -7,9 +7,9 @@
 
 @section('content')
     <div class="page-heading max-w-[820px]">
-        <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $assignment === 'full-syllabus' ? 'full' : 'chapter']) }}">← Choose another test</a>
+        <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $test['mode']]) }}">← Choose another test</a>
         <h1>{{ $test['title'] }}</h1>
-        <div class="metadata"><span>Class 12 {{ $subjectName }}</span><span>{{ $assignment === 'full-syllabus' ? 'Full syllabus' : 'Chapter-wise' }}</span></div>
+        <div class="metadata"><span>Class 12 {{ $subjectName }}</span><span>{{ $test['mode'] === 'full' ? 'Full syllabus' : 'Chapter-wise' }}</span></div>
     </div>
 
     <form method="post" action="{{ route('practice.tests.start', [$subject, $assignment]) }}" class="mb-12 grid max-w-[640px] gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6">

@@ -1,0 +1,602 @@
+[
+    {
+        "title": "Nature and Significance of Management",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A warehouse dispatches all 500 orders promised for the day and uses fewer staff hours than usual, with the same accuracy. How did the warehouse perform?",
+                "options": [
+                    "It was both effective and efficient.",
+                    "It was effective only.",
+                    "It was efficient only.",
+                    "It was neither effective nor efficient."
+                ],
+                "answer": 0,
+                "explanation": "Meeting the target shows effectiveness. Using fewer resources for the same outcome shows efficiency."
+            },
+            {
+                "prompt": "Production, sales and dispatch teams agree on one delivery schedule and adjust their work to match it. Which concept is illustrated?",
+                "options": [
+                    "Recruitment",
+                    "Decentralisation",
+                    "Coordination",
+                    "Standardisation of tools"
+                ],
+                "answer": 2,
+                "explanation": "Coordination aligns the activities of separate teams so their efforts contribute to a shared objective."
+            },
+            {
+                "prompt": "Which level of management typically sets overall organisational objectives and long-term policy?",
+                "options": [
+                    "Middle management",
+                    "Top management",
+                    "Supervisory management",
+                    "Operating employees"
+                ],
+                "answer": 1,
+                "explanation": "Top management sets the organisation's broad direction. Middle managers translate it into departmental action and supervisors oversee daily work."
+            },
+            {
+                "prompt": "A company cuts waste and maintains a service programme for its local community. Which kind of management objective does the community programme primarily illustrate?",
+                "options": [
+                    "An organisational profit objective",
+                    "A personal objective",
+                    "A production standard",
+                    "A social objective"
+                ],
+                "answer": 3,
+                "explanation": "A social objective concerns the organisation's contribution to society. Profit and growth are organisational objectives, while employee development can meet personal objectives."
+            }
+        ]
+    },
+    {
+        "title": "Principles of Management",
+        "note_id": 189,
+        "questions": [
+            {
+                "prompt": "A designer receives conflicting daily instructions from two managers for the same assignment. Which Fayol principle would most directly prevent this?",
+                "options": [
+                    "Unity of direction",
+                    "Unity of command",
+                    "Order",
+                    "Equity"
+                ],
+                "answer": 1,
+                "explanation": "Unity of command means that an employee receives instructions for a task from one superior. Unity of direction concerns a group of activities with one objective."
+            },
+            {
+                "prompt": "A factory tests several packing sequences and adopts the one that delivers the same quality with the least wasted effort. Which Taylor technique is illustrated?",
+                "options": [
+                    "Time study",
+                    "Fatigue study",
+                    "Differential piece wage system",
+                    "Method study"
+                ],
+                "answer": 3,
+                "explanation": "Method study compares ways of performing a job to find the best method. Time study determines a standard time for the chosen work."
+            },
+            {
+                "prompt": "Under Fayol's scalar chain, what is the name of the direct communication arrangement that can save time when two employees at the same level must coordinate urgently?",
+                "options": [
+                    "Functional foremanship",
+                    "Unity of direction",
+                    "Gang plank",
+                    "Centralisation"
+                ],
+                "answer": 2,
+                "explanation": "A gang plank is a permitted direct link across the formal chain of authority when going through every level would cause unnecessary delay."
+            },
+            {
+                "prompt": "A service manager applies a principle differently in a small branch and a larger branch because their conditions differ. Which feature of management principles does this illustrate?",
+                "options": [
+                    "Flexibility",
+                    "Complete predictability",
+                    "Dependence on legal enforcement",
+                    "Identical application in all situations"
+                ],
+                "answer": 0,
+                "explanation": "Management principles guide decisions. Managers adapt their application to the circumstances instead of treating them as rigid rules."
+            }
+        ]
+    },
+    {
+        "title": "Business Environment",
+        "note_id": 188,
+        "questions": [
+            {
+                "prompt": "A retailer adds an option for customers to refill detergent bottles after surveys show a growing preference for low-waste shopping. Which dimension directly explains that change in preferences?",
+                "options": [
+                    "Legal environment",
+                    "Technological environment",
+                    "Social environment",
+                    "Political environment"
+                ],
+                "answer": 2,
+                "explanation": "Shifts in public values, lifestyles and preferences are part of the social environment. A requirement introduced by law would instead be a legal change."
+            },
+            {
+                "prompt": "A publisher notices a surge in demand for accessible e-books before its rivals do and develops a matching series. Which benefit of studying the business environment is most directly shown?",
+                "options": [
+                    "Early identification of an opportunity",
+                    "Guaranteed elimination of competition",
+                    "Control over customer preferences",
+                    "Removal of business risk"
+                ],
+                "answer": 0,
+                "explanation": "Scanning external trends helped the publisher identify a new market opportunity early. That can give a business time to act ahead of competitors."
+            },
+            {
+                "prompt": "Which statement describes demonetisation as a business environment concept?",
+                "options": [
+                    "A general reduction in the prices of goods.",
+                    "An increase in the number of coins in circulation.",
+                    "A change in the exchange rate under a floating system.",
+                    "Withdrawal of the legal tender status of specified currency."
+                ],
+                "answer": 3,
+                "explanation": "Demonetisation changes the legal tender status of specified currency. Issuing or redesigning notes by itself does not necessarily do that."
+            },
+            {
+                "prompt": "A new law requires clearer product labels at the same time that machine-readable labels become less expensive. What feature of the business environment do these changes illustrate when considered together?",
+                "options": [
+                    "The environment consists only of direct competitors.",
+                    "External forces can be interrelated.",
+                    "Businesses can control every external force.",
+                    "The environment remains the same for every firm."
+                ],
+                "answer": 1,
+                "explanation": "Legal requirements and technological changes can jointly affect how a firm operates. The different dimensions do not always act in isolation."
+            }
+        ]
+    },
+    {
+        "title": "Planning",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A store wants to cut average checkout time by two minutes. It has identified three possible layouts and now estimates the cost and likely effect of each. Which step is it performing?",
+                "options": [
+                    "Setting objectives",
+                    "Following up the plan",
+                    "Selecting and implementing an alternative",
+                    "Evaluating alternative courses of action"
+                ],
+                "answer": 3,
+                "explanation": "The store has generated alternatives and is comparing their merits before choosing one. That comparison is the evaluation step."
+            },
+            {
+                "prompt": "Which plan is a rule?",
+                "options": [
+                    "Prefer local suppliers when quality and price are comparable.",
+                    "Every employee must wear an identity badge in the stockroom.",
+                    "Allocate ₹60,000 to the annual training budget.",
+                    "To process a return, check the receipt, inspect the item and enter it in the system."
+                ],
+                "answer": 1,
+                "explanation": "A rule prescribes a specific action and leaves no discretion about whether to follow it. A policy gives broader guidance, while a budget describes allocations in numerical terms."
+            },
+            {
+                "prompt": "A team designs a one-time launch that lists activities, deadlines, resources and responsibilities. What kind of plan has it prepared?",
+                "options": [
+                    "A programme",
+                    "A rule",
+                    "A policy",
+                    "A method"
+                ],
+                "answer": 0,
+                "explanation": "A programme is a coordinated plan for achieving a particular objective. A one-time launch programme combines several tasks and resources for that event."
+            },
+            {
+                "prompt": "A company plans its entire season around assumptions about demand, but an unexpected substitute changes customer behaviour. What limitation of planning does this example show?",
+                "options": [
+                    "Planning automatically removes uncertainty.",
+                    "A plan can never be revised after approval.",
+                    "Plans depend on assumptions that can change.",
+                    "Establishing clear objectives prevents a plan from being implemented."
+                ],
+                "answer": 2,
+                "explanation": "Forecasts guide planning, but changing external conditions can make the assumptions behind a plan unreliable."
+            }
+        ]
+    },
+    {
+        "title": "Organising",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Each of a company's appliance, furniture and lighting lines has its own marketing, finance and operations teams. Which organisational structure does it use?",
+                "options": [
+                    "Functional structure",
+                    "Divisional structure",
+                    "Informal organisation",
+                    "A single-function structure"
+                ],
+                "answer": 1,
+                "explanation": "A divisional structure groups departments around products or markets. Each product division may contain several business functions."
+            },
+            {
+                "prompt": "A manager assigns a purchase to an assistant and gives the assistant authority to approve spending within a limit. Who remains answerable to senior management for the assignment?",
+                "options": [
+                    "Only the assistant",
+                    "Only the outside supplier",
+                    "Nobody once the authority is delegated",
+                    "The manager who delegated the work"
+                ],
+                "answer": 3,
+                "explanation": "A manager can delegate authority and assign responsibility, but remains ultimately accountable to their own superior for the work assigned."
+            },
+            {
+                "prompt": "Employees from different departments form a group to exchange advice without being assigned to it by management. Which kind of organisation does this illustrate?",
+                "options": [
+                    "Functional structure",
+                    "Divisional structure",
+                    "Informal organisation",
+                    "A formal reporting chain"
+                ],
+                "answer": 2,
+                "explanation": "An informal organisation grows through social interaction rather than formally assigned authority and reporting relationships."
+            },
+            {
+                "prompt": "Company policy allows managers at several regional offices to make routine decisions within set limits. Which concept does this illustrate?",
+                "options": [
+                    "Decentralisation",
+                    "Single-task delegation",
+                    "Centralisation",
+                    "Informal communication"
+                ],
+                "answer": 0,
+                "explanation": "Decentralisation systematically distributes decision-making authority across organisational levels. It goes beyond an individual manager delegating a particular task."
+            }
+        ]
+    },
+    {
+        "title": "Staffing",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A company advertises a vacancy and invites qualified people to apply before it screens them. Which staffing activity is being performed when applications are invited?",
+                "options": [
+                    "Selection",
+                    "Placement",
+                    "Recruitment",
+                    "Performance appraisal"
+                ],
+                "answer": 2,
+                "explanation": "Recruitment attracts a pool of candidates. Selection later assesses that pool and chooses suitable applicants."
+            },
+            {
+                "prompt": "New warehouse staff practise on the same type of scanning equipment used at work, but in a separate learning area. Which training method is this?",
+                "options": [
+                    "Vestibule training",
+                    "Apprenticeship training",
+                    "Induction training",
+                    "Job rotation"
+                ],
+                "answer": 0,
+                "explanation": "Vestibule training reproduces workplace equipment or conditions in a separate training space. It is an off-the-job method."
+            },
+            {
+                "prompt": "What is one advantage of promoting a suitable employee rather than recruiting someone from outside?",
+                "options": [
+                    "It guarantees a larger applicant pool.",
+                    "It always brings greater diversity of outside experience.",
+                    "It eliminates the need to assess readiness for the new role.",
+                    "The organisation has evidence of the employee's past performance."
+                ],
+                "answer": 3,
+                "explanation": "Internal sources can reduce uncertainty because management already knows the candidate's work. They may offer a smaller pool than external recruitment."
+            },
+            {
+                "prompt": "A supervisor receives training for a new scheduling tool but also joins a year-long programme for future leadership roles. Which statement best describes the second programme?",
+                "options": [
+                    "It is recruitment for the current scheduling position.",
+                    "It is development aimed at broader future responsibilities.",
+                    "It is an immediate selection interview.",
+                    "It is placement into an existing shift."
+                ],
+                "answer": 1,
+                "explanation": "Training usually improves capability for a specific role or task. Development builds broader capacity and prepares people for future roles."
+            }
+        ]
+    },
+    {
+        "title": "Directing",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A manager invites the team to propose solutions and discuss trade-offs before making a decision. Which leadership style is illustrated?",
+                "options": [
+                    "Authoritative leadership",
+                    "Laissez-faire leadership",
+                    "An entirely informal reporting structure",
+                    "Democratic leadership"
+                ],
+                "answer": 3,
+                "explanation": "Democratic leaders involve team members in decision-making. In authoritative leadership the leader decides with little consultation, while laissez-faire leaders give substantial freedom to decide."
+            },
+            {
+                "prompt": "A supervisor uses unfamiliar abbreviations in a message, so new team members interpret it incorrectly. What type of communication barrier is most directly involved?",
+                "options": [
+                    "Organisational distance",
+                    "Semantic barrier",
+                    "Physical noise",
+                    "A lack of delegation"
+                ],
+                "answer": 1,
+                "explanation": "Semantic barriers arise from the meaning of words, symbols or jargon. Replacing unfamiliar terms with plain language can address this problem."
+            },
+            {
+                "prompt": "A department recognises helpful employees at a meeting and gives them a chance to mentor new colleagues. What kind of incentive is this?",
+                "options": [
+                    "Non-financial incentive",
+                    "Piece-rate pay",
+                    "Profit sharing",
+                    "A cash bonus"
+                ],
+                "answer": 0,
+                "explanation": "Recognition and opportunities for responsibility can motivate without directly increasing pay."
+            },
+            {
+                "prompt": "In Maslow's hierarchy, which need is most directly addressed when workers build a sense of belonging in their team?",
+                "options": [
+                    "Physiological needs",
+                    "Safety needs",
+                    "Social needs",
+                    "Self-actualisation needs"
+                ],
+                "answer": 2,
+                "explanation": "Social needs include belonging, friendship and acceptance. Esteem needs instead concern recognition and self-respect."
+            }
+        ]
+    },
+    {
+        "title": "Controlling",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A service team sets a target of answering 90% of calls within a minute, measures the actual rate as 78%, and checks the difference. Which controlling step is it performing when it checks the difference?",
+                "options": [
+                    "Comparing actual performance with standards",
+                    "Setting performance standards",
+                    "Taking corrective action",
+                    "Recruiting more staff"
+                ],
+                "answer": 0,
+                "explanation": "Comparing actual performance with the standard identifies the deviation. Analysing what caused it is a later step."
+            },
+            {
+                "prompt": "A manager investigates only deviations that exceed a fixed tolerance while allowing routine differences to be handled at lower levels. Which principle is illustrated?",
+                "options": [
+                    "Unity of command",
+                    "Esprit de corps",
+                    "Management by exception",
+                    "Functional foremanship"
+                ],
+                "answer": 2,
+                "explanation": "Management by exception focuses managerial attention on deviations outside acceptable limits. It does not require investigating every small variance."
+            },
+            {
+                "prompt": "Reports reveal that late deliveries come from an unrealistic dispatch schedule. The manager changes the schedule and reassigns the shifts. Which step is this?",
+                "options": [
+                    "Comparing actual performance with standards",
+                    "Taking corrective action",
+                    "Measuring actual performance",
+                    "Setting the original standard"
+                ],
+                "answer": 1,
+                "explanation": "Corrective action addresses an identified cause of poor performance. Measuring and analysing the problem come before implementing the change."
+            },
+            {
+                "prompt": "Why are planning and controlling closely related?",
+                "options": [
+                    "Controlling replaces the need to set objectives.",
+                    "Planning is carried out only after deviations occur.",
+                    "Controlling uses results without considering what was planned.",
+                    "Plans supply standards and control findings guide future plans."
+                ],
+                "answer": 3,
+                "explanation": "Planning sets objectives and standards against which controlling measures performance. Controlling provides feedback that can improve the next planning cycle."
+            }
+        ]
+    },
+    {
+        "title": "Financial Management",
+        "note_id": 190,
+        "questions": [
+            {
+                "prompt": "A company has already decided to build a workshop. It now chooses whether to fund the project using a long-term loan or by issuing shares. Which decision is it making?",
+                "options": [
+                    "Investment decision",
+                    "Dividend decision",
+                    "Financing decision",
+                    "Staffing decision"
+                ],
+                "answer": 2,
+                "explanation": "The decision concerns how to raise funds. Deciding whether to build the workshop would instead be an investment decision."
+            },
+            {
+                "prompt": "A seasonal retailer buys inventory months before customers purchase it. Which capital requirement rises most directly while that inventory is held?",
+                "options": [
+                    "Working capital requirement",
+                    "Fixed capital requirement only",
+                    "Shareholders' required dividend",
+                    "The face value of shares"
+                ],
+                "answer": 0,
+                "explanation": "Working capital supports day-to-day operations and money tied up in inventory or receivables. Buying long-term productive assets generally affects fixed capital instead."
+            },
+            {
+                "prompt": "Which choice is a dividend decision?",
+                "options": [
+                    "Choosing between debt and equity to fund a building.",
+                    "Selecting a warehouse automation project.",
+                    "Choosing a supplier's credit period.",
+                    "Deciding how much profit to distribute and how much to retain."
+                ],
+                "answer": 3,
+                "explanation": "A dividend decision allocates profit between distribution to shareholders and retention in the business."
+            },
+            {
+                "prompt": "Two otherwise similar firms have different debt levels. If returns on their assets fall, which cost still has to be met by the firm with interest-bearing debt as agreed?",
+                "options": [
+                    "An automatic dividend equal to the interest rate.",
+                    "The interest payable on that debt.",
+                    "A guaranteed share price increase.",
+                    "A fixed payment on ordinary shares regardless of profit."
+                ],
+                "answer": 1,
+                "explanation": "Interest is a contractual financial obligation. Using more debt can therefore expose a firm to higher financial risk when earnings fall."
+            }
+        ]
+    },
+    {
+        "title": "Financial Markets",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A company sells newly issued shares to investors to raise funds. Months later, one investor sells those shares to another investor. Which markets are involved in that order?",
+                "options": [
+                    "Secondary market, then primary market.",
+                    "Money market, then primary market.",
+                    "Secondary market in both transactions.",
+                    "Primary market, then secondary market."
+                ],
+                "answer": 3,
+                "explanation": "New issues raise funds in the primary market. Trading previously issued securities between investors takes place in the secondary market."
+            },
+            {
+                "prompt": "Which feature distinguishes the money market from the capital market in the textbook classification?",
+                "options": [
+                    "The money market deals only in existing ordinary shares.",
+                    "The money market deals in short-term funds.",
+                    "The money market consists only of stock exchanges.",
+                    "The money market deals mainly in long-term equity finance."
+                ],
+                "answer": 1,
+                "explanation": "The money market is for short-term borrowing and lending, generally up to one year. The capital market deals with longer-term finance."
+            },
+            {
+                "prompt": "What is the main purpose of a demat account in the share trading process?",
+                "options": [
+                    "To hold securities electronically.",
+                    "To store only the cash available for trading.",
+                    "To guarantee returns from a listed company.",
+                    "To decide which companies may issue shares."
+                ],
+                "answer": 0,
+                "explanation": "A demat account records investors' securities in electronic form. Bank accounts hold money and a trading account is used to place trades."
+            },
+            {
+                "prompt": "Which action is consistent with the investor protection role of SEBI?",
+                "options": [
+                    "Guaranteeing the profit of every investor.",
+                    "Fixing the sale price of every listed share.",
+                    "Taking action against fraudulent practices in securities markets.",
+                    "Lending working capital to all listed companies."
+                ],
+                "answer": 2,
+                "explanation": "SEBI protects investors and regulates the securities market. Its role includes acting against fraudulent and unfair trade practices."
+            }
+        ]
+    },
+    {
+        "title": "Marketing Management",
+        "note_id": 191,
+        "questions": [
+            {
+                "prompt": "A soap maker studies customer needs and then introduces refill packs that users prefer and that reduce packaging waste. Which marketing philosophy best fits the decision?",
+                "options": [
+                    "Societal marketing concept",
+                    "Selling concept",
+                    "Production concept",
+                    "Product concept"
+                ],
+                "answer": 0,
+                "explanation": "The societal marketing concept considers customer satisfaction and long-term social welfare alongside business goals. The packaging change serves both interests."
+            },
+            {
+                "prompt": "A bakery sells through local retailers instead of asking customers to travel to its central kitchen. Which element of the marketing mix is it changing?",
+                "options": [
+                    "Product",
+                    "Price",
+                    "Place",
+                    "Promotion"
+                ],
+                "answer": 2,
+                "explanation": "Place covers how the product reaches customers, including channels of distribution. The choice of retail intermediaries changes place."
+            },
+            {
+                "prompt": "A clothing store offers a free accessory with a purchase for one weekend. Which promotional method does the offer illustrate?",
+                "options": [
+                    "Public relations",
+                    "Sales promotion",
+                    "Personal selling",
+                    "Branding"
+                ],
+                "answer": 1,
+                "explanation": "Sales promotion provides a short-term incentive to encourage purchase. The limited-time free accessory is such an incentive."
+            },
+            {
+                "prompt": "A bottle displays the ingredients, net quantity and batch number on a printed panel. Which part of product management gives customers this information?",
+                "options": [
+                    "Branding",
+                    "Physical distribution",
+                    "Personal selling",
+                    "Labelling"
+                ],
+                "answer": 3,
+                "explanation": "A label communicates details about a product. Packaging provides its physical container or wrapping, while branding identifies the product or seller."
+            }
+        ]
+    },
+    {
+        "title": "Consumer Protection",
+        "note_id": 192,
+        "questions": [
+            {
+                "prompt": "A buyer wants to compare two packaged foods using their ingredients, net quantity and price before deciding. Which consumer right gives the buyer access to those details?",
+                "options": [
+                    "Right to be heard",
+                    "Right to be informed",
+                    "Right to seek redressal",
+                    "Right to consumer education"
+                ],
+                "answer": 1,
+                "explanation": "The right to be informed concerns material details about goods and services so consumers can make informed choices."
+            },
+            {
+                "prompt": "In a textbook example, a consumer commission directs a seller to provide a working item in place of the defective one. Which form of remedy is illustrated?",
+                "options": [
+                    "Refund",
+                    "Compensation for loss",
+                    "Withdrawal of hazardous goods from sale",
+                    "Replacement"
+                ],
+                "answer": 3,
+                "explanation": "Giving the buyer a working substitute is replacement. A refund returns the price, and compensation addresses loss or injury."
+            },
+            {
+                "prompt": "Which action illustrates a consumer responsibility when an appliance is purchased?",
+                "options": [
+                    "Leaving the purchase terms unread.",
+                    "Ignoring warnings once the price is paid.",
+                    "Reading the operating instructions and keeping proof of purchase.",
+                    "Assuming price alone verifies product safety."
+                ],
+                "answer": 2,
+                "explanation": "Consumers are expected to use products as directed and retain proof of purchase. Both help consumers act safely and substantiate a complaint if needed."
+            },
+            {
+                "prompt": "A consumer organisation publishes independent comparisons and explains how complaint bodies work. What role is the organisation performing?",
+                "options": [
+                    "Educating consumers and supporting their awareness.",
+                    "Setting binding retail prices.",
+                    "Issuing final judgments as a consumer commission.",
+                    "Taking ownership of every product it reviews."
+                ],
+                "answer": 0,
+                "explanation": "Consumer organisations can spread awareness through information and education. They do not replace the bodies empowered to adjudicate disputes."
+            }
+        ]
+    }
+]

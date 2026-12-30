@@ -40,14 +40,20 @@
     </form>
 
     <section class="home-section" aria-labelledby="practice-assignments">
-        <h2 id="practice-assignments">{{ $subjects[$subject] }} {{ $mode === 'full' ? 'full-syllabus test' : 'chapter tests' }}</h2>
+        <h2 id="practice-assignments">{{ $subjects[$subject] }} {{ $mode === 'full' ? Str::plural('full-syllabus test', count($assignments)) : 'chapter tests' }}</h2>
+        @if($subject === 'accountancy')
+            <p class="muted mt-2">Part A is common. Choose the Part B option you study at school.</p>
+        @endif
         <div class="mt-5 grid max-w-[1040px] gap-3 sm:grid-cols-2">
             @foreach($assignments as $assignment => $test)
                 <a href="{{ route('practice.tests.show', [$subject, $assignment]) }}" class="subject-card">
                     <x-note-icon :subject="$subjects[$subject]"/>
                     <span class="grow">
                         <strong>{{ $test['title'] }}</strong>
-                        <span class="metadata">{{ count($test['questions']) }} questions</span>
+                        <span class="metadata">
+                            @if($test['section'])<span>{{ $test['section'] }}</span>@endif
+                            <span>{{ count($test['questions']) }} questions</span>
+                        </span>
                     </span>
                     <x-icon name="arrow"/>
                 </a>

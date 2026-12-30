@@ -28,10 +28,7 @@ class PracticeController extends Controller
 
         abort_unless($classLevel === '12' && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
 
-        $assignments = PracticeCatalog::assignments($subject);
-        $assignments = $mode === 'full'
-            ? [PracticeCatalog::FULL_SYLLABUS => $assignments[PracticeCatalog::FULL_SYLLABUS]]
-            : collect($assignments)->except(PracticeCatalog::FULL_SYLLABUS)->all();
+        $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => $test['mode'] === $mode);
 
         return view('public.practice.index', [
             'subjects' => PracticeCatalog::SUBJECTS,

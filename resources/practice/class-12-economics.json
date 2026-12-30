@@ -1,0 +1,702 @@
+[
+    {
+        "title": "Introduction to Macroeconomics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which question is mainly about macroeconomics?",
+                "options": [
+                    "How does a bakery set the price of one loaf?",
+                    "How would a fall in total investment affect national output?",
+                    "Why does one household buy less tea when its price rises?",
+                    "How does a single firm choose between two machines?"
+                ],
+                "answer": 1,
+                "explanation": "Macroeconomics studies economy-wide outcomes. Total investment and national output are aggregates, while the other questions involve decisions by individual households or businesses."
+            },
+            {
+                "prompt": "A catering business purchases flour for cakes it will sell. A family buys identical flour for meals at home. How should the two purchases be classified?",
+                "options": [
+                    "Final consumption good for the caterer, intermediate good for the family",
+                    "Capital good in both purchases",
+                    "Intermediate good in both purchases",
+                    "Intermediate good for the caterer, final consumption good for the family"
+                ],
+                "answer": 3,
+                "explanation": "Classification depends on use. The catering business uses flour as an input to market production. The family buys it for its own consumption."
+            },
+            {
+                "prompt": "Which item is a flow rather than a stock?",
+                "options": [
+                    "The value of output produced during April",
+                    "The number of machines owned on 30 April",
+                    "The cash balance shown at the close of 30 April",
+                    "The value of inventories held on 30 April"
+                ],
+                "answer": 0,
+                "explanation": "A flow is measured over a period. April’s production covers a month, while the other amounts are measured at a point in time."
+            },
+            {
+                "prompt": "In a two-sector circular-flow model, which payment is a flow of money from firms to households?",
+                "options": [
+                    "Household spending on consumer goods",
+                    "Household purchases of business services",
+                    "Wages paid for labour",
+                    "Payment by households for goods made by the firms"
+                ],
+                "answer": 2,
+                "explanation": "Households provide factors of production to firms and receive income such as wages. Consumption spending travels in the opposite direction."
+            }
+        ]
+    },
+    {
+        "title": "National Income Accounting",
+        "note_id": 204,
+        "questions": [
+            {
+                "prompt": "A furniture maker buys wood for ₹90,000. The firm sells all furniture produced during the period for ₹240,000. If wood was its only intermediate input, what is its gross value added?",
+                "options": [
+                    "₹90,000",
+                    "₹240,000",
+                    "₹150,000",
+                    "₹330,000"
+                ],
+                "answer": 2,
+                "explanation": "Gross value added equals the value of output minus intermediate consumption. Here that is ₹240,000 − ₹90,000 = ₹150,000."
+            },
+            {
+                "prompt": "In a hypothetical economy, GDP at market price is ₹1,000 crore, depreciation is ₹70 crore, and net indirect taxes are ₹90 crore. What is net domestic product at factor cost?",
+                "options": [
+                    "₹840 crore",
+                    "₹930 crore",
+                    "₹910 crore",
+                    "₹1,020 crore"
+                ],
+                "answer": 0,
+                "explanation": "Subtract depreciation to move from gross to net. Subtract net indirect taxes to move from market price to factor cost. Thus ₹1,000 − ₹70 − ₹90 = ₹840 crore."
+            },
+            {
+                "prompt": "Nominal GDP is ₹720 crore and real GDP is ₹600 crore, measured against the same base year. What is the GDP deflator?",
+                "options": [
+                    "83⅓",
+                    "20",
+                    "60",
+                    "120"
+                ],
+                "answer": 3,
+                "explanation": "The deflator is (nominal GDP ÷ real GDP) × 100. Here (720 ÷ 600) × 100 = 120."
+            },
+            {
+                "prompt": "A country has GDP of ₹900 crore and earns ₹12 crore more in factor income from abroad than it pays abroad. What is its GNP measured on the same price basis?",
+                "options": [
+                    "₹888 crore",
+                    "₹912 crore",
+                    "₹900 crore",
+                    "₹924 crore"
+                ],
+                "answer": 1,
+                "explanation": "GNP equals GDP plus net factor income from abroad. The net amount is positive ₹12 crore, giving ₹912 crore."
+            }
+        ]
+    },
+    {
+        "title": "Money and Banking",
+        "note_id": 205,
+        "questions": [
+            {
+                "prompt": "A shop labels one notebook ₹40 and one pen ₹20. Which function of money lets customers compare their values directly?",
+                "options": [
+                    "Store of value",
+                    "Standard of deferred payment",
+                    "Medium of exchange",
+                    "Unit of account"
+                ],
+                "answer": 3,
+                "explanation": "Prices are expressed in a common unit, so the price of a notebook can be compared with the price of a pen even before any payment is made."
+            },
+            {
+                "prompt": "In a simple deposit-creation model, banks retain 20% of deposits, make all remaining loans, and those loans return as new deposits. With no cash leakages or excess reserves, how much total deposit expansion can ₹80 lakh of new reserves support?",
+                "options": [
+                    "₹320 lakh",
+                    "₹400 lakh",
+                    "₹160 lakh",
+                    "₹80 lakh"
+                ],
+                "answer": 1,
+                "explanation": "The simple deposit multiplier is 1 ÷ 0.20 = 5. Total deposits across the rounds are ₹80 lakh × 5 = ₹400 lakh, including the first deposit."
+            },
+            {
+                "prompt": "In the basic textbook measure of money supply, what is added to currency held by the public?",
+                "options": [
+                    "All outstanding bank loans",
+                    "Commercial banks’ cash reserves",
+                    "Net demand deposits at commercial banks",
+                    "The market value of issued company shares"
+                ],
+                "answer": 2,
+                "explanation": "Demand deposits held by the public are available for transactions. Bank loans and bank reserves are not counted as the public’s net demand deposits."
+            },
+            {
+                "prompt": "In the textbook credit-control model, an open-market sale of securities by the central bank usually has which immediate effect, other things equal?",
+                "options": [
+                    "It withdraws reserves or liquidity from the banking system.",
+                    "It adds new reserves to every bank that buys securities.",
+                    "It raises the amount of currency already held by the public automatically.",
+                    "It converts each household’s time deposits into demand deposits."
+                ],
+                "answer": 0,
+                "explanation": "Buyers pay for the securities, transferring funds to the central bank and draining liquidity. A purchase by the central bank has the opposite effect."
+            }
+        ]
+    },
+    {
+        "title": "Determination of Income and Employment",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "In a two-sector economy, consumption is C = 100 + 0.75Y and planned investment is 150. At which income is planned spending equal to output?",
+                "options": [
+                    "1,000",
+                    "750",
+                    "600",
+                    "250"
+                ],
+                "answer": 0,
+                "explanation": "At equilibrium, Y = C + I = 100 + 0.75Y + 150. So 0.25Y = 250 and Y = 1,000."
+            },
+            {
+                "prompt": "In the basic short-run demand model, planned spending is too low to support full-employment output. Which change would directly increase aggregate demand, other things equal?",
+                "options": [
+                    "Increase a tax that reduces households’ disposable income",
+                    "Reduce government purchases of goods and services",
+                    "Increase government purchases of goods and services",
+                    "Reduce planned investment spending"
+                ],
+                "answer": 2,
+                "explanation": "Deficient demand means aggregate demand is below the full-employment level. Government purchases are a direct component of demand, so raising them increases planned aggregate spending."
+            },
+            {
+                "prompt": "If the marginal propensity to consume is 0.8, by how much does equilibrium income rise following an increase of 25 units in autonomous investment in the simple two-sector multiplier model?",
+                "options": [
+                    "20 units",
+                    "125 units",
+                    "31.25 units",
+                    "100 units"
+                ],
+                "answer": 1,
+                "explanation": "The investment multiplier is 1 ÷ (1 − 0.8) = 5. Multiply the 25-unit increase by 5 to obtain 125 units."
+            },
+            {
+                "prompt": "A household consumes 180 units out of an income of 200 units. What is its average propensity to save at that income?",
+                "options": [
+                    "0.90",
+                    "0.20",
+                    "1.10",
+                    "0.10"
+                ],
+                "answer": 3,
+                "explanation": "Saving is income minus consumption, or 200 − 180 = 20 units. Average propensity to save is 20 ÷ 200 = 0.10."
+            }
+        ]
+    },
+    {
+        "title": "Government Budget and the Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A budget records total expenditure of ₹1,150 crore, revenue receipts of ₹800 crore, and non-debt capital receipts of ₹50 crore. What is the fiscal deficit?",
+                "options": [
+                    "₹350 crore",
+                    "₹300 crore",
+                    "₹250 crore",
+                    "₹400 crore"
+                ],
+                "answer": 1,
+                "explanation": "Fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts. Here ₹1,150 − ₹800 − ₹50 = ₹300 crore."
+            },
+            {
+                "prompt": "Which expenditure is normally classified as capital expenditure in the government budget?",
+                "options": [
+                    "Payment of teachers’ monthly salaries",
+                    "Payment of interest on past government borrowing",
+                    "Routine payment of the school’s electricity bill",
+                    "Construction of a government-owned school building"
+                ],
+                "answer": 3,
+                "explanation": "Construction creates a lasting government asset. Salaries, interest and operating bills are normally revenue expenditure."
+            },
+            {
+                "prompt": "Fiscal deficit is ₹250 crore and interest payments on past debt are ₹80 crore. What is the primary deficit?",
+                "options": [
+                    "₹170 crore",
+                    "₹330 crore",
+                    "₹250 crore",
+                    "₹80 crore"
+                ],
+                "answer": 0,
+                "explanation": "Primary deficit equals fiscal deficit minus interest payments. Thus ₹250 − ₹80 = ₹170 crore."
+            },
+            {
+                "prompt": "A government uses revenue from progressive taxation to provide scholarships to low-income students. Which budget objective does this best illustrate?",
+                "options": [
+                    "Measuring aggregate output",
+                    "Managing the exchange rate",
+                    "Redistribution of income and opportunity",
+                    "Increasing the supply of bank deposits"
+                ],
+                "answer": 2,
+                "explanation": "The tax and spending measures shift resources toward lower-income households. This is an example of the redistributive role of a budget."
+            }
+        ]
+    },
+    {
+        "title": "Balance of Payments",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "An Indian software firm receives payment from a client abroad for a service delivered during the year. How is the transaction recorded in India’s balance of payments?",
+                "options": [
+                    "As a current-account debit for a service import",
+                    "As a capital-account credit for external borrowing",
+                    "As a current-account credit for a service export",
+                    "As a capital-account debit for acquiring a foreign asset"
+                ],
+                "answer": 2,
+                "explanation": "A resident sold a service to a non-resident. Service exports are receipts, so this transaction is a current-account credit."
+            },
+            {
+                "prompt": "Under a flexible exchange rate, demand for US dollars rises and the supply of dollars is unchanged. If the rate is quoted in rupees per dollar, what follows in the textbook demand-and-supply model?",
+                "options": [
+                    "The rate rises and the rupee depreciates against the dollar.",
+                    "The rate falls and the rupee depreciates against the dollar.",
+                    "The rate rises and the rupee appreciates against the dollar.",
+                    "The rate stays fixed regardless of demand."
+                ],
+                "answer": 0,
+                "explanation": "Greater dollar demand raises the rupee price of a dollar when supply is unchanged. More rupees are then needed to buy a dollar, indicating rupee depreciation."
+            },
+            {
+                "prompt": "Which arrangement best illustrates a managed floating exchange rate?",
+                "options": [
+                    "The central bank always exchanges currencies at one legally fixed rate.",
+                    "The rate is determined by markets, and the central bank never intervenes.",
+                    "The rate is set each day by dividing national GDP by imports.",
+                    "Market demand and supply generally determine the rate, with occasional central-bank intervention."
+                ],
+                "answer": 3,
+                "explanation": "A managed float combines market determination with discretionary intervention. It does not require a permanently fixed parity."
+            },
+            {
+                "prompt": "An economy records goods exports of 300 and goods imports of 340. Its net services receipts are 70, net current transfers are 20, and net income from abroad is zero. What is its current-account balance in these units?",
+                "options": [
+                    "A deficit of 40",
+                    "A surplus of 50",
+                    "A surplus of 90",
+                    "A deficit of 50"
+                ],
+                "answer": 1,
+                "explanation": "Net goods exports are −40. Add net services and current transfers to get −40 + 70 + 20 = 50, a surplus."
+            }
+        ]
+    },
+    {
+        "title": "Indian Economy on the Eve of Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which trade pattern best describes a major feature of India’s colonial economy on the eve of independence?",
+                "options": [
+                    "Export dominated by heavy machinery and import dominated by wheat and cotton",
+                    "Complete absence of trade with industrial economies",
+                    "Equal shares of machinery exports and software exports",
+                    "Export of primary goods and import of manufactured goods"
+                ],
+                "answer": 3,
+                "explanation": "India mainly exported primary products such as raw cotton and jute and imported many finished manufactures. This pattern reflected a colonial division of production."
+            },
+            {
+                "prompt": "Why did the decline of many traditional handicraft industries create an employment problem during colonial rule?",
+                "options": [
+                    "All cultivators immediately found salaried jobs in modern industry.",
+                    "Modern industry did not expand fast enough to absorb all displaced workers.",
+                    "Handicraft workers were automatically retrained for modern factories.",
+                    "Displaced workers stopped contributing to the labour force entirely."
+                ],
+                "answer": 1,
+                "explanation": "Many artisans lost livelihoods without an equivalent expansion of modern manufacturing jobs. This increased pressure on other sources of work, including agriculture."
+            },
+            {
+                "prompt": "Which observation best supports the conclusion that a colonial railway network served trade interests as well as transporting passengers?",
+                "options": [
+                    "Track gauges were identical in every region.",
+                    "Passenger journeys never used stations near markets.",
+                    "Lines linked inland production centres to export ports.",
+                    "Rail freight carried no agricultural products."
+                ],
+                "answer": 2,
+                "explanation": "A rail link between production centres and ports lowered the cost of moving goods for export. This connection directly illustrates the trade function."
+            },
+            {
+                "prompt": "What is one reason the zamindari system could hold down agricultural investment under colonial rule?",
+                "options": [
+                    "Cultivators often had limited security and weak incentives to make long-term improvements.",
+                    "Cultivators had a guaranteed right to keep all additional income from improvements.",
+                    "The system eliminated the need to pay land revenue.",
+                    "Every landlord was required to finance irrigation for all tenants."
+                ],
+                "answer": 0,
+                "explanation": "When cultivators lack security or cannot retain much of the return, the incentive and capacity to invest in improvements such as irrigation are weaker."
+            }
+        ]
+    },
+    {
+        "title": "Indian Economy 1950–1990",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A planning policy protects a domestic industry so it can produce goods that the country previously bought from abroad. What is the policy called?",
+                "options": [
+                    "Import substitution",
+                    "Trade liberalisation",
+                    "Privatisation",
+                    "Export of primary goods"
+                ],
+                "answer": 0,
+                "explanation": "Import substitution aims to replace imports with domestic products. Protection was one way used to give developing domestic industries time to grow."
+            },
+            {
+                "prompt": "Why did regions with reliable irrigation often benefit earlier from the Green Revolution than regions without it?",
+                "options": [
+                    "High-yielding seed varieties produced the same output regardless of water supply.",
+                    "The programme applied only where crops received no irrigation.",
+                    "High-yielding seed varieties depended on complementary inputs, including reliable water.",
+                    "Reliable irrigation prevented farmers from using the newer varieties."
+                ],
+                "answer": 2,
+                "explanation": "High-yielding varieties worked best with complementary inputs such as irrigation and fertilisers. Unequal access to those inputs contributed to uneven early gains."
+            },
+            {
+                "prompt": "Which land reform was intended to limit the amount of agricultural land that one person or household could hold?",
+                "options": [
+                    "Abolition of import duties",
+                    "Land ceiling legislation",
+                    "Industrial licensing",
+                    "Creation of export processing zones"
+                ],
+                "answer": 1,
+                "explanation": "Land ceilings set an upper limit on landholdings. Surplus land could then become available for redistribution, subject to the law’s implementation."
+            },
+            {
+                "prompt": "Which combination best represents the main goals of India’s early Five Year Plans?",
+                "options": [
+                    "Growth, privatisation, currency depreciation and deflation",
+                    "Self-reliance, complete trade isolation, zero investment and price control",
+                    "Equity, abolition of industry, free imports and zero public spending",
+                    "Growth, modernisation, self-reliance and equity"
+                ],
+                "answer": 3,
+                "explanation": "The planning framework combined higher output with technological and social change, reduced dependence and broader sharing of development gains."
+            }
+        ]
+    },
+    {
+        "title": "Liberalisation, Privatisation and Globalisation",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which change best illustrates liberalisation in the context of India’s economic reforms from 1991?",
+                "options": [
+                    "Transferring a private company to government ownership",
+                    "Removing the requirement for an industrial licence in many industries",
+                    "Increasing the number of sectors subject to compulsory industrial licensing",
+                    "Banning all competition with a state-run producer"
+                ],
+                "answer": 1,
+                "explanation": "Liberalisation reduces restrictions on economic activity. Easing industrial licensing gives eligible firms more freedom to enter or expand."
+            },
+            {
+                "prompt": "Consider a public enterprise whose controlling stake is sold to a private investor. Which reform does that sale most directly illustrate?",
+                "options": [
+                    "Trade liberalisation",
+                    "Demonetisation",
+                    "Import substitution",
+                    "Privatisation"
+                ],
+                "answer": 3,
+                "explanation": "The sale transfers effective control from the government to private ownership. Selling a small minority stake would be disinvestment without necessarily transferring control."
+            },
+            {
+                "prompt": "A firm makes one component in India, buys others abroad and sells the finished product in several countries. Which aspect of globalisation is illustrated?",
+                "options": [
+                    "A production and sales network that spans national borders",
+                    "The conversion of a domestic private firm into a state enterprise",
+                    "A ban on imports to protect small domestic producers",
+                    "The division of one firm into several government departments"
+                ],
+                "answer": 0,
+                "explanation": "The firm obtains inputs and sells output internationally. This links production and markets across economies."
+            },
+            {
+                "prompt": "Which statement identifies a basic feature of the Goods and Services Tax as taught in the reform chapter?",
+                "options": [
+                    "The tax applies only to personal wages and salaries.",
+                    "It is a tax paid solely because someone holds cash.",
+                    "Input-tax credit can reduce repeated taxation of the same value along the supply chain.",
+                    "It is a single charge paid only on exported services."
+                ],
+                "answer": 2,
+                "explanation": "Where input-tax credit applies, tax already paid on eligible purchases can offset tax on sales. This reduces cascading, or tax on tax."
+            }
+        ]
+    },
+    {
+        "title": "Human Capital Formation in India",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A company funds training that enables staff to use a new inventory system more accurately. What form of capital has the company helped build?",
+                "options": [
+                    "Physical capital only",
+                    "Natural capital",
+                    "Human capital",
+                    "Financial capital only"
+                ],
+                "answer": 2,
+                "explanation": "Training develops workers’ knowledge and skills. Those productive capabilities are human capital, while the inventory hardware itself is physical capital."
+            },
+            {
+                "prompt": "What is the key distinction between treating education as human capital and treating it as part of human development?",
+                "options": [
+                    "Human capital emphasises productivity, while human development also values the capabilities education provides.",
+                    "Human development counts education only when it raises a firm’s profit.",
+                    "Human capital treats education as unrelated to output or income.",
+                    "Both concepts measure education solely by years worked after graduation."
+                ],
+                "answer": 0,
+                "explanation": "Human capital analysis emphasises how education improves productive capacity. Human development also treats knowledge and wider opportunities as valuable in their own right."
+            },
+            {
+                "prompt": "A student gives up a part-time job to undertake vocational training. Which item is an opportunity cost of that training?",
+                "options": [
+                    "The increase in skills gained through training",
+                    "The certificate received at the end of training",
+                    "Income earned later because of the new qualification",
+                    "The wages the student would otherwise have earned"
+                ],
+                "answer": 3,
+                "explanation": "The next-best alternative given up includes the wages forgone. The new skills and any later additional income are potential benefits."
+            },
+            {
+                "prompt": "Which example shows why spending on health can create human capital?",
+                "options": [
+                    "A machine produces more after a repair, with no change in workers’ health.",
+                    "Better health reduces illness-related absences, allowing workers to work more consistently.",
+                    "A field produces less because of declining soil fertility.",
+                    "A firm issues new shares without changing its workforce."
+                ],
+                "answer": 1,
+                "explanation": "Health contributes to people’s productive capacity. Fewer illness-related absences can improve their ability to work and learn."
+            }
+        ]
+    },
+    {
+        "title": "Rural Development",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Several small farmers create a cooperative that grades their produce and sells it jointly. What problem can this arrangement help address?",
+                "options": [
+                    "The fact that crops require some time to mature",
+                    "The physical distance between the farm and every market",
+                    "The need for seeds and labour during cultivation",
+                    "Weak bargaining power when each farmer sells a small quantity alone"
+                ],
+                "answer": 3,
+                "explanation": "Joint marketing can pool output, standardise grading and improve farmers’ bargaining position. It cannot by itself remove distance or biological production requirements."
+            },
+            {
+                "prompt": "A rural household adds beekeeping and food processing to its sources of income. What principle of rural development is this an example of?",
+                "options": [
+                    "Substituting imports for domestic output",
+                    "Diversification of rural livelihoods",
+                    "Fixing the exchange rate",
+                    "Replacing all rural work with crop production"
+                ],
+                "answer": 1,
+                "explanation": "Diversification adds agricultural or non-agricultural activities. Multiple income sources can reduce reliance on the outcome of a single crop."
+            },
+            {
+                "prompt": "What can a self-help group contribute to rural access to credit?",
+                "options": [
+                    "Every member automatically qualifies for unlimited, risk-free loans.",
+                    "The group makes repayment unnecessary for debts taken by its members.",
+                    "Small regular savings can form a pooled fund that supports loans to group members.",
+                    "It replaces the need for financial records and collective decisions."
+                ],
+                "answer": 2,
+                "explanation": "A self-help group can mobilise members’ savings and make small loans, often with collectively agreed rules. This can help households that have limited access to formal credit."
+            },
+            {
+                "prompt": "Which general principle is associated with organic farming as an alternative form of rural production?",
+                "options": [
+                    "Reliance on ecological processes and permitted inputs in place of routine synthetic inputs",
+                    "Replacement of soil-health practices with higher chemical input use",
+                    "Dependence on a single marketing channel for every crop",
+                    "An automatic guarantee of greater yields in every season"
+                ],
+                "answer": 0,
+                "explanation": "Organic farming emphasises ecological methods and restricted input use. Yields and marketing outcomes depend on local conditions and are not guaranteed."
+            }
+        ]
+    },
+    {
+        "title": "Employment: Growth, Informalisation and Other Issues",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A village of 450 residents has 180 employed people and 35 other people actively seeking work. What is the worker-population ratio?",
+                "options": [
+                    "40%",
+                    "47.8%",
+                    "83.7%",
+                    "7.8%"
+                ],
+                "answer": 0,
+                "explanation": "The worker-population ratio is employed people divided by the total population, multiplied by 100. Here 180 ÷ 450 × 100 = 40%. Those seeking but without work do not count as employed."
+            },
+            {
+                "prompt": "A registered factory directly hires a worker by the day. The worker has no paid leave or employer-provided social protection. What does this illustrate?",
+                "options": [
+                    "Every job in a formal establishment is automatically formal.",
+                    "Workers lacking social protection are always self-employed.",
+                    "Informal employment can exist inside a formal-sector enterprise.",
+                    "Casual workers are excluded from measures of employment."
+                ],
+                "answer": 2,
+                "explanation": "The status of a job depends on its conditions, including security and social protection. Informal employment can therefore exist within a formally registered enterprise."
+            },
+            {
+                "prompt": "Six relatives work on a farm. After two leave for other work, the farm produces exactly the same output with the remaining four, with all other inputs unchanged. What does this illustrate?",
+                "options": [
+                    "Seasonal unemployment",
+                    "Disguised unemployment",
+                    "Urban structural unemployment",
+                    "Full productive employment of all six farm workers"
+                ],
+                "answer": 1,
+                "explanation": "The two departing workers were counted as working, yet their removal did not lower output. This indicates that labour input on the farm exceeded the amount needed for that level of production."
+            },
+            {
+                "prompt": "Which person is best classified as self-employed?",
+                "options": [
+                    "A cashier who receives a monthly salary from a supermarket",
+                    "A construction labourer paid by a contractor for each day worked",
+                    "A school clerk hired on a yearly wage contract",
+                    "A tailor who runs her own shop, pays its costs and keeps its earnings"
+                ],
+                "answer": 3,
+                "explanation": "The tailor operates her own enterprise and receives its residual income. The other people work for employers and are paid wages or salaries."
+            }
+        ]
+    },
+    {
+        "title": "Environment and Sustainable Development",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which policy goal best reflects sustainable development?",
+                "options": [
+                    "Maximising today’s output regardless of future environmental costs",
+                    "Meeting present needs while protecting the resources and opportunities available to future generations",
+                    "Treating every form of resource depletion as harmless if GDP grows",
+                    "Preventing all economic activity even where ecological capacity is protected"
+                ],
+                "answer": 1,
+                "explanation": "Sustainable development considers current well-being and the foundation for future well-being, including the lasting ability of the environment to support human needs."
+            },
+            {
+                "prompt": "A factory’s selling price covers its fuel and labour but does not reflect the harm caused by its emissions to nearby residents. What economic issue is illustrated?",
+                "options": [
+                    "A positive production spillover",
+                    "A balanced government budget",
+                    "A rise in national income equal to the health harm",
+                    "A negative externality"
+                ],
+                "answer": 3,
+                "explanation": "Part of the production cost is imposed on people who neither buy nor sell the product. The full social cost is therefore greater than the factory’s private cost."
+            },
+            {
+                "prompt": "A fishery’s stock declines because catches repeatedly exceed natural replenishment. Which change directly addresses the sustainability problem?",
+                "options": [
+                    "Reducing the catch to a level that can be replenished",
+                    "Treating fish as a non-renewable resource in all circumstances",
+                    "Catching more fish so revenues offset the fall in stock",
+                    "Measuring sustainability solely by the current market price"
+                ],
+                "answer": 0,
+                "explanation": "Even renewable resources can be depleted when extraction exceeds replenishment. Bringing the catch within the stock’s capacity to recover addresses the cause."
+            },
+            {
+                "prompt": "Which statement best explains the link between burning fossil fuels and long-run global warming?",
+                "options": [
+                    "It directly reduces atmospheric greenhouse gas concentrations.",
+                    "It causes warming only by changing the colour of ocean water.",
+                    "It releases carbon dioxide, which contributes to heat retention in the atmosphere.",
+                    "It stops the atmosphere from absorbing outgoing infrared energy."
+                ],
+                "answer": 2,
+                "explanation": "Carbon dioxide is a greenhouse gas. Additional carbon dioxide increases the greenhouse effect, influencing long-run global temperature."
+            }
+        ]
+    },
+    {
+        "title": "Comparative Development Experiences of India and its Neighbours",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which sequence correctly orders the two commonly studied reform episodes in China and India?",
+                "options": [
+                    "India’s major 1991 reforms came before China’s 1978 reform and opening.",
+                    "Both reform episodes began in 1991.",
+                    "China’s reform and opening began in 1978, before India’s major reforms in 1991.",
+                    "Both reform episodes began in 1978."
+                ],
+                "answer": 2,
+                "explanation": "China began its reform and opening programme in 1978. India’s major liberalisation, privatisation and globalisation reforms began in 1991."
+            },
+            {
+                "prompt": "A country has 30% of its employed workers in agriculture, which contributes 15% of total output. Using these shares, how does agricultural output per worker compare with the average across the whole economy?",
+                "options": [
+                    "It is half the national average per worker.",
+                    "It equals the national average per worker.",
+                    "It is twice the national average per worker.",
+                    "It is 15 times the national average per worker."
+                ],
+                "answer": 0,
+                "explanation": "Average output per agricultural worker relative to the national average is the sector’s output share divided by its employment share. Here 0.15 ÷ 0.30 = 0.5."
+            },
+            {
+                "prompt": "Country A starts the year with 60 million people and adds 1.2 million. Country B starts with 100 million and adds 1.5 million. Which country shows faster percentage population growth that year?",
+                "options": [
+                    "Country B at 2% compared with Country A at 1.5%",
+                    "Country B because its population increased by more people",
+                    "Both countries at the same percentage rate",
+                    "Country A at 2% compared with Country B at 1.5%"
+                ],
+                "answer": 3,
+                "explanation": "Compare the increase to the starting population. For A, 1.2 ÷ 60 × 100 = 2%. For B, 1.5 ÷ 100 × 100 = 1.5%."
+            },
+            {
+                "prompt": "Two neighbouring economies report the same real GDP per person but have different literacy rates and life expectancies. What conclusion is justified?",
+                "options": [
+                    "The two economies must have identical levels of human development.",
+                    "Income per person alone does not capture differences in human development.",
+                    "The economy with lower literacy must also have lower GDP per person.",
+                    "Literacy can be excluded because it has no bearing on human development."
+                ],
+                "answer": 1,
+                "explanation": "GDP per person measures average output, while human development also considers dimensions such as education and health. Equal output can coexist with different outcomes in these areas."
+            }
+        ]
+    }
+]

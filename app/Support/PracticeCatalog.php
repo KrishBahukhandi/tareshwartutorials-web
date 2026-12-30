@@ -13,12 +13,20 @@ class PracticeCatalog
         'chemistry' => 'Chemistry',
         'mathematics' => 'Mathematics',
         'biology' => 'Biology',
+        'accountancy' => 'Accountancy',
+        'business-studies' => 'Business Studies',
+        'economics' => 'Economics',
     ];
 
     public const FULL_SYLLABUS = 'full-syllabus';
 
+    private const ACCOUNTANCY_OPTIONS = [
+        'financial-statements' => 'Financial Statement Analysis',
+        'computerised-accounting' => 'Computerised Accounting',
+    ];
+
     /**
-     * @return array<string, array{title: string, note_id: int|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string}>}>
+     * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string}>}>
      */
     public static function assignments(string $subject): array
     {
@@ -31,18 +39,32 @@ class PracticeCatalog
                 flags: JSON_THROW_ON_ERROR,
             );
             $assignments = [];
-            $fullQuestions = [];
+            $questionsByTrack = ['' => []];
+            $options = $subject === 'accountancy' ? self::ACCOUNTANCY_OPTIONS : ['' => null];
 
             foreach ($chapters as $chapter) {
-                $assignments[Str::slug($chapter['title'])] = $chapter;
-                array_push($fullQuestions, ...array_slice($chapter['questions'], 0, 2));
+                $track = $chapter['track'] ?? '';
+                $assignments[Str::slug($chapter['title'])] = [
+                    'title' => $chapter['title'],
+                    'note_id' => $chapter['note_id'],
+                    'mode' => 'chapter',
+                    'section' => $subject === 'accountancy' ? ($options[$track] ?? 'Part A') : null,
+                    'questions' => $chapter['questions'],
+                ];
+                $questionsByTrack[$track] ??= [];
+                array_push($questionsByTrack[$track], ...array_slice($chapter['questions'], 0, 2));
             }
 
-            $assignments[self::FULL_SYLLABUS] = [
-                'title' => 'Full-syllabus practice test',
-                'note_id' => null,
-                'questions' => $fullQuestions,
-            ];
+            foreach ($options as $track => $label) {
+                $key = $track === '' ? self::FULL_SYLLABUS : self::FULL_SYLLABUS.'-'.$track;
+                $assignments[$key] = [
+                    'title' => $label ? 'Full-syllabus practice test · '.$label : 'Full-syllabus practice test',
+                    'note_id' => null,
+                    'mode' => 'full',
+                    'section' => null,
+                    'questions' => $track === '' ? $questionsByTrack[''] : [...$questionsByTrack[''], ...$questionsByTrack[$track]],
+                ];
+            }
 
             return $assignments;
         });
