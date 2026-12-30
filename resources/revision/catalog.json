@@ -2225,5 +2225,105 @@
         "slug": "vitan-class-12",
         "description": "वितान भाग 2 के निर्धारित पाठ सिल्वर वैडिंग, जूझ और अतीत में दबे पाँव।",
         "curriculum_label": "Class XII study guide"
+    },
+    "242": {
+        "title": "Solutions",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 1",
+        "file_path": "notes/solutions-class-12.pdf",
+        "slug": "solutions-class-12",
+        "description": "Learn solution concentration, Henry’s law, Raoult’s law and all four colligative properties with solved Class 12 Chemistry problems.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "243": {
+        "title": "Electrochemistry",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 2",
+        "file_path": "notes/electrochemistry-class-12.pdf",
+        "slug": "electrochemistry-class-12",
+        "description": "Study galvanic and electrolytic cells, the Nernst equation, conductivity, batteries and corrosion with solved Class 12 Chemistry calculations.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "244": {
+        "title": "Chemical Kinetics",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 3",
+        "file_path": "notes/chemical-kinetics-class-12.pdf",
+        "slug": "chemical-kinetics-class-12",
+        "description": "Understand reaction rates, rate laws, zero- and first-order plots, half-life and Arrhenius calculations with Class 12 Chemistry examples.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "245": {
+        "title": "The d- and f-Block Elements",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 4",
+        "file_path": "notes/the-d-and-f-block-elements-class-12.pdf",
+        "slug": "the-d-and-f-block-elements-class-12",
+        "description": "Class 12 Chemistry notes on transition-metal configurations, oxidation states and magnetism, chromium and manganese compounds, lanthanoids and actinoids.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "246": {
+        "title": "Coordination Compounds",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 5",
+        "file_path": "notes/coordination-compounds-class-12.pdf",
+        "slug": "coordination-compounds-class-12",
+        "description": "Class 12 Chemistry notes on ligands, Werner’s theory, IUPAC names, isomerism, valence bond and crystal field models, metal carbonyls and applications.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "247": {
+        "title": "Haloalkanes and Haloarenes",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 6",
+        "file_path": "notes/haloalkanes-and-haloarenes-class-12.pdf",
+        "slug": "haloalkanes-and-haloarenes-class-12",
+        "description": "Class 12 Haloalkanes and Haloarenes notes on C–X bonds, preparation, substitution, elimination, aromatic reactivity and environmental effects.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "248": {
+        "title": "Alcohols, Phenols and Ethers",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 7",
+        "file_path": "notes/alcohols-phenols-and-ethers-class-12.pdf",
+        "slug": "alcohols-phenols-and-ethers-class-12",
+        "description": "Class 12 Alcohols, Phenols and Ethers notes on structure, preparation, acidity, oxidation, ring substitution and ether cleavage.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "249": {
+        "title": "Aldehydes, Ketones and Carboxylic Acids",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 8",
+        "file_path": "notes/aldehydes-ketones-and-carboxylic-acids-class-12.pdf",
+        "slug": "aldehydes-ketones-and-carboxylic-acids-class-12",
+        "description": "Class 12 Aldehydes, Ketones and Carboxylic Acids notes on preparation, carbonyl addition, aldol, Cannizzaro and acid reactions.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "250": {
+        "title": "Amines",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 9",
+        "file_path": "notes/amines-class-12.pdf",
+        "slug": "amines-class-12",
+        "description": "Class 12 Amines notes on classification, preparation, basicity, identity tests and diazonium chemistry, with model answers.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "251": {
+        "title": "Biomolecules",
+        "class_level": "12",
+        "subject": "Chemistry",
+        "chapter": "Chapter 10",
+        "file_path": "notes/biomolecules-class-12.pdf",
+        "slug": "biomolecules-class-12",
+        "description": "Class 12 Biomolecules notes on carbohydrates, proteins, enzymes, vitamins, nucleic acids and hormones, with model answers.",
+        "curriculum_label": "CBSE chapter"
     }
 }

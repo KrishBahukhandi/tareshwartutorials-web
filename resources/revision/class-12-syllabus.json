@@ -5,8 +5,8 @@
         "source": "Physics"
     },
     "Chemistry": {
-        "coverage": "The existing URLs cover Class XI foundations and supplementary gas and liquid properties. The guides connect those concepts to Class XII examples.",
-        "gaps": "Class XII still needs its own guides on Solutions, Electrochemistry, Chemical Kinetics, d- and f-Block Elements, Coordination Compounds, Haloalkanes and Haloarenes, Alcohols, Phenols and Ethers, Aldehydes, Ketones and Carboxylic Acids, Amines, and Biomolecules.",
+        "coverage": "Full notes and PDFs cover all ten Class XII theory units in CBSE’s prescribed order. The foundation guides are available separately.",
+        "gaps": "Check the official practical syllabus separately for laboratory work, projects and assessment.",
         "source": "Chemistry"
     },
     "Mathematics": {

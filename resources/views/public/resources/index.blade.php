@@ -28,7 +28,18 @@
             </dl>
         </details>
     @endif
-    @if($subject && $subjects->has($subject))
+    @if($prescribed->isNotEmpty())
+        <section class="mt-8" aria-labelledby="prescribed-chapters">
+            <h2 id="prescribed-chapters" class="mb-4">CBSE Class {{ $classLevel }} chapters</h2>
+            <x-note-list :notes="$prescribed" compact class="chapter-list"/>
+        </section>
+        @if($supplementary->isNotEmpty())
+            <section class="mt-12" aria-labelledby="supplementary-notes">
+                <h2 id="supplementary-notes" class="mb-4">Foundation and supplementary notes</h2>
+                <x-note-list :notes="$supplementary" compact class="chapter-list"/>
+            </section>
+        @endif
+    @elseif($subject && $subjects->has($subject))
         <x-note-list :notes="$subjects->get($subject)" compact class="chapter-list"/>
     @elseif(!$subject && $subjects->isNotEmpty())
         <div class="subject-grid">

@@ -42,7 +42,7 @@
                 <h1>{{ $title }}</h1>
                 <div class="metadata">
                     <span>{{ $schoolLevel }}</span><span>{{ $freeResource->subject }}</span>
-                    @if($freeResource->chapter && (!$chapter || ($freeResource->class_level === '10' || $freeResource->getKey() === 212)))<span>{{ $freeResource->chapter }}</span>@endif
+                    @if($freeResource->chapter && (!$chapter || $curriculumLabel === 'CBSE chapter' || $freeResource->class_level === '10' || $freeResource->getKey() === 212))<span>{{ $freeResource->chapter }}</span>@endif
                     @if($freeResource->board)<span>{{ $freeResource->board }}</span>@endif
                 </div>
             </div>

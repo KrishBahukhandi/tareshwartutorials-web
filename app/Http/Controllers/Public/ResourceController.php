@@ -39,8 +39,12 @@ class ResourceController extends Controller
         }
 
         $syllabus = BundledChapters::syllabus($classLevel);
+        $catalog = BundledChapters::catalog();
+        [$prescribed, $supplementary] = $subjects->get($subject, collect())->partition(
+            fn (FreeResource $note): bool => ($catalog[$note->getKey()]['curriculum_label'] ?? null) === 'CBSE chapter',
+        );
 
-        return view('public.resources.index', compact('subjects', 'classLevel', 'subject', 'syllabus'));
+        return view('public.resources.index', compact('subjects', 'classLevel', 'subject', 'syllabus', 'prescribed', 'supplementary'));
     }
 
     public function show(FreeResource $freeResource): View

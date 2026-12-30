@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\FreeResource;
+use App\Support\BundledChapters;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\View\View;
@@ -65,8 +66,16 @@ class SearchController extends Controller
             });
         }
 
-        $notes = $results->orderBy('class_level')->orderBy('subject')->orderBy('id')
-            ->paginate(20)->appends(['search' => $query]);
+        $results->orderBy('class_level')->orderBy('subject');
+        $prescribedIds = collect(BundledChapters::catalog())
+            ->filter(fn (array $entry): bool => ($entry['curriculum_label'] ?? null) === 'CBSE chapter')
+            ->keys()->all();
+        if ($prescribedIds !== []) {
+            $placeholders = implode(', ', array_fill(0, count($prescribedIds), '?'));
+            $results->orderByRaw("case when id in ({$placeholders}) then 0 else 1 end", $prescribedIds);
+        }
+
+        $notes = $results->orderBy('id')->paginate(20)->appends(['search' => $query]);
 
         return view('public.search', compact('query', 'notes'));
     }

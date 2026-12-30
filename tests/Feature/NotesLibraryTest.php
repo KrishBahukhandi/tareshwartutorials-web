@@ -115,10 +115,10 @@ test('the chapter pages and PDFs work at their original URLs without a storage s
     [212, 'Rebels and the Raj', 'rebels-and-the-raj', 'The Azamgarh Proclamation', 'class 12 history chapter 10'],
 ]);
 
-test('all 236 legacy lessons work on their original public URLs without a storage service', function () {
+test('all legacy lessons and new chapters work without a storage service', function () {
     $this->seed(ChapterNotesSeeder::class);
     $notes = FreeResource::orderBy('id')->get();
-    expect($notes->modelKeys())->toBe(range(6, 241));
+    expect($notes->modelKeys())->toBe(range(6, 251));
     $sitemap = $this->get('/sitemap.xml')->assertOk();
     config(['filesystems.public_files' => 'offline']);
 
@@ -176,6 +176,21 @@ test('the Class 12 syllabus separates foundation material from current topics', 
     $this->get('/notes/212/download')->assertDownload('rebels-and-the-raj.pdf');
 });
 
+test('Class 12 Chemistry presents all ten CBSE chapters before the foundation notes', function () {
+    $this->seed(ChapterNotesSeeder::class);
+    $this->get('/notes?class=12&subject=Chemistry')->assertOk()
+        ->assertSee('Full notes and PDFs cover all ten Class XII theory units')
+        ->assertSeeInOrder([
+            'CBSE Class 12 chapters', '/notes/242', '/notes/243', '/notes/244',
+            '/notes/245', '/notes/246', '/notes/247', '/notes/248', '/notes/249',
+            '/notes/250', '/notes/251', 'Foundation and supplementary notes', '/notes/165',
+        ]);
+    $this->get('/search?search=class+12+chemistry+chapter+1')->assertOk()
+        ->assertSeeInOrder(['/notes/242', '/notes/165']);
+    $this->get('/notes/242')->assertOk()->assertSee('Chapter 1')->assertSee('Solutions');
+    $this->get('/notes/251/download')->assertDownload('biomolecules-class-12.pdf');
+});
+
 test('seeding upgrades the old history listing without republishing it or losing counts', function () {
     $this->seed(ChapterNotesSeeder::class);
     $note = FreeResource::findOrFail(212);
@@ -186,7 +201,7 @@ test('seeding upgrades the old history listing without republishing it or losing
         'chapter' => 'Chapter 6',
     ]);
     $this->seed(ChapterNotesSeeder::class);
-    expect(FreeResource::count())->toBe(236)
+    expect(FreeResource::count())->toBe(246)
         ->and($note->refresh()->chapter)->toBe('Chapter 10')
         ->and($note->view_count)->toBe(90)
         ->and($note->is_published)->toBeFalse();
