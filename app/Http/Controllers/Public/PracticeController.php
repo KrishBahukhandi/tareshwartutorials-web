@@ -72,6 +72,7 @@ class PracticeController extends Controller
             'id' => (string) Str::uuid(),
             'subject' => $subject,
             'subjectName' => PracticeCatalog::SUBJECTS[$subject],
+            'assignment' => $assignment,
             'test' => $test,
             'contact' => $contact,
         ];
@@ -131,7 +132,7 @@ class PracticeController extends Controller
     }
 
     /**
-     * @return array{id: string, subject: string, subjectName: string, test: array, contact?: array{name: string, email: string}|null, score?: int, total?: int, answers?: list<int>, emailStatus?: string}
+     * @return array{id: string, subject: string, subjectName: string, assignment?: string, test: array, contact?: array{name: string, email: string}|null, score?: int, total?: int, answers?: list<int>, emailStatus?: string}
      */
     private function attempt(Request $request, string $id): array
     {

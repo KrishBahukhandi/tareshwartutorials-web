@@ -75,3 +75,7 @@ document.querySelectorAll('form[data-delete-note]').forEach((form) => {
         if (!confirm('Delete this note and its PDF?')) event.preventDefault();
     });
 });
+
+if (document.querySelector('[data-practice-attempt], [data-practice-completed]')) {
+    import('./practice.js');
+}

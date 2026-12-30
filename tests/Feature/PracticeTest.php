@@ -45,7 +45,7 @@ test('practice can be completed without name or email and scores answers private
     $answers[1] = ($answers[1] + 1) % 4;
 
     $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
-        ->assertSee('Start test')->assertDontSee('Result email');
+        ->assertSee('Test overview')->assertSee('Total marks')->assertSee('Start test')->assertDontSee('Result email');
 
     $start = $this->post(route('practice.tests.start', [$subject, $assignment]), [
         'delivery' => 'screen', 'name' => 'Ignored', 'email' => 'ignored@example.test',
@@ -55,6 +55,9 @@ test('practice can be completed without name or email and scores answers private
 
     $this->get($start->headers->get('Location'))->assertOk()
         ->assertSee($questions[0]['prompt'])
+        ->assertSee('Question navigator')
+        ->assertSee('Review your choices')
+        ->assertSee('type="submit" class="button">Submit test', false)
         ->assertDontSee($questions[0]['explanation']);
     $submit = route('practice.attempt.submit', $state['id']);
     $this->post($submit, ['answers' => [0, 1]])->assertSessionHasErrors('answers');
@@ -63,6 +66,8 @@ test('practice can be completed without name or email and scores answers private
         ->assertSessionMissing('practice.attempt.contact');
     $this->get(route('practice.attempt.show', $state['id']))->assertOk()
         ->assertSee('3 of 4')->assertSee('Incorrect')->assertSee($questions[1]['explanation'])
+        ->assertSee('Missed (1)')
+        ->assertSee(route('practice.tests.show', [$subject, $assignment]))
         ->assertHeader('Cache-Control', 'no-store, private');
     $this->get(route('practice.attempt.show', (string) Str::uuid()))->assertNotFound();
     Mail::assertNothingSent();

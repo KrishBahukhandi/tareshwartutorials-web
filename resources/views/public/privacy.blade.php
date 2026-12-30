@@ -7,7 +7,7 @@
         <h2>Browsing notes</h2>
         <p>You can browse and download notes without creating an account. We count note views and PDF downloads. Your browser stores your light or dark theme preference on this device.</p>
         <h2>Practice tests</h2>
-        <p>We keep the active test and its score in a temporary session so you can answer questions and review your result. You can practise without giving us your name or email.</p>
+        <p>We keep the active test and its score in a temporary session so you can answer questions and review your result. While you work, your browser tab also keeps a draft of your answers. You can practise without giving us your name or email.</p>
         <p>When result email is available, an adult can choose to provide their name and their own email address to receive the score. If you are under 18, ask a parent or guardian to use their details. We use those details for that result only, remove them from the practice session after grading, and share them with our email delivery provider to send the message.</p>
         <h2>Log files</h2>
         <p>Server logs may include IP addresses, browser types, timestamps, requested URLs including search terms, and referring pages. We use these records to maintain the site and troubleshoot errors.</p>

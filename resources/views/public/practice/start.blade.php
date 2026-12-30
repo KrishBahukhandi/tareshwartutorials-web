@@ -9,12 +9,23 @@
     <div class="page-heading max-w-[820px]">
         <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $assignment === 'full-syllabus' ? 'full' : 'chapter']) }}">← Choose another test</a>
         <h1>{{ $test['title'] }}</h1>
-        <div class="metadata"><span>Class 12 {{ $subjectName }}</span><span>{{ count($test['questions']) }} questions</span></div>
-        <p class="summary">Choose one answer per question. You’ll see your score and explanations when you submit.</p>
+        <div class="metadata"><span>Class 12 {{ $subjectName }}</span><span>{{ $assignment === 'full-syllabus' ? 'Full syllabus' : 'Chapter-wise' }}</span></div>
     </div>
 
     <form method="post" action="{{ route('practice.tests.start', [$subject, $assignment]) }}" class="mb-12 grid max-w-[640px] gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6">
         @csrf
+        <h2>Test overview</h2>
+        <dl class="grid grid-cols-2 gap-3">
+            <div class="rounded-xl border border-(--line) bg-(--bg) p-4">
+                <dt class="muted text-sm">Questions</dt>
+                <dd class="mt-1 text-2xl font-bold">{{ count($test['questions']) }}</dd>
+            </div>
+            <div class="rounded-xl border border-(--line) bg-(--bg) p-4">
+                <dt class="muted text-sm">Total marks</dt>
+                <dd class="mt-1 text-2xl font-bold">{{ count($test['questions']) }}</dd>
+            </div>
+        </dl>
+        <p>Choose one answer per question. Each correct answer earns one mark. Review your choices before submitting to see your score and explanations.</p>
         @if($emailAvailable)
             <h2>Email your result</h2>
             <p class="muted">Adults can send a copy of the score to their own inbox. If you’re under 18, ask a parent or guardian to enter their details.</p>
@@ -33,9 +44,6 @@
             </label>
             @error('adult_recipient') <p role="alert" class="font-semibold">{{ $message }}</p> @enderror
             <p class="muted">We use these details to send this score. <a class="text-link" href="{{ route('privacy') }}">Privacy policy</a></p>
-        @else
-            <h2>Ready to practise?</h2>
-            <p class="muted">Your score and explanations will appear here after the test.</p>
         @endif
         @error('email') <p role="alert" class="font-semibold">{{ $message }}</p> @enderror
         <div class="flex flex-wrap gap-3">

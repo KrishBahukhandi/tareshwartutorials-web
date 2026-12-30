@@ -6,29 +6,53 @@
 @endpush
 
 @section('content')
-    <div class="page-heading max-w-[820px]">
+    <div class="page-heading max-w-[900px]" data-practice-completed="{{ $attempt['id'] }}">
         <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · {{ $attempt['test']['title'] }}</p>
         <h1>Your practice result</h1>
-        <p class="summary"><strong>{{ $attempt['score'] }} of {{ $attempt['total'] }}</strong> correct · {{ round($attempt['score'] * 100 / $attempt['total']) }}%</p>
-        @if($attempt['emailStatus'] === 'sent')
-            <p role="status">We sent a copy to the email address you entered.</p>
-        @elseif(in_array($attempt['emailStatus'], ['unconfirmed', 'limited'], true))
-            <p role="status">Email delivery wasn’t confirmed. Your score and answer review are available here.</p>
-        @endif
-        <a class="button mt-5" href="{{ route('practice.index', ['subject' => $attempt['subject']]) }}">Choose another test <x-icon name="arrow"/></a>
     </div>
+    <section aria-label="Score summary" class="mb-10 max-w-[900px] rounded-3xl bg-(--hero) p-5 sm:p-7">
+        <div class="flex flex-wrap items-end justify-between gap-3">
+            <p><strong class="block text-4xl font-bold leading-tight">{{ $attempt['score'] }} of {{ $attempt['total'] }}</strong> correct</p>
+            <p class="font-semibold">{{ round($attempt['score'] * 100 / $attempt['total']) }}%</p>
+        </div>
+        <progress class="practice-progress mt-4 block h-2 w-full" aria-label="Marks earned" value="{{ $attempt['score'] }}" max="{{ $attempt['total'] }}"></progress>
+        @if($attempt['emailStatus'] === 'sent')
+            <p class="mt-4" role="status">We sent a copy to the email address you entered.</p>
+        @elseif(in_array($attempt['emailStatus'], ['unconfirmed', 'limited'], true))
+            <p class="mt-4" role="status">Email delivery wasn’t confirmed. Your score and answer review are available here.</p>
+        @endif
+        <div class="mt-5 flex flex-wrap gap-3">
+            @isset($attempt['assignment'])
+                <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
+            @endisset
+            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject']]) }}">Choose another test <x-icon name="arrow"/></a>
+        </div>
+    </section>
 
-    <section class="mb-14 max-w-[820px]" aria-labelledby="answer-review">
+    <section class="mb-14 max-w-[900px]" aria-labelledby="answer-review" data-practice-result>
         <h2 class="mb-4" id="answer-review">Answer review</h2>
+        @if($attempt['score'] > 0 && $attempt['score'] < $attempt['total'])
+            <div data-practice-filters hidden class="mb-4 flex flex-wrap gap-2" role="group" aria-label="Filter reviewed answers">
+                <button type="button" class="practice-question-link px-3" data-practice-filter="all" aria-pressed="true">All answers</button>
+                <button type="button" class="practice-question-link px-3" data-practice-filter="missed" aria-pressed="false">Missed ({{ $attempt['total'] - $attempt['score'] }})</button>
+            </div>
+        @endif
         <ol class="grid gap-4">
             @foreach($attempt['test']['questions'] as $index => $question)
-                @php($selected = $attempt['answers'][$index])
-                <li class="rounded-2xl border border-(--line) bg-(--surface) p-4 sm:px-6">
-                    <h3 class="font-semibold">{{ $index + 1 }}. {{ $question['prompt'] }}</h3>
-                    <p class="mt-2"><strong>{{ $selected === $question['answer'] ? 'Correct' : 'Incorrect' }}.</strong> Your answer was {{ $question['options'][$selected] }}.</p>
-                    @if($selected !== $question['answer'])
+                @php
+                    $selected = $attempt['answers'][$index];
+                    $correct = $selected === $question['answer'];
+                @endphp
+                <li data-practice-correct="{{ $correct ? 'true' : 'false' }}" class="rounded-2xl border border-(--line) bg-(--surface) p-4 sm:px-6">
+                    <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                        <p class="muted text-sm font-semibold">Question {{ $index + 1 }}</p>
+                        <p class="practice-answer-state" data-correct="{{ $correct ? 'true' : 'false' }}">{{ $correct ? 'Correct' : 'Incorrect' }}</p>
+                    </div>
+                    <h3 class="font-semibold">{{ $question['prompt'] }}</h3>
+                    <p class="mt-2"><strong>Your answer.</strong> {{ $question['options'][$selected] }}</p>
+                    @unless($correct)
                         <p class="mt-1"><strong>Correct answer.</strong> {{ $question['options'][$question['answer']] }}</p>
-                    @endif
+                    @endunless
                     <p class="muted mt-2">{{ $question['explanation'] }}</p>
                 </li>
             @endforeach
