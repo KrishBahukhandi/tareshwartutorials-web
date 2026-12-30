@@ -1,0 +1,502 @@
+[
+    {
+        "title": "Solutions",
+        "note_id": 242,
+        "questions": [
+            {
+                "prompt": "A solution contains 0.600 mol of glucose and 1.50 kg of water. What is its molality?",
+                "options": [
+                    "0.900 mol kg⁻¹",
+                    "2.50 mol kg⁻¹",
+                    "0.400 mol kg⁻¹",
+                    "0.600 mol kg⁻¹"
+                ],
+                "answer": 2,
+                "explanation": "Molality is moles of solute divided by kilograms of solvent, so 0.600 ÷ 1.50 = 0.400 mol kg⁻¹."
+            },
+            {
+                "prompt": "For an ideal solution, the mole fraction of A is 0.40. At this temperature pure A and B have vapour pressures of 100 kPa and 40 kPa, respectively. What is the total vapour pressure?",
+                "options": [
+                    "64 kPa",
+                    "76 kPa",
+                    "40 kPa",
+                    "140 kPa"
+                ],
+                "answer": 0,
+                "explanation": "By Raoult’s law, each partial pressure is the liquid mole fraction multiplied by the pure component’s vapour pressure. The total is (0.40 × 100) + (0.60 × 40) = 64 kPa."
+            },
+            {
+                "prompt": "Which solution gives the largest freezing-point depression at the same solute molality in water, assuming ideal behaviour and complete electrolyte dissociation?",
+                "options": [
+                    "Glucose",
+                    "Sodium chloride",
+                    "Urea",
+                    "Calcium chloride"
+                ],
+                "answer": 3,
+                "explanation": "Freezing-point depression is proportional to the number of dissolved particles. Each CaCl₂ unit yields three ions in this model, compared with two for NaCl and one particle per molecule of glucose or urea."
+            },
+            {
+                "prompt": "Two dilute aqueous solutions contain different non-electrolytes. They have the same molarity and temperature. Which property must be equal under ideal dilute conditions?",
+                "options": [
+                    "Mass concentration",
+                    "Osmotic pressure",
+                    "Boiling point of the pure solute",
+                    "Molar mass of the solute"
+                ],
+                "answer": 1,
+                "explanation": "The osmotic pressure of a dilute non-electrolyte solution is π = cRT. Both solutions have the same c and T, so they exert the same osmotic pressure."
+            }
+        ]
+    },
+    {
+        "title": "Electrochemistry",
+        "note_id": 243,
+        "questions": [
+            {
+                "prompt": "The standard reduction potentials of Cu²⁺/Cu and Zn²⁺/Zn are +0.34 V and −0.76 V, respectively. What is the standard emf of the spontaneous galvanic cell built from these couples?",
+                "options": [
+                    "−0.42 V",
+                    "1.10 V",
+                    "0.42 V",
+                    "−1.10 V"
+                ],
+                "answer": 1,
+                "explanation": "The higher reduction potential identifies Cu²⁺/Cu as the cathode. Subtract the anode’s reduction potential: E°cell = 0.34 − (−0.76) = 1.10 V."
+            },
+            {
+                "prompt": "For a galvanic cell at a fixed temperature, how does the cell potential change if the reaction quotient Q for its overall reaction decreases?",
+                "options": [
+                    "It becomes equal to zero.",
+                    "It is unchanged.",
+                    "It decreases.",
+                    "It increases."
+                ],
+                "answer": 3,
+                "explanation": "In the Nernst equation, Ecell = E°cell − (RT/nF) ln Q. A smaller Q makes the subtracted term smaller, increasing the cell potential."
+            },
+            {
+                "prompt": "Why does the molar conductivity of a weak electrolyte such as ethanoic acid rise sharply as the solution is diluted?",
+                "options": [
+                    "A larger fraction of the dissolved acid forms ions.",
+                    "Each ion gains a greater electric charge.",
+                    "The molar mass of the acid increases.",
+                    "Dilution creates more acid molecules per unit volume."
+                ],
+                "answer": 0,
+                "explanation": "Dilution increases the fraction of the weak acid that ionises. More mobile ions are available per mole of acid, so its molar conductivity rises sharply."
+            },
+            {
+                "prompt": "What is the primary role of the salt bridge in a working galvanic cell?",
+                "options": [
+                    "To carry electrons between the solutions",
+                    "To force both electrodes to have the same potential",
+                    "To allow ionic movement and preserve electrical neutrality in the half-cells",
+                    "To prevent all ions from moving between the half-cells"
+                ],
+                "answer": 2,
+                "explanation": "Ion migration through the salt bridge compensates for charge building up in each half-cell. The external wire carries the electrons."
+            }
+        ]
+    },
+    {
+        "title": "Chemical Kinetics",
+        "note_id": 244,
+        "questions": [
+            {
+                "prompt": "At constant temperature, doubling [A] while keeping [B] fixed doubles the initial rate. Doubling [B] while keeping [A] fixed quadruples that rate. What is the rate law?",
+                "options": [
+                    "Rate = k[A]²[B]",
+                    "Rate = k[A][B]",
+                    "Rate = k[A]²[B]²",
+                    "Rate = k[A][B]²"
+                ],
+                "answer": 3,
+                "explanation": "Doubling [A] multiplies the rate by 2, which gives order 1 in A. Doubling [B] multiplies it by 4, which gives order 2 in B."
+            },
+            {
+                "prompt": "A first-order reaction has a half-life of 12 minutes. What percentage of the original reactant remains after 36 minutes?",
+                "options": [
+                    "12.5%",
+                    "25%",
+                    "33.3%",
+                    "50%"
+                ],
+                "answer": 0,
+                "explanation": "Thirty-six minutes is three half-lives. The remaining fraction is (1/2)³ = 1/8, or 12.5%."
+            },
+            {
+                "prompt": "For a reaction that is zero order in A, which plot is a straight line with slope −k?",
+                "options": [
+                    "ln[A] against time",
+                    "[A] against time",
+                    "1/[A] against time",
+                    "[A]² against time"
+                ],
+                "answer": 1,
+                "explanation": "The integrated zero-order rate law is [A] = [A]₀ − kt. A graph of [A] against time has intercept [A]₀ and slope −k."
+            },
+            {
+                "prompt": "A catalyst speeds up a reversible reaction at constant temperature. What changes?",
+                "options": [
+                    "Only the equilibrium constant",
+                    "The equilibrium constant and the standard reaction enthalpy",
+                    "The pathway and activation barriers for both directions",
+                    "Only the thermodynamic stability of the products"
+                ],
+                "answer": 2,
+                "explanation": "A catalyst provides a different reaction pathway with lower activation barriers. It speeds approach to equilibrium in both directions while leaving the equilibrium constant unchanged at the same temperature."
+            }
+        ]
+    },
+    {
+        "title": "The d- and f-Block Elements",
+        "note_id": 245,
+        "questions": [
+            {
+                "prompt": "Which ion has one unpaired 3d electron?",
+                "options": [
+                    "Zn²⁺",
+                    "Cu⁺",
+                    "Ti³⁺",
+                    "Sc³⁺"
+                ],
+                "answer": 2,
+                "explanation": "Ti is [Ar] 3d² 4s². It loses the two 4s electrons and one 3d electron to form Ti³⁺, which is 3d¹. The other ions listed are 3d⁰ or 3d¹⁰."
+            },
+            {
+                "prompt": "Why do the ionic radii of Ln³⁺ generally decrease from La³⁺ to Lu³⁺?",
+                "options": [
+                    "The 4f electrons shield the increasing nuclear charge very effectively.",
+                    "The 4f electrons shield poorly, so the effective nuclear charge increases.",
+                    "Each successive ion loses another occupied electron shell.",
+                    "Electrons enter the 5s subshell and cancel the extra nuclear charge."
+                ],
+                "answer": 1,
+                "explanation": "Added 4f electrons provide relatively poor shielding. The effective pull of the nucleus on the electron cloud increases, leading to lanthanoid contraction."
+            },
+            {
+                "prompt": "What accounts for the variable oxidation states typical of many transition metals?",
+                "options": [
+                    "Their ns and (n−1)d electrons are close enough in energy to participate to different extents in bonding.",
+                    "Their valence shell always contains eight electrons.",
+                    "The (n−1)d subshell stays chemically inactive in every compound.",
+                    "They contain fewer protons in higher oxidation states."
+                ],
+                "answer": 0,
+                "explanation": "The ns and (n−1)d energy levels are close. Different numbers of these electrons can participate in bonding, giving the element several accessible oxidation states."
+            },
+            {
+                "prompt": "Which property explains why a sample containing unpaired electrons is attracted into a magnetic field?",
+                "options": [
+                    "It displays lanthanoid contraction.",
+                    "It is diamagnetic.",
+                    "It exhibits electrical neutrality.",
+                    "It is paramagnetic."
+                ],
+                "answer": 3,
+                "explanation": "Unpaired electrons have magnetic moments that can respond to an applied field. This results in paramagnetic attraction."
+            }
+        ]
+    },
+    {
+        "title": "Coordination Compounds",
+        "note_id": 246,
+        "questions": [
+            {
+                "prompt": "What are the oxidation state and coordination number of cobalt in [Co(NH₃)₅Cl]²⁺?",
+                "options": [
+                    "+2 and 6",
+                    "+3 and 6",
+                    "+2 and 5",
+                    "+3 and 5"
+                ],
+                "answer": 1,
+                "explanation": "NH₃ is neutral and the coordinated chloride has charge −1, so x − 1 = +2 gives cobalt oxidation state +3. Five NH₃ donors and one chloride donor give coordination number 6."
+            },
+            {
+                "prompt": "Which complex can have distinct cis and trans forms if the coordination geometry is square planar?",
+                "options": [
+                    "[PtCl₄]²⁻",
+                    "[Pt(NH₃)₄]²⁺",
+                    "[Pt(NH₃)₃Cl]⁺",
+                    "[Pt(NH₃)₂Cl₂]"
+                ],
+                "answer": 3,
+                "explanation": "The two chloride ligands of [Pt(NH₃)₂Cl₂] may sit next to each other in the cis form or opposite one another in the trans form. The other complexes have only one possible placement of their ligand types."
+            },
+            {
+                "prompt": "One ligand molecule of ethane-1,2-diamine coordinates to a metal ion through both nitrogen atoms. How is this ligand classified?",
+                "options": [
+                    "Bidentate",
+                    "Monodentate",
+                    "Tridentate",
+                    "Tetradentate"
+                ],
+                "answer": 0,
+                "explanation": "A bidentate ligand binds through two donor atoms. The two nitrogen atoms of ethane-1,2-diamine can each donate a lone pair to the same metal centre."
+            },
+            {
+                "prompt": "Which ligand field gives the lowest-energy d-orbital set as dxy, dxz and dyz, relative to dz² and dx²−y²?",
+                "options": [
+                    "A free metal ion with no ligand field",
+                    "A tetrahedral field",
+                    "An octahedral field",
+                    "A perfectly spherical field"
+                ],
+                "answer": 2,
+                "explanation": "Octahedral ligands point along the coordinate axes. Orbitals along those axes experience greater repulsion, leaving dxy, dxz and dyz in the lower t₂g set."
+            }
+        ]
+    },
+    {
+        "title": "Haloalkanes and Haloarenes",
+        "note_id": 247,
+        "questions": [
+            {
+                "prompt": "Which compound has a halogen directly bonded to a carbon atom in the aromatic ring?",
+                "options": [
+                    "1-Chlorobutane",
+                    "(Chloromethyl)benzene",
+                    "2-Chloropropane",
+                    "Chlorobenzene"
+                ],
+                "answer": 3,
+                "explanation": "Chlorobenzene has a chlorine atom directly bonded to a carbon of the aromatic ring. In (chloromethyl)benzene, chlorine is on the side chain."
+            },
+            {
+                "prompt": "Why does chlorobenzene resist nucleophilic substitution at the C–Cl bond compared with a typical primary chloroalkane?",
+                "options": [
+                    "Resonance gives its C–Cl bond partial double-bond character.",
+                    "The C–Cl bond has no polarity.",
+                    "Chlorine has a positive formal charge in the usual structural formula.",
+                    "The aromatic carbon bonded to chlorine is sp³ hybridised."
+                ],
+                "answer": 0,
+                "explanation": "A chlorine lone pair can interact with the ring’s π system. This gives the C–Cl bond partial double-bond character, making it harder to break than a typical C–Cl bond in a primary chloroalkane."
+            },
+            {
+                "prompt": "Which of these substrates is least sterically hindered for an Sₙ2 reaction at the carbon bearing bromine?",
+                "options": [
+                    "2-Bromopropane",
+                    "Bromomethane",
+                    "2-Bromo-2-methylpropane",
+                    "2-Bromobutane"
+                ],
+                "answer": 1,
+                "explanation": "Bromomethane has no alkyl substituents at the reacting carbon. The nucleophile has the clearest path to attack from the side opposite bromine."
+            },
+            {
+                "prompt": "Which systematic name matches CH₃CH(Cl)CH₂CH₃?",
+                "options": [
+                    "1-Chlorobutane",
+                    "2-Chloro-2-methylpropane",
+                    "2-Chlorobutane",
+                    "1-Chloro-2-methylpropane"
+                ],
+                "answer": 2,
+                "explanation": "The longest chain has four carbon atoms. Numbering from the end nearer chlorine puts the substituent at position 2."
+            }
+        ]
+    },
+    {
+        "title": "Alcohols, Phenols and Ethers",
+        "note_id": 248,
+        "questions": [
+            {
+                "prompt": "Why is phenol more acidic than ethanol?",
+                "options": [
+                    "Loss of H⁺ from phenol gives a resonance-stabilised phenoxide ion.",
+                    "Ethanol has no O–H bond to lose.",
+                    "Ethanol is already positively charged in water.",
+                    "The phenoxide ion has no lone pairs."
+                ],
+                "answer": 0,
+                "explanation": "The negative charge in phenoxide can delocalise into its aromatic ring. Ethoxide lacks this resonance stabilisation, so deprotonating ethanol is less favourable."
+            },
+            {
+                "prompt": "Which compound can be oxidised to propanone without changing its carbon skeleton?",
+                "options": [
+                    "Propan-1-ol",
+                    "Propan-2-ol",
+                    "Methoxyethane",
+                    "Phenol"
+                ],
+                "answer": 1,
+                "explanation": "Propan-2-ol is a secondary alcohol. Oxidation converts the carbon bearing –OH to a carbonyl carbon, giving propanone."
+            },
+            {
+                "prompt": "Which structural formula represents an ether?",
+                "options": [
+                    "CH₃CH₂OH",
+                    "CH₃COOH",
+                    "CH₃OCH₂CH₃",
+                    "CH₃CHO"
+                ],
+                "answer": 2,
+                "explanation": "In an ether, oxygen is singly bonded to two carbon groups. Here it joins a methyl group to an ethyl group."
+            },
+            {
+                "prompt": "Why does ethanol generally have a higher boiling point than its structural isomer dimethyl ether?",
+                "options": [
+                    "Ethanol has twice the molar mass.",
+                    "Dimethyl ether lacks polar bonds.",
+                    "Dimethyl ether has an ionic bond.",
+                    "Ethanol molecules donate and accept intermolecular hydrogen bonds through their –OH groups."
+                ],
+                "answer": 3,
+                "explanation": "Ethanol has O–H groups that participate in hydrogen bonding between ethanol molecules. Dimethyl ether contains an oxygen acceptor but no O–H donor, so its pure liquid lacks this kind of intermolecular hydrogen bonding."
+            }
+        ]
+    },
+    {
+        "title": "Aldehydes, Ketones and Carboxylic Acids",
+        "note_id": 249,
+        "questions": [
+            {
+                "prompt": "Why can a nucleophile attack the carbonyl carbon in ethanal?",
+                "options": [
+                    "The C=O bond is polarised towards carbon.",
+                    "The carbonyl carbon already carries a full negative formal charge.",
+                    "The C=O bond is polarised towards oxygen, leaving carbon partially positive.",
+                    "The carbonyl carbon has a lone pair that reacts as a base."
+                ],
+                "answer": 2,
+                "explanation": "Oxygen attracts the shared electrons more strongly than carbon. The resulting partial positive charge makes the carbonyl carbon electrophilic."
+            },
+            {
+                "prompt": "Which product retains the two-carbon skeleton when ethanal is oxidised to a carboxylic acid?",
+                "options": [
+                    "Ethanoic acid",
+                    "Methanoic acid",
+                    "Ethanol",
+                    "Propanone"
+                ],
+                "answer": 0,
+                "explanation": "Oxidation changes the terminal –CHO group of ethanal to –COOH while keeping the two-carbon chain, giving ethanoic acid."
+            },
+            {
+                "prompt": "Which option identifies a functional group and its usual structural arrangement correctly?",
+                "options": [
+                    "Ketone: a terminal carbonyl bonded to hydrogen",
+                    "Aldehyde: a carbonyl bonded to two carbon groups",
+                    "Carboxylic acid: an oxygen singly bonded to two carbon groups",
+                    "Carboxylic acid: a carbonyl carbon singly bonded to –OH"
+                ],
+                "answer": 3,
+                "explanation": "A carboxyl group contains a carbonyl (C=O) and a hydroxyl (–OH) on the same carbon, written –COOH."
+            },
+            {
+                "prompt": "Which compound lacks the α-hydrogen required to act as the enolate-forming partner in a conventional aldol reaction?",
+                "options": [
+                    "Ethanal",
+                    "Benzaldehyde",
+                    "Propanone",
+                    "Butan-2-one"
+                ],
+                "answer": 1,
+                "explanation": "The atom adjacent to benzaldehyde’s carbonyl carbon is the aromatic ring carbon bearing the substituent. That ring carbon has no attached hydrogen, so benzaldehyde cannot provide the required α-hydrogen."
+            }
+        ]
+    },
+    {
+        "title": "Amines",
+        "note_id": 250,
+        "questions": [
+            {
+                "prompt": "Which compound is a secondary amine?",
+                "options": [
+                    "CH₃NH₂",
+                    "(CH₃)₂NH",
+                    "(CH₃)₃N",
+                    "C₆H₅NH₂"
+                ],
+                "answer": 1,
+                "explanation": "A secondary amine has two carbon groups and one hydrogen attached to nitrogen. Dimethylamine has exactly that arrangement."
+            },
+            {
+                "prompt": "Why is aniline a weaker base than cyclohexylamine?",
+                "options": [
+                    "Aniline has no lone pair on nitrogen.",
+                    "Cyclohexylamine has no carbon–nitrogen bond.",
+                    "The lone pair on aniline’s nitrogen can delocalise into the aromatic ring.",
+                    "Aniline is an ammonium ion before any proton is added."
+                ],
+                "answer": 2,
+                "explanation": "Delocalisation into the benzene ring makes aniline’s nitrogen lone pair less available to bond with a proton. Cyclohexylamine lacks the corresponding aromatic π system."
+            },
+            {
+                "prompt": "What structural feature identifies an azo compound formed by coupling an aryl diazonium ion with an aromatic partner?",
+                "options": [
+                    "A carbon–oxygen–carbon bridge",
+                    "A carbon–carbon triple bond",
+                    "Two separate nitrate groups",
+                    "A –N=N– linkage between the organic groups"
+                ],
+                "answer": 3,
+                "explanation": "Azo coupling joins the organic groups through an azo linkage, –N=N–. Its conjugation with aromatic rings is a feature of many coloured azo dyes."
+            },
+            {
+                "prompt": "What is the ammonium ion formed when methylamine accepts one proton?",
+                "options": [
+                    "CH₃NH₃⁺",
+                    "CH₃NH⁻",
+                    "CH₃NH₂⁺",
+                    "NH₄⁺"
+                ],
+                "answer": 0,
+                "explanation": "The nitrogen lone pair bonds to H⁺. This adds one hydrogen to CH₃NH₂ and gives the positively charged methylammonium ion, CH₃NH₃⁺."
+            }
+        ]
+    },
+    {
+        "title": "Biomolecules",
+        "note_id": 251,
+        "questions": [
+            {
+                "prompt": "Which disaccharide is non-reducing because both of its anomeric carbons take part in the glycosidic bond?",
+                "options": [
+                    "Maltose",
+                    "Lactose",
+                    "Sucrose",
+                    "Cellobiose"
+                ],
+                "answer": 2,
+                "explanation": "In sucrose, the bond joins the anomeric carbon of glucose to the anomeric carbon of fructose. The molecule has no free anomeric centre that can open to give a reducing form."
+            },
+            {
+                "prompt": "Which level of protein structure specifies the order of amino acid residues along a polypeptide chain?",
+                "options": [
+                    "Primary",
+                    "Secondary",
+                    "Tertiary",
+                    "Quaternary"
+                ],
+                "answer": 0,
+                "explanation": "Primary structure is the amino acid sequence. The other levels describe local folding, the overall three-dimensional shape or the arrangement of multiple chains."
+            },
+            {
+                "prompt": "Which set of components forms a nucleotide?",
+                "options": [
+                    "A nitrogenous base and a fatty acid",
+                    "A nitrogenous base, a pentose sugar and one or more phosphate groups",
+                    "A pentose sugar and a glycerol molecule",
+                    "Two amino acid residues and a phosphate group"
+                ],
+                "answer": 1,
+                "explanation": "A nitrogenous base and a pentose sugar form a nucleoside. Adding one or more phosphate groups gives a nucleotide."
+            },
+            {
+                "prompt": "What can happen when heating denatures an enzyme under ordinary denaturing conditions?",
+                "options": [
+                    "Its amino acid sequence is always cut into individual amino acids.",
+                    "It acquires a new sequence of amino acids.",
+                    "Its catalytic activity necessarily increases.",
+                    "Its folded structure changes and it can lose activity while peptide bonds remain intact."
+                ],
+                "answer": 3,
+                "explanation": "Denaturation disrupts interactions that hold a protein’s folded shape. The active site can change shape and lose activity without hydrolysis of the peptide bonds in the primary structure."
+            }
+        ]
+    }
+]

@@ -38,7 +38,10 @@
         </div>
     </section>
     <section class="home-section" aria-labelledby="free-practice">
-        <h2 id="free-practice">Free practice and worksheets</h2>
+        <div class="section-heading">
+            <h2 id="free-practice">Free practice and worksheets</h2>
+            <a class="text-link" href="{{ route('practice.index') }}">Take a Class 12 test <x-icon name="arrow"/></a>
+        </div>
         <div class="mt-4 grid max-w-[980px] gap-3 sm:grid-cols-2">
             <a class="subject-card" href="{{ route('practice.history.part-three') }}">
                 <x-note-icon subject="History"/>

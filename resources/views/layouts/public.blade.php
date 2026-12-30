@@ -20,13 +20,14 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body>
-    <a href="#content" class="sr-only focus:not-sr-only">Skip to notes</a>
+    <a href="#content" class="sr-only focus:not-sr-only">Skip to content</a>
     <header class="site-header">
         <div class="wrap header-inner">
             <x-brand/>
             <nav aria-label="Main navigation" id="primary-links" class="primary-links">
                 <a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
                 <x-class-links :active="$classLevel ?? $freeResource->class_level ?? null"/>
+                <a href="{{ route('practice.index') }}" @if(request()->routeIs('practice.*')) aria-current="page" @endif>Practice</a>
             </nav>
             <div class="header-actions">
                 @unless(request()->routeIs('home', 'search'))

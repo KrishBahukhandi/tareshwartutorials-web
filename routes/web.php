@@ -5,6 +5,7 @@ use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\PasswordChangeController;
 use App\Http\Controllers\Auth\ResetPasswordController;
+use App\Http\Controllers\Public\PracticeController;
 use App\Http\Controllers\Public\ResourceController;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\SitemapController;
@@ -20,6 +21,7 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
         Route::get('/', [ResourceController::class, 'home'])->name('home');
         Route::get('/notes', [ResourceController::class, 'index'])->name('notes.index');
         Route::get('/search', [SearchController::class, 'index'])->name('search');
+        Route::get('/practice', [PracticeController::class, 'index'])->name('practice.index');
         Route::get('/notes/{freeResource}', [ResourceController::class, 'show'])->whereNumber('freeResource')->name('notes.show');
         Route::get('/notes/{freeResource}/download', [ResourceController::class, 'download'])->whereNumber('freeResource')->name('notes.download');
         Route::view('/practice/class-12-history-sample', 'public.practice.history-sample')->name('practice.history.sample');
@@ -45,6 +47,13 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
         Route::view('/terms', 'public.terms')->name('terms');
         Route::view('/privacy', 'public.privacy')->name('privacy');
     });
+
+Route::prefix('practice')->name('practice.')->controller(PracticeController::class)->group(function () {
+    Route::get('tests/{subject}/{assignment}', 'test')->name('tests.show')->block();
+    Route::post('tests/{subject}/{assignment}', 'start')->name('tests.start')->middleware('throttle:15,1')->block();
+    Route::get('attempts/{attempt}', 'show')->whereUuid('attempt')->name('attempt.show')->block();
+    Route::post('attempts/{attempt}', 'submit')->whereUuid('attempt')->name('attempt.submit')->middleware('throttle:15,1')->block(120, 10);
+});
 
 if (config('app.bundled_notes_only')) {
     return;

@@ -1,0 +1,54 @@
+@extends('layouts.public')
+
+@section('title', $test['title'].' | Class 12 '.$subjectName.' Practice')
+@push('head')
+    <meta name="robots" content="noindex">
+@endpush
+
+@section('content')
+    <div class="page-heading max-w-[820px]">
+        <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $assignment === 'full-syllabus' ? 'full' : 'chapter']) }}">← Choose another test</a>
+        <h1>{{ $test['title'] }}</h1>
+        <div class="metadata"><span>Class 12 {{ $subjectName }}</span><span>{{ count($test['questions']) }} questions</span></div>
+        <p class="summary">Choose one answer per question. You’ll see your score and explanations when you submit.</p>
+    </div>
+
+    <form method="post" action="{{ route('practice.tests.start', [$subject, $assignment]) }}" class="mb-12 grid max-w-[640px] gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6">
+        @csrf
+        @if($emailAvailable)
+            <h2>Email your result</h2>
+            <p class="muted">Adults can send a copy of the score to their own inbox. If you’re under 18, ask a parent or guardian to enter their details.</p>
+            <div class="grid gap-2">
+                <label for="recipient-name" class="font-semibold">Name</label>
+                <input id="recipient-name" name="name" type="text" autocomplete="given-name" maxlength="60" required value="{{ old('name') }}" class="min-h-11 rounded-lg border border-(--line) bg-(--bg) px-3">
+                @error('name') <p role="alert" class="font-semibold">{{ $message }}</p> @enderror
+            </div>
+            <div class="grid gap-2">
+                <label for="result-email" class="font-semibold">Result email</label>
+                <input id="result-email" name="email" type="email" autocomplete="email" maxlength="254" required value="{{ old('email') }}" class="min-h-11 rounded-lg border border-(--line) bg-(--bg) px-3">
+            </div>
+            <label class="flex min-h-11 items-center gap-3">
+                <input type="checkbox" name="adult_recipient" value="1" required @checked(old('adult_recipient')) class="size-5 shrink-0 accent-(--accent)">
+                I’m 18 or older and this is my email address.
+            </label>
+            @error('adult_recipient') <p role="alert" class="font-semibold">{{ $message }}</p> @enderror
+            <p class="muted">We use these details to send this score. <a class="text-link" href="{{ route('privacy') }}">Privacy policy</a></p>
+        @else
+            <h2>Ready to practise?</h2>
+            <p class="muted">Your score and explanations will appear here after the test.</p>
+        @endif
+        @error('email') <p role="alert" class="font-semibold">{{ $message }}</p> @enderror
+        <div class="flex flex-wrap gap-3">
+            @if($emailAvailable)
+                <button class="button" type="submit" name="delivery" value="email">Start and email my score <x-icon name="arrow"/></button>
+            @endif
+            <button class="button @if($emailAvailable) secondary @endif" type="submit" name="delivery" value="screen" formnovalidate>
+                {{ $emailAvailable ? 'Start without email' : 'Start test' }} <x-icon name="arrow"/>
+            </button>
+        </div>
+    </form>
+
+    @if($test['note_id'])
+        <p class="mb-12"><a class="text-link" href="{{ route('notes.show', $test['note_id']) }}">Review the chapter notes <x-icon name="arrow"/></a></p>
+    @endif
+@endsection

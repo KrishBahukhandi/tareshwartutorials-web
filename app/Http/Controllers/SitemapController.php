@@ -11,6 +11,7 @@ class SitemapController extends Controller
     {
         $urls = [
             ['loc' => route('home')],
+            ['loc' => route('practice.index')],
             ['loc' => route('practice.history.sample')],
             ['loc' => route('practice.history.part-three')],
             ['loc' => route('projects.consumer-rights')],

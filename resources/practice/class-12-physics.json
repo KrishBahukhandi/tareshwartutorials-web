@@ -1,0 +1,702 @@
+[
+    {
+        "title": "Electric Charges and Fields",
+        "note_id": 252,
+        "questions": [
+            {
+                "prompt": "Charges of +2.0 µC and −3.0 µC are held 0.30 m apart in vacuum. Using k = 9.0 × 10⁹ N·m²/C², what force does either charge experience?",
+                "options": [
+                    "0.060 N, attractive",
+                    "0.60 N, attractive",
+                    "0.60 N, repulsive",
+                    "1.8 N, attractive"
+                ],
+                "answer": 1,
+                "explanation": "Coulomb’s law gives k|q₁q₂|/r² = 0.60 N. The signs are opposite, so the force is attractive."
+            },
+            {
+                "prompt": "A closed spherical surface surrounds +2q and −q. A charge +3q lies outside the surface. What is the net electric flux through the surface?",
+                "options": [
+                    "4q/ε₀",
+                    "2q/ε₀",
+                    "0",
+                    "q/ε₀"
+                ],
+                "answer": 3,
+                "explanation": "Gauss’s law uses the algebraic sum of the enclosed charges, which is +q. An external charge changes the field on the surface but contributes zero net flux."
+            },
+            {
+                "prompt": "Two equal positive point charges are fixed symmetrically on opposite sides of a midpoint. What is the electric field at that midpoint?",
+                "options": [
+                    "Zero, because the two field vectors are equal and opposite",
+                    "Zero, because the total charge is zero",
+                    "Twice the field magnitude due to either charge",
+                    "Directed toward the nearer charge"
+                ],
+                "answer": 0,
+                "explanation": "The two charges are equally distant from the midpoint. Their fields have the same magnitude but point away from their respective charges in opposite directions."
+            },
+            {
+                "prompt": "An electric dipole is held at 90° to a spatially uniform electric field. What are the net force and the magnitude of the torque, if p is the magnitude of its dipole moment and E is the field magnitude?",
+                "options": [
+                    "Zero force and zero torque",
+                    "Nonzero force and torque pE",
+                    "Zero force and torque pE",
+                    "Nonzero force and zero torque"
+                ],
+                "answer": 2,
+                "explanation": "The equal and opposite forces on the charges cancel. Their lines of action are distinct, so the dipole experiences a torque of magnitude pE sin 90° = pE."
+            }
+        ]
+    },
+    {
+        "title": "Electrostatic Potential and Capacitance",
+        "note_id": 253,
+        "questions": [
+            {
+                "prompt": "What are the potential and electric field at the midpoint of two isolated, equal-magnitude charges +q and −q? Take the potential at infinity as zero.",
+                "options": [
+                    "Both are zero",
+                    "Both are nonzero",
+                    "The potential is zero, but the field is nonzero",
+                    "The potential is nonzero, but the field is zero"
+                ],
+                "answer": 2,
+                "explanation": "The two scalar potentials cancel at equal distances. The two fields both point from +q toward −q at the midpoint, so they add."
+            },
+            {
+                "prompt": "A charged parallel-plate capacitor is disconnected from its battery. A dielectric completely fills the gap. What happens to the capacitance and potential difference?",
+                "options": [
+                    "Capacitance increases and potential difference decreases",
+                    "Both increase",
+                    "Capacitance decreases and potential difference increases",
+                    "Both stay the same"
+                ],
+                "answer": 0,
+                "explanation": "The dielectric increases capacitance. The isolated plates retain the same charge, so the potential difference V = Q/C decreases."
+            },
+            {
+                "prompt": "Two ideal capacitors of 3.0 µF and 6.0 µF are connected in series. What is their equivalent capacitance?",
+                "options": [
+                    "9.0 µF",
+                    "4.5 µF",
+                    "3.0 µF",
+                    "2.0 µF"
+                ],
+                "answer": 3,
+                "explanation": "In series, the reciprocal capacitances add. The equivalent capacitance is (3.0 × 6.0)/(3.0 + 6.0) = 2.0 µF."
+            },
+            {
+                "prompt": "An ideal 4.0 µF capacitor is charged to 10 V. How much electrostatic energy does it store?",
+                "options": [
+                    "20 µJ",
+                    "200 µJ",
+                    "400 µJ",
+                    "2,000 µJ"
+                ],
+                "answer": 1,
+                "explanation": "The stored energy is ½CV² = ½ × 4.0 µF × (10 V)² = 200 µJ."
+            }
+        ]
+    },
+    {
+        "title": "Current Electricity",
+        "note_id": 254,
+        "questions": [
+            {
+                "prompt": "A cell with an emf of 6.0 V and internal resistance 1.0 Ω drives 2.0 A through an external resistor. What is the terminal potential difference during discharge?",
+                "options": [
+                    "4.0 V",
+                    "5.0 V",
+                    "6.0 V",
+                    "8.0 V"
+                ],
+                "answer": 0,
+                "explanation": "During discharge, the terminal voltage is the emf minus the internal drop Ir. Here it is 6.0 − 2.0 × 1.0 = 4.0 V."
+            },
+            {
+                "prompt": "At a steady-current junction, 4.0 A and 1.0 A flow in, and 3.0 A flows out through one branch. What happens in the remaining branch?",
+                "options": [
+                    "1.0 A flows in",
+                    "2.0 A flows in",
+                    "2.0 A flows out",
+                    "8.0 A flows out"
+                ],
+                "answer": 2,
+                "explanation": "Charge does not accumulate at a steady-current junction. The total of 5.0 A entering equals 3.0 A plus the remaining 2.0 A flowing out."
+            },
+            {
+                "prompt": "A uniform wire is replaced by another wire of the same material and temperature, with twice the length and twice the cross-sectional area. How does its resistance compare?",
+                "options": [
+                    "It halves",
+                    "It stays the same",
+                    "It doubles",
+                    "It quadruples"
+                ],
+                "answer": 1,
+                "explanation": "For fixed resistivity, R = ρL/A. Doubling both L and A leaves their ratio, and therefore the resistance, unchanged."
+            },
+            {
+                "prompt": "In a balanced Wheatstone bridge, one branch has 2.0 Ω above 3.0 Ω, while the other has 4.0 Ω above an unknown X. The galvanometer joins the two midpoints. What is X?",
+                "options": [
+                    "1.5 Ω",
+                    "2.7 Ω",
+                    "4.0 Ω",
+                    "6.0 Ω"
+                ],
+                "answer": 3,
+                "explanation": "Zero galvanometer current means the midpoints have the same potential. The ratios are 2.0/3.0 = 4.0/X, so X = 6.0 Ω."
+            }
+        ]
+    },
+    {
+        "title": "Moving Charges and Magnetism",
+        "note_id": 255,
+        "questions": [
+            {
+                "prompt": "An electron moves parallel to a uniform magnetic field. What is the magnitude of its magnetic force?",
+                "options": [
+                    "|q|vB",
+                    "½|q|vB",
+                    "2|q|vB",
+                    "Zero"
+                ],
+                "answer": 3,
+                "explanation": "The magnitude of the magnetic force is |q|vB sin θ. When the velocity is parallel to the field, θ is 0° and the cross product is zero."
+            },
+            {
+                "prompt": "Two long, straight, parallel wires carry steady currents in the same direction. How do the wires interact?",
+                "options": [
+                    "They repel each other",
+                    "They attract each other",
+                    "Each experiences a force along its length",
+                    "Each experiences zero force"
+                ],
+                "answer": 1,
+                "explanation": "Each wire lies in the magnetic field produced by the other. Applying the right-hand rules to that field and to the current yields forces directed toward each other."
+            },
+            {
+                "prompt": "A single circular loop and a second single circular loop carry the same current. The second loop has three times the radius of the first. What is the second loop’s field magnitude at its own centre, relative to the first?",
+                "options": [
+                    "One third as large",
+                    "One ninth as large",
+                    "The same",
+                    "Three times as large"
+                ],
+                "answer": 0,
+                "explanation": "For a single circular loop, the field at its centre has magnitude μ₀I/(2R). Tripling the radius at fixed current divides the field by three."
+            },
+            {
+                "prompt": "Which change converts a sensitive galvanometer into an ammeter with a larger current range?",
+                "options": [
+                    "Place a high resistance in parallel",
+                    "Place a high resistance in series",
+                    "Place a low resistance in parallel",
+                    "Place a low resistance in series"
+                ],
+                "answer": 2,
+                "explanation": "A low parallel resistance acts as a shunt, so most of the measured current bypasses the sensitive coil."
+            }
+        ]
+    },
+    {
+        "title": "Magnetism and Matter",
+        "note_id": 256,
+        "questions": [
+            {
+                "prompt": "A ferromagnetic sample is heated above its Curie temperature without chemical change. Which behaviour is normally observed above that temperature?",
+                "options": [
+                    "It becomes a stronger ferromagnet",
+                    "It becomes paramagnetic",
+                    "It becomes strongly diamagnetic",
+                    "It retains the same spontaneous magnetisation"
+                ],
+                "answer": 1,
+                "explanation": "Above the Curie temperature, thermal agitation destroys long-range ferromagnetic order. The material still responds weakly to an applied field as a paramagnet."
+            },
+            {
+                "prompt": "A small diamagnetic sample can move freely in a nonuniform magnetic field. What is its tendency?",
+                "options": [
+                    "It moves toward the stronger field",
+                    "It acquires permanent magnetism",
+                    "It is unaffected by the field gradient",
+                    "It moves toward the weaker field"
+                ],
+                "answer": 3,
+                "explanation": "A diamagnet acquires weak magnetisation opposed to the applied field, so the force in a nonuniform field is toward the region of smaller field magnitude."
+            },
+            {
+                "prompt": "How do ideal magnetic field lines run inside a uniformly magnetised bar magnet?",
+                "options": [
+                    "From its south pole toward its north pole, closing the external loops",
+                    "From its north pole toward its south pole, ending there",
+                    "Outward from both poles",
+                    "There are no magnetic field lines inside it"
+                ],
+                "answer": 0,
+                "explanation": "Magnetic field lines are closed. Outside the bar magnet they go from north to south, and inside they return from south to north."
+            },
+            {
+                "prompt": "A bar magnet is free to rotate in a uniform magnetic field. Which orientation gives stable equilibrium?",
+                "options": [
+                    "Its magnetic moment is perpendicular to the field",
+                    "Its magnetic moment points opposite to the field",
+                    "Its magnetic moment points in the direction of the field",
+                    "Any orientation gives stable equilibrium"
+                ],
+                "answer": 2,
+                "explanation": "The magnetic potential energy is lowest when the moment points along the field. A small displacement from that alignment produces a restoring torque."
+            }
+        ]
+    },
+    {
+        "title": "Electromagnetic Induction",
+        "note_id": 257,
+        "questions": [
+            {
+                "prompt": "The magnetic flux per turn in a stationary 50-turn coil changes uniformly from 0.030 Wb to 0.010 Wb in 0.20 s. What is the magnitude of the induced emf?",
+                "options": [
+                    "0.10 V",
+                    "2.5 V",
+                    "5.0 V",
+                    "10 V"
+                ],
+                "answer": 2,
+                "explanation": "Faraday’s law gives N|ΔΦ|/Δt = 50 × 0.020/0.20 = 5.0 V."
+            },
+            {
+                "prompt": "The north pole of a bar magnet approaches a conducting loop face-on along the loop’s axis. From the magnet’s side, what magnetic pole does the facing side of the loop act like while the magnet approaches?",
+                "options": [
+                    "North",
+                    "South",
+                    "The loop acquires neither a field nor a pole",
+                    "The facing pole alternates between north and south"
+                ],
+                "answer": 0,
+                "explanation": "The approaching magnet increases the flux. By Lenz’s law, the induced current produces a field that opposes the increase, so the near face acts as a north pole and repels the approaching magnet."
+            },
+            {
+                "prompt": "Two stationary coils are placed close together. The first carries an unchanging direct current. What is the emf induced in the second after transients have died away?",
+                "options": [
+                    "It equals the supply voltage",
+                    "It remains proportional to the steady current",
+                    "It rises slowly with elapsed time",
+                    "It is zero"
+                ],
+                "answer": 3,
+                "explanation": "Mutual induction requires a change of magnetic flux linkage. A steady primary current in fixed coils produces no change and no sustained secondary emf."
+            },
+            {
+                "prompt": "An ideal inductor has inductance 0.40 H. Its current rises uniformly at 3.0 A/s. What is the magnitude of the self-induced emf?",
+                "options": [
+                    "0.13 V",
+                    "1.2 V",
+                    "3.4 V",
+                    "7.5 V"
+                ],
+                "answer": 1,
+                "explanation": "The magnitude is L|dI/dt| = 0.40 × 3.0 = 1.2 V. The emf opposes the increase in current."
+            }
+        ]
+    },
+    {
+        "title": "Alternating Current",
+        "note_id": 258,
+        "questions": [
+            {
+                "prompt": "A sinusoidal current has a peak value of 10 A. What is its root-mean-square value?",
+                "options": [
+                    "Approximately 7.1 A",
+                    "Exactly 5.0 A",
+                    "Exactly 10 A",
+                    "Approximately 14.1 A"
+                ],
+                "answer": 0,
+                "explanation": "For a sinusoidal current, the rms value is the peak divided by √2. Here 10/√2 is approximately 7.1 A."
+            },
+            {
+                "prompt": "In a series RLC circuit with nonzero resistance, the inductive reactance equals the capacitive reactance. Which statement describes the circuit?",
+                "options": [
+                    "The current is zero",
+                    "The impedance is the sum of both reactances and the resistance",
+                    "The impedance equals the resistance and the current is in phase with the supply voltage",
+                    "The current lags the voltage by 90°"
+                ],
+                "answer": 2,
+                "explanation": "At resonance, the series inductive and capacitive reactances cancel. Only the resistance contributes to the impedance, and the source voltage and current are in phase."
+            },
+            {
+                "prompt": "An ideal transformer has 200 primary turns and 800 secondary turns. Its AC primary voltage is 12 V rms. What is the secondary voltage?",
+                "options": [
+                    "3.0 V rms",
+                    "48 V rms",
+                    "96 V rms",
+                    "12 V rms"
+                ],
+                "answer": 1,
+                "explanation": "The ideal voltage ratio equals the turns ratio, so Vs = 12 × (800/200) = 48 V rms."
+            },
+            {
+                "prompt": "A sinusoidal source drives an ideal capacitor with no resistance. What is the average real power supplied over one complete cycle?",
+                "options": [
+                    "The product of the peak voltage and current",
+                    "Half the product of the rms voltage and current",
+                    "The full product of the rms voltage and current",
+                    "Zero"
+                ],
+                "answer": 3,
+                "explanation": "Current and voltage differ in phase by 90°, so their power factor cos 90° is zero. Energy stored during part of the cycle is returned to the source later in the cycle."
+            }
+        ]
+    },
+    {
+        "title": "Electromagnetic Waves",
+        "note_id": 259,
+        "questions": [
+            {
+                "prompt": "A capacitor is charging through wires. What accounts for the magnetic field associated with the gap between its plates, although charge does not conduct across the gap?",
+                "options": [
+                    "A steady transfer of electrons through the gap",
+                    "The capacitor’s constant electric field",
+                    "A gravitational field between the plates",
+                    "Displacement current due to the changing electric field"
+                ],
+                "answer": 3,
+                "explanation": "A changing electric field between the plates acts as a displacement current in Maxwell’s extension of Ampère’s law. It need not involve transport of charge through the gap."
+            },
+            {
+                "prompt": "An electromagnetic wave in vacuum has frequency 6.0 × 10¹⁴ Hz. Using c = 3.0 × 10⁸ m/s, what is its wavelength?",
+                "options": [
+                    "250 nm",
+                    "500 nm",
+                    "1,000 nm",
+                    "2,000 nm"
+                ],
+                "answer": 1,
+                "explanation": "The vacuum wavelength is c/f = 5.0 × 10⁻⁷ m, which is 500 nm."
+            },
+            {
+                "prompt": "How are the electric and magnetic field vectors oriented in a plane electromagnetic wave in vacuum?",
+                "options": [
+                    "Both point along the direction of propagation",
+                    "The electric field is transverse, but the magnetic field is longitudinal",
+                    "They are perpendicular to each other and to the direction of propagation",
+                    "They are parallel to each other and both transverse"
+                ],
+                "answer": 2,
+                "explanation": "The electric and magnetic fields oscillate along mutually perpendicular directions, and both fields are transverse to the wave’s direction of travel."
+            },
+            {
+                "prompt": "Which region of the electromagnetic spectrum is commonly detected by a thermal camera to form an image of warm objects?",
+                "options": [
+                    "Infrared",
+                    "Ultraviolet",
+                    "X-rays",
+                    "Gamma rays"
+                ],
+                "answer": 0,
+                "explanation": "Warm everyday objects emit thermal radiation strongly in the infrared. A thermal camera senses that radiation to build a temperature-related image."
+            }
+        ]
+    },
+    {
+        "title": "Ray Optics and Optical Instruments",
+        "note_id": 260,
+        "questions": [
+            {
+                "prompt": "A ray travels inside an optical fibre’s core where the refractive index is larger than in the cladding. At what incidence angle at the core–cladding boundary can total internal reflection occur?",
+                "options": [
+                    "At any angle inside the core",
+                    "At an angle smaller than the critical angle",
+                    "At an angle greater than the critical angle",
+                    "Only at normal incidence"
+                ],
+                "answer": 2,
+                "explanation": "Total internal reflection requires travel from larger to smaller refractive index and an angle of incidence, measured from the normal, greater than the critical angle."
+            },
+            {
+                "prompt": "An object is 30 cm in front of a thin converging lens of focal length +10 cm. Where is its image?",
+                "options": [
+                    "15 cm on the far side of the lens",
+                    "15 cm on the object’s side of the lens",
+                    "20 cm on the far side of the lens",
+                    "30 cm on the far side of the lens"
+                ],
+                "answer": 0,
+                "explanation": "With u = −30 cm and f = +10 cm, the lens formula gives 1/v = 1/f + 1/u = 1/10 − 1/30 = 1/15 cm⁻¹. Positive v places the image on the far side."
+            },
+            {
+                "prompt": "Two thin lenses of powers +5.0 D and −2.0 D are in contact. What is the combined power?",
+                "options": [
+                    "−7.0 D",
+                    "−3.0 D",
+                    "+7.0 D",
+                    "+3.0 D"
+                ],
+                "answer": 3,
+                "explanation": "Powers of thin lenses in contact add algebraically. The total is +5.0 D − 2.0 D = +3.0 D."
+            },
+            {
+                "prompt": "A simple astronomical refracting telescope has a 100 cm objective focal length and a 5.0 cm eyepiece focal length. What is the magnitude of its angular magnification in normal adjustment?",
+                "options": [
+                    "5.0",
+                    "20",
+                    "95",
+                    "105"
+                ],
+                "answer": 1,
+                "explanation": "In normal adjustment, the magnitude of angular magnification is the objective focal length divided by the eyepiece focal length, so it equals 100/5.0 = 20."
+            }
+        ]
+    },
+    {
+        "title": "Wave Optics",
+        "note_id": 261,
+        "questions": [
+            {
+                "prompt": "In Young’s double-slit experiment, the screen is moved to twice its original distance while the slit separation and wavelength stay fixed. What happens to the fringe spacing?",
+                "options": [
+                    "It halves",
+                    "It doubles",
+                    "It stays the same",
+                    "It quadruples"
+                ],
+                "answer": 1,
+                "explanation": "For the usual small-angle arrangement, fringe spacing β = λD/d. Doubling the screen distance D at fixed wavelength and slit separation doubles β."
+            },
+            {
+                "prompt": "Two light sources emit at the same frequency. What additional condition allows them to produce a stable interference pattern?",
+                "options": [
+                    "They must have different amplitudes",
+                    "They must emit in perpendicular directions",
+                    "Their relative phase must change rapidly",
+                    "Their relative phase must stay constant"
+                ],
+                "answer": 3,
+                "explanation": "A stable interference pattern needs coherence. Equal frequency and a constant phase difference keep the positions of the maxima and minima from drifting."
+            },
+            {
+                "prompt": "In single-slit diffraction, the slit is narrowed while the wavelength and screen position remain fixed. What happens to the central bright maximum?",
+                "options": [
+                    "It becomes wider",
+                    "It becomes narrower",
+                    "Its width is unchanged",
+                    "It splits into two central maxima"
+                ],
+                "answer": 0,
+                "explanation": "A narrower slit causes stronger spreading. The first dark minima move farther apart on the screen, widening the central maximum."
+            },
+            {
+                "prompt": "What defines a wavefront in a wave field at a given instant?",
+                "options": [
+                    "A line along which intensity varies fastest",
+                    "A surface joining points of the same frequency only",
+                    "A surface joining points with the same phase",
+                    "A line along which the wave speed is zero"
+                ],
+                "answer": 2,
+                "explanation": "A wavefront connects points with the same phase at a particular instant. In a homogeneous, isotropic medium, rays are perpendicular to the wavefront."
+            }
+        ]
+    },
+    {
+        "title": "Dual Nature of Radiation and Matter",
+        "note_id": 262,
+        "questions": [
+            {
+                "prompt": "Light with photon energy 3.5 eV strikes a surface with work function 2.0 eV. What stopping potential magnitude is required?",
+                "options": [
+                    "0.75 V",
+                    "2.0 V",
+                    "1.5 V",
+                    "5.5 V"
+                ],
+                "answer": 2,
+                "explanation": "The maximum photoelectron kinetic energy is photon energy minus the work function, or 1.5 eV. A reverse potential of magnitude 1.5 V stops the fastest electrons."
+            },
+            {
+                "prompt": "An electron accelerated from rest through a potential difference V has de Broglie wavelength λ. In the nonrelativistic regime, what is its wavelength if it is instead accelerated from rest through 4V?",
+                "options": [
+                    "λ/2",
+                    "λ/4",
+                    "2λ",
+                    "4λ"
+                ],
+                "answer": 0,
+                "explanation": "The electron’s momentum is √(2meV), so quadrupling V doubles the momentum. The de Broglie wavelength h/p therefore halves."
+            },
+            {
+                "prompt": "A metal is illuminated by light of fixed frequency above the threshold. The intensity is increased. What happens to the saturation photocurrent and the stopping potential magnitude?",
+                "options": [
+                    "Both increase",
+                    "The saturation photocurrent stays the same and stopping potential increases",
+                    "Both stay the same",
+                    "The saturation photocurrent increases and stopping potential stays the same"
+                ],
+                "answer": 3,
+                "explanation": "Greater intensity means more photons arrive each second, so the saturation current increases. At fixed frequency the energy per photon is unchanged, so the stopping potential is unchanged."
+            },
+            {
+                "prompt": "What determines the threshold frequency of an ideal photoelectric surface?",
+                "options": [
+                    "The distance from the source",
+                    "The material’s work function divided by Planck’s constant",
+                    "The source intensity divided by the work function",
+                    "The collecting electrode’s area"
+                ],
+                "answer": 1,
+                "explanation": "At the threshold, an absorbed photon supplies just enough energy to overcome the work function: hf₀ = φ. Thus f₀ = φ/h."
+            }
+        ]
+    },
+    {
+        "title": "Atoms",
+        "note_id": 263,
+        "questions": [
+            {
+                "prompt": "In Rutherford’s alpha-particle scattering experiment, a small fraction of the alpha particles were scattered through very large angles. What did this indicate?",
+                "options": [
+                    "Positive charge is concentrated in a small central region",
+                    "The atom contains no positive charge",
+                    "The electrons carry most of the atom’s mass",
+                    "Positive charge is distributed uniformly throughout the atom"
+                ],
+                "answer": 0,
+                "explanation": "Very large deflections imply a strong repulsive interaction over a small region. This supports a tiny, positively charged nucleus."
+            },
+            {
+                "prompt": "In Bohr’s model of hydrogen, what is the radius of the n = 3 orbit relative to that of the n = 1 orbit?",
+                "options": [
+                    "Three times as large",
+                    "Six times as large",
+                    "Nine times as large",
+                    "Twenty-seven times as large"
+                ],
+                "answer": 2,
+                "explanation": "The hydrogen orbit radius in Bohr’s model is proportional to n². The ratio is 3²/1² = 9."
+            },
+            {
+                "prompt": "A model hydrogen atom has energy −13.6 eV in its ground state and −3.4 eV in the n = 2 state. What energy is emitted when it drops from n = 2 to n = 1?",
+                "options": [
+                    "3.4 eV",
+                    "10.2 eV",
+                    "13.6 eV",
+                    "17.0 eV"
+                ],
+                "answer": 1,
+                "explanation": "The photon carries the energy difference between the initial and final levels: (−3.4) − (−13.6) = 10.2 eV."
+            },
+            {
+                "prompt": "Which description is true of the Balmer series of hydrogen emission lines?",
+                "options": [
+                    "All transitions end at n = 1",
+                    "All transitions start at n = 2 and end at higher levels",
+                    "All transitions end at n = 3",
+                    "All transitions end at n = 2"
+                ],
+                "answer": 3,
+                "explanation": "Balmer emission occurs when an electron falls from a level with n greater than 2 to the n = 2 level."
+            }
+        ]
+    },
+    {
+        "title": "Nuclei",
+        "note_id": 264,
+        "questions": [
+            {
+                "prompt": "The combined mass of a nucleus’s separated protons and neutrons exceeds the mass of the bound nucleus by 0.020 u. Using 1 u c² ≈ 931 MeV, what is the binding energy?",
+                "options": [
+                    "0.020 MeV",
+                    "9.3 MeV",
+                    "46.6 MeV",
+                    "18.6 MeV"
+                ],
+                "answer": 3,
+                "explanation": "Binding energy equals the mass defect times c². A mass defect of 0.020 u corresponds to 0.020 × 931 ≈ 18.6 MeV."
+            },
+            {
+                "prompt": "For a nuclear rearrangement that leaves the total proton and neutron counts unchanged, which statement explains when energy is released?",
+                "options": [
+                    "The products have a larger total rest mass",
+                    "The products have a larger total binding energy",
+                    "The products contain fewer protons and neutrons in every case",
+                    "The products have the same total binding energy"
+                ],
+                "answer": 1,
+                "explanation": "Tighter binding corresponds to a lower total rest mass for the same constituent nucleons. When total binding energy increases, the corresponding energy difference is released."
+            },
+            {
+                "prompt": "In the empirical relation R = R₀A^(1/3), how does nuclear radius change if the mass number A is eight times larger?",
+                "options": [
+                    "The radius is unchanged",
+                    "The radius becomes four times as large",
+                    "The radius becomes twice as large",
+                    "The radius becomes eight times as large"
+                ],
+                "answer": 2,
+                "explanation": "Radius is proportional to the cube root of mass number. The cube root of 8 is 2."
+            },
+            {
+                "prompt": "Which statement describes the attractive part of the nuclear force between nucleons?",
+                "options": [
+                    "It is strong at nuclear separations and falls off sharply beyond them",
+                    "It acts only between protons",
+                    "It is the same long-range inverse-square force as electrostatic force",
+                    "It is always weaker than electrostatic repulsion at nuclear separations"
+                ],
+                "answer": 0,
+                "explanation": "The nuclear interaction includes a strong, short-range attraction between nearby nucleons. It acts between proton pairs, neutron pairs and proton–neutron pairs."
+            }
+        ]
+    },
+    {
+        "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+        "note_id": 265,
+        "questions": [
+            {
+                "prompt": "Which connection forward-biases a p–n junction diode?",
+                "options": [
+                    "The p side to the negative supply terminal and the n side to the positive terminal",
+                    "Both sides to the negative terminal",
+                    "The p side to the positive supply terminal and the n side to the negative terminal",
+                    "Both sides to the positive terminal"
+                ],
+                "answer": 2,
+                "explanation": "Forward bias applies positive voltage to the p side relative to the n side. The applied field lowers the junction barrier and narrows the depletion region."
+            },
+            {
+                "prompt": "A full-wave rectifier receives an AC input with frequency 50 Hz. What is the fundamental ripple frequency of its unfiltered output?",
+                "options": [
+                    "100 Hz",
+                    "25 Hz",
+                    "50 Hz",
+                    "200 Hz"
+                ],
+                "answer": 0,
+                "explanation": "Both input half-cycles contribute pulses with the same output polarity. There are two pulses per input period, making the ripple frequency 100 Hz."
+            },
+            {
+                "prompt": "What are the majority mobile charge carriers in a p-type semiconductor?",
+                "options": [
+                    "Electrons",
+                    "Positive donor ions",
+                    "Negative acceptor ions",
+                    "Holes"
+                ],
+                "answer": 3,
+                "explanation": "Acceptor impurities create holes in the valence band. Holes are mobile majority carriers, while the ionised impurities themselves remain fixed in the lattice."
+            },
+            {
+                "prompt": "What largely accounts for the small reverse current in a p–n junction diode before breakdown?",
+                "options": [
+                    "Majority carriers flowing freely through the junction",
+                    "Thermally generated minority carriers swept across the junction",
+                    "Permanent movement of the crystal lattice ions",
+                    "Charge moving in the external circuit without passing through the diode"
+                ],
+                "answer": 1,
+                "explanation": "The reverse-bias field sweeps available minority carriers across the depletion region. Most majority carriers are blocked by the larger junction barrier."
+            }
+        ]
+    }
+]

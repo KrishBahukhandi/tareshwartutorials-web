@@ -41,9 +41,12 @@ jobs:
         run: |
           python3 - <<'PY'
           from pathlib import Path
+          from http.cookiejar import CookieJar
           import json
+          import re
           from urllib.error import HTTPError
-          from urllib.request import Request, urlopen
+          from urllib.parse import urlencode
+          from urllib.request import HTTPCookieProcessor, Request, build_opener, urlopen
           from xml.etree import ElementTree
 
           origin = "http://127.0.0.1:8080"
@@ -92,6 +95,27 @@ jobs:
                   assert response.headers.get_content_type() == "application/pdf"
                   assert response.headers["Content-Disposition"].startswith("attachment")
                   assert response.read() == Path(f"resources/revision/{filename}").read_bytes()
+          practice = f"{origin}/practice"
+          assert practice in urls
+          with urlopen(practice + "?class=12&subject=physics&mode=full", timeout=10) as response:
+              assert b"28 questions" in response.read()
+          browser = build_opener(HTTPCookieProcessor(CookieJar()))
+          test_url = practice + "/tests/physics/electric-charges-and-fields"
+
+          def csrf(html):
+              return re.search(rb'name="_token" value="([^"]+)"', html)[1].decode()
+
+          with browser.open(test_url, timeout=10) as response:
+              form = response.read()
+              assert b"Start test" in form
+          with browser.open(test_url, urlencode({"delivery": "screen", "_token": csrf(form)}).encode(), timeout=10) as response:
+              attempt = response.geturl()
+              quiz = response.read()
+          questions = json.loads(Path("resources/practice/class-12-physics.json").read_text())[0]["questions"]
+          answers = {f"answers[{index}]": question["answer"] for index, question in enumerate(questions)}
+          with browser.open(attempt, urlencode({**answers, "_token": csrf(quiz)}).encode(), timeout=10) as response:
+              result = response.read()
+              assert b"4 of 4" in result and b"Answer review" in result
           try:
               urlopen(origin + "/admin", timeout=10)
           except HTTPError as error:

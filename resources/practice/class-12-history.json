@@ -1,0 +1,602 @@
+[
+    {
+        "title": "Bricks, Beads and Bones",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Archaeologists find many unfinished shell bangles and pieces of cut shell in one Harappan neighbourhood. What is the strongest inference from these finds?",
+                "options": [
+                    "Shell objects were manufactured in or near that neighbourhood.",
+                    "Every resident of the neighbourhood wore shell bangles.",
+                    "The neighbourhood was a port managed by a single ruler.",
+                    "Shell objects could only be made in that neighbourhood."
+                ],
+                "answer": 0,
+                "explanation": "Production waste and unfinished objects point to local craft activity. They do not establish what everyone wore or whether the craft was exclusive to that place."
+            },
+            {
+                "prompt": "Which pair correctly locates a Mature Harappan site?",
+                "options": [
+                    "Lothal — Punjab",
+                    "Mohenjodaro — Rajasthan",
+                    "Dholavira — Kachchh region of Gujarat",
+                    "Kalibangan — Haryana"
+                ],
+                "answer": 2,
+                "explanation": "Dholavira is in Kachchh, Gujarat. Lothal is also in Gujarat, Mohenjodaro is in Sindh, and Kalibangan is in Rajasthan."
+            },
+            {
+                "prompt": "Why do archaeologists use Harappan buildings, tools and burials as major sources for studying society?",
+                "options": [
+                    "Harappan sites contain no written signs.",
+                    "The Harappan script has not been securely deciphered.",
+                    "All known Harappan signs are translations of Ashokan edicts.",
+                    "Physical remains always identify the names of their owners."
+                ],
+                "answer": 1,
+                "explanation": "Harappan inscriptions and signs exist, but the script has not been securely deciphered. Material evidence is therefore central to reconstructing social life."
+            },
+            {
+                "prompt": "Why can securely dated layers at a Harappan site be more useful than an isolated seal with no recorded findspot?",
+                "options": [
+                    "Dated layers always establish the seal maker’s name.",
+                    "A well-recorded layer makes comparison with other sites unnecessary.",
+                    "An isolated seal cannot reveal any information about its design.",
+                    "Layers show the contexts in which objects were found and help establish their sequence."
+                ],
+                "answer": 3,
+                "explanation": "Stratigraphic context helps archaeologists connect objects with buildings and activities and trace changes over time. An isolated object retains useful features but loses this context."
+            }
+        ]
+    },
+    {
+        "title": "Kings, Farmers and Towns",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A royal inscription urges people to respect other religious traditions. What can a historian establish directly from this source?",
+                "options": [
+                    "All subjects followed the policy in daily life.",
+                    "Other religious communities ceased to exist.",
+                    "The ruler chose to present respect across traditions as a public ideal.",
+                    "Every person in the kingdom could read the inscription."
+                ],
+                "answer": 2,
+                "explanation": "A ruler’s public inscription records the message the ruler wanted to communicate. Evidence of reception or compliance requires additional sources."
+            },
+            {
+                "prompt": "Which place was an early capital of Magadha and is known today as Rajgir?",
+                "options": [
+                    "Rajagaha",
+                    "Ujjayini",
+                    "Taxila",
+                    "Mathura"
+                ],
+                "answer": 0,
+                "explanation": "Rajagaha, or Rajgir, was an early capital of Magadha. Pataliputra later became a major centre of Magadhan and Mauryan rule."
+            },
+            {
+                "prompt": "Which evidence is the best starting point for investigating the spread of coin use in early historic towns?",
+                "options": [
+                    "A list of later medieval monarchs",
+                    "A single farmer’s iron ploughshare",
+                    "A plan of a Buddhist monastery",
+                    "Punch-marked coins recovered from several dated settlement layers"
+                ],
+                "answer": 3,
+                "explanation": "Finds of coins from known archaeological contexts allow comparison across places and periods. They indicate where particular forms of currency circulated."
+            },
+            {
+                "prompt": "How did the use of iron ploughshares and paddy transplantation contribute to agrarian change in some early historic regions?",
+                "options": [
+                    "They ended agriculture in river valleys.",
+                    "They could raise crop output where soil, water and labour permitted.",
+                    "They required all farmers to switch to pastoralism.",
+                    "They made land grants unnecessary across the subcontinent."
+                ],
+                "answer": 1,
+                "explanation": "Iron ploughshares could help work heavier soils, and transplantation could improve paddy yields with sufficient water and labour. Their use varied by region."
+            }
+        ]
+    },
+    {
+        "title": "Kinship, Caste and Class",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A law text recommends that sons inherit a father’s property. Which follow-up would best test how widely this rule was followed?",
+                "options": [
+                    "Ask whether all surviving law texts use the same metre.",
+                    "Compare the rule with actual grants, inscriptions and family evidence from different places.",
+                    "Assume the rule applied to every household once it was written down.",
+                    "Study military campaigns instead of family and property records."
+                ],
+                "answer": 1,
+                "explanation": "Prescriptive texts set out normative ideals. Records of transfers and kinship can show where practice followed or departed from those ideals."
+            },
+            {
+                "prompt": "A dynasty traces legitimate kingship through a succession of fathers and sons. Which concept describes this pattern of descent?",
+                "options": [
+                    "Endogamy",
+                    "Exogamy",
+                    "Matriliny",
+                    "Patriliny"
+                ],
+                "answer": 3,
+                "explanation": "Patriliny traces descent through the father’s line. It can shape claims to land, status or political succession."
+            },
+            {
+                "prompt": "Why is the distinction between varna and jati useful when studying ancient Indian society?",
+                "options": [
+                    "Both terms designate exactly the same four local groups.",
+                    "Jati names a king’s personal army while varna names a tax.",
+                    "Varna is a broad normative classification, while jatis refer to many social groups.",
+                    "Varna refers only to occupations and jati only to places of birth."
+                ],
+                "answer": 2,
+                "explanation": "The fourfold varna scheme expressed a normative social order. The term jati was applied to numerous social groups and could reflect more complex social realities."
+            },
+            {
+                "prompt": "Why did scholars preparing the Critical Edition of the Mahabharata compare manuscripts from different regions?",
+                "options": [
+                    "To identify shared readings and document different versions of the text",
+                    "To prove that all surviving manuscripts were written at the same time",
+                    "To replace every regional version with a modern retelling",
+                    "To verify the exact military strength of every army in the narrative"
+                ],
+                "answer": 0,
+                "explanation": "Comparing manuscript traditions lets editors identify widely shared readings and record variants. It does not establish that every event in an epic happened as narrated."
+            }
+        ]
+    },
+    {
+        "title": "Thinkers, Beliefs and Buildings",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A visitor walks around a Buddhist stupa along a designated pathway. What practice does the layout support?",
+                "options": [
+                    "A royal coronation inside the mound",
+                    "The preparation of manuscripts inside the mound",
+                    "The storage of tribute in a fortified enclosure",
+                    "Ritual circumambulation around a sacred monument"
+                ],
+                "answer": 3,
+                "explanation": "Paths around a stupa allowed devotees to circumambulate it as an act of veneration. The mound itself was generally not a hall that visitors entered."
+            },
+            {
+                "prompt": "Which Buddhist site is associated with the place where Siddhartha Gautama attained enlightenment?",
+                "options": [
+                    "Lumbini",
+                    "Bodh Gaya",
+                    "Sarnath",
+                    "Kushinagara"
+                ],
+                "answer": 1,
+                "explanation": "Bodh Gaya is associated with the Buddha’s enlightenment. Lumbini is associated with his birth, Sarnath with his first sermon, and Kushinagara with his death."
+            },
+            {
+                "prompt": "A stupa railing carries inscriptions identifying contributions from merchants and monks. What do those inscriptions help establish?",
+                "options": [
+                    "Patronage included people and groups outside the royal court.",
+                    "Only the ruler funded work on sacred buildings.",
+                    "Every contribution had the same monetary value.",
+                    "Monks and merchants held identical social roles."
+                ],
+                "answer": 0,
+                "explanation": "Donation inscriptions show named participants in religious patronage. Their evidence is stronger for the range of contributors than for the exact share paid by each group."
+            },
+            {
+                "prompt": "What is one useful first step when interpreting a tree or empty throne in early Buddhist sculpture?",
+                "options": [
+                    "Assume the sculptor had no religious purpose.",
+                    "Treat it as proof that the site was unrelated to Buddhism.",
+                    "Compare the motif with known narratives and its placement to assess whether it represents an event or the Buddha symbolically.",
+                    "Assume the same object always has an identical meaning across sites."
+                ],
+                "answer": 2,
+                "explanation": "Early Buddhist art could evoke the Buddha or episodes in his life through symbols. Repeated motifs and visual context support interpretations, but do not guarantee one meaning in every carving."
+            }
+        ]
+    },
+    {
+        "title": "Through the Eyes of Travellers",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Bernier interpreted landholding in Mughal India by comparing it with European ideas of private property. How should a historian use his account?",
+                "options": [
+                    "Read it alongside Mughal evidence and account for the assumptions behind his comparison.",
+                    "Treat his account as a complete census of ownership rights.",
+                    "Ignore all observations by anyone who came from outside India.",
+                    "Assume that his European categories matched local arrangements directly."
+                ],
+                "answer": 0,
+                "explanation": "Bernier's comparisons reveal his viewpoint as well as his observations. Mughal revenue documents and other evidence can help test what his categories captured or missed."
+            },
+            {
+                "prompt": "Which traveller wrote the Rihla and served as a judge during the reign of Muhammad bin Tughlaq?",
+                "options": [
+                    "Al-Biruni",
+                    "Abdur Razzaq",
+                    "Ibn Battuta",
+                    "François Bernier"
+                ],
+                "answer": 2,
+                "explanation": "The Moroccan traveller Ibn Battuta wrote the Rihla and served as a qazi in the Delhi Sultanate under Muhammad bin Tughlaq."
+            },
+            {
+                "prompt": "What was significant about Al-Biruni learning Sanskrit for his study of Indian society?",
+                "options": [
+                    "It made every local group equally visible in his account.",
+                    "It gave him access to learned texts, although these did not represent all social experiences.",
+                    "It removed the need to interpret ideas across cultural contexts.",
+                    "It allowed him to write a first-person account of Mughal rule."
+                ],
+                "answer": 1,
+                "explanation": "Sanskrit opened access to several learned traditions Al-Biruni discussed. His textual and social sources still shaped who and what appeared in his account."
+            },
+            {
+                "prompt": "Ibn Battuta describes a relay of runners and horses for carrying messages. Which inference stays closest to his evidence?",
+                "options": [
+                    "He personally inspected every station in the Sultanate.",
+                    "Only royal princes ever travelled along these routes.",
+                    "All regions communicated at exactly the same speed.",
+                    "Some routes supported organised relay communication over long distances."
+                ],
+                "answer": 3,
+                "explanation": "The account indicates organised arrangements for moving messages. It cannot show that every region was covered or experienced the same service."
+            }
+        ]
+    },
+    {
+        "title": "Bhakti-Sufi Traditions",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Followers share a meal at a Sufi lodge and seek the guidance of its spiritual teacher. What institutional role does this best illustrate?",
+                "options": [
+                    "Collecting the emperor's land revenue",
+                    "Maintaining a hereditary cavalry force",
+                    "Providing a communal space for devotion, hospitality and spiritual instruction",
+                    "Administering every local legal dispute"
+                ],
+                "answer": 2,
+                "explanation": "A khanqah was a Sufi lodge that could serve as a place for devotion, teaching, hospitality and interaction. Practices differed across orders and regions."
+            },
+            {
+                "prompt": "What distinguishes the Alvars from the Nayanars in the Tamil devotional traditions?",
+                "options": [
+                    "The Alvars were devoted to Vishnu, while the Nayanars were devoted to Shiva.",
+                    "The Alvars lived at the Mughal court, while the Nayanars lived in the Delhi Sultanate.",
+                    "The Alvars were Chishti Sufis, while the Nayanars were Suhrawardi Sufis.",
+                    "The Alvars rejected devotional poetry, while the Nayanars wrote only in Persian."
+                ],
+                "answer": 0,
+                "explanation": "The Tamil Alvars expressed devotion to Vishnu, while the Nayanars expressed devotion to Shiva. Hymns associated with both groups became important within their devotional traditions."
+            },
+            {
+                "prompt": "Why do scholars compare more than one collection of verses attributed to Kabir?",
+                "options": [
+                    "Because comparison proves the poet's date of birth.",
+                    "Because every surviving collection formed during Kabir’s lifetime.",
+                    "Because manuscripts and oral transmission are identical kinds of evidence.",
+                    "Because collections preserve different versions that reflect how verses circulated and were remembered."
+                ],
+                "answer": 3,
+                "explanation": "Verses circulated through oral traditions and different written compilations. Their variants reveal how communities preserved and interpreted them."
+            },
+            {
+                "prompt": "What does nirguna devotion emphasise?",
+                "options": [
+                    "Devotion available only through a hereditary priesthood",
+                    "Devotion to the divine without a fixed visible form or attributes",
+                    "Devotion exclusively through temple sculpture",
+                    "The rejection of devotional expression in regional languages"
+                ],
+                "answer": 1,
+                "explanation": "Nirguna refers to the divine without form or attributes. It contrasts with saguna devotion, which is directed towards the divine understood with forms or attributes."
+            }
+        ]
+    },
+    {
+        "title": "An Imperial Capital: Vijayanagara",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Outer fortifications at Vijayanagara incorporated areas of cultivation. What strategic purpose could this serve?",
+                "options": [
+                    "It was intended to stop the city growing crops.",
+                    "It could help protect sources of food during a siege.",
+                    "It eliminated the need for gates and guarded roads.",
+                    "It showed that no civilians lived within the protected area."
+                ],
+                "answer": 1,
+                "explanation": "Bringing fields within defensive lines could make food supplies less vulnerable during a siege. The fortified area enclosed more than just palaces and military buildings."
+            },
+            {
+                "prompt": "The ruins of the Vijayanagara capital at Hampi stand near which river?",
+                "options": [
+                    "Krishna",
+                    "Godavari",
+                    "Kaveri",
+                    "Tungabhadra"
+                ],
+                "answer": 3,
+                "explanation": "Hampi is on the Tungabhadra. The river and surrounding terrain shaped the capital’s defences and systems for managing water."
+            },
+            {
+                "prompt": "What best describes the role of amara-nayakas under the Vijayanagara rulers?",
+                "options": [
+                    "They were only religious poets with no military duties.",
+                    "They were foreign traders who owned all the royal ports.",
+                    "They were military commanders who drew revenue from assigned territories and maintained troops.",
+                    "They were elected representatives in the Constituent Assembly."
+                ],
+                "answer": 2,
+                "explanation": "Amara-nayakas were military commanders with territorial revenue assignments. They maintained armed forces and had obligations to the Vijayanagara ruler."
+            },
+            {
+                "prompt": "Which approach provides the strongest test of a visitor's description of a large market near a Vijayanagara temple?",
+                "options": [
+                    "Compare it with the site's street layout, structural remains and other contemporary evidence.",
+                    "Treat the detail as exact because the writer claimed to have seen it.",
+                    "Use only present-day population figures from a nearby town.",
+                    "Assume that any nearby modern shop stands where a medieval shop once stood."
+                ],
+                "answer": 0,
+                "explanation": "Combining accounts with archaeological evidence can support, qualify or challenge a visitor's description. The same method also helps where a description is incomplete."
+            }
+        ]
+    },
+    {
+        "title": "Peasants, Zamindars and the State",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "How should a historian use the Ain-i Akbari when studying conditions in Mughal villages?",
+                "options": [
+                    "As an unedited set of statements made by every cultivator",
+                    "As independent proof that the same rules worked everywhere",
+                    "As a list of military victories unrelated to administration",
+                    "As a detailed court account to compare with village-level records and regional evidence"
+                ],
+                "answer": 3,
+                "explanation": "Abul Fazl's Ain-i Akbari describes the administration and the imperial view of its workings. Other sources can show differences in practice and local experience."
+            },
+            {
+                "prompt": "What did the Mughal revenue terms jama and hasil distinguish?",
+                "options": [
+                    "Rain-fed land and irrigated land",
+                    "Revenue assessed and revenue actually collected",
+                    "A cavalry unit and an infantry unit",
+                    "Provincial taxes and port duties"
+                ],
+                "answer": 1,
+                "explanation": "Jama meant the assessed revenue demand. Hasil meant what was actually collected, which could differ from the assessment."
+            },
+            {
+                "prompt": "Which statement best explains why revenue officials and zamindars could depend on each other?",
+                "options": [
+                    "Zamindars had local influence and revenue claims, which could help the state collect dues but also gave them bargaining power.",
+                    "Officials abolished zamindars everywhere as soon as assessments were made.",
+                    "Zamindars could only mediate disputes about foreign trade.",
+                    "The state relied on village assemblies alone for all its income."
+                ],
+                "answer": 0,
+                "explanation": "Zamindars often possessed local resources, revenue rights and social influence. The state could draw on this authority while facing negotiation or resistance from them."
+            },
+            {
+                "prompt": "Why might a village panchayat fine a resident or mediate a dispute?",
+                "options": [
+                    "To adjudicate conflicts between European trading companies",
+                    "To rewrite the emperor's administrative regulations",
+                    "To enforce local norms and maintain order within the village",
+                    "To take over every function of the imperial state"
+                ],
+                "answer": 2,
+                "explanation": "Village panchayats handled some local disputes and upheld community norms. Their authority operated alongside other rural and state institutions."
+            }
+        ]
+    },
+    {
+        "title": "Colonialism and the Countryside",
+        "note_id": 211,
+        "questions": [
+            {
+                "prompt": "Under the Permanent Settlement, a zamindar failed to pay the fixed revenue demand by its deadline. What could happen to the estate?",
+                "options": [
+                    "It could be auctioned to recover the unpaid revenue.",
+                    "Its permanent revenue demand would automatically fall.",
+                    "All rents the estate collected would be cancelled.",
+                    "The estate would automatically pass to village cultivators."
+                ],
+                "answer": 0,
+                "explanation": "Zamindars could lose estates through auction for unpaid revenue. A fixed state demand did not protect them from the consequences of arrears."
+            },
+            {
+                "prompt": "Why did some Deccan cultivators become especially vulnerable when the cotton boom of the 1860s ended?",
+                "options": [
+                    "Cotton prices rose while loans were forgiven.",
+                    "The colonial state immediately replaced cotton with indigo cultivation.",
+                    "Lower prices and tighter credit made it harder to service their existing debts.",
+                    "The end of the boom abolished the need to pay land revenue."
+                ],
+                "answer": 2,
+                "explanation": "During the boom growers could obtain advances. After prices declined and fresh credit tightened, existing debts remained and cultivators had fewer resources to repay them."
+            },
+            {
+                "prompt": "What role did some jotedars play in Bengal villages under colonial rule?",
+                "options": [
+                    "They were always members of the British Parliament.",
+                    "As substantial landholders and traders, they could influence tenants, credit and local affairs.",
+                    "They were officials who collected import duty in major ports.",
+                    "They were army commanders assigned to suppress the 1857 uprising."
+                ],
+                "answer": 1,
+                "explanation": "Jotedars could exercise influence through access to land, grain trading, credit and village connections. Their role could complicate a zamindar's control of the countryside."
+            },
+            {
+                "prompt": "When using the Deccan Riots Commission’s report to investigate cultivators’ grievances, what should a historian check?",
+                "options": [
+                    "Only whether the printed report contains a table of contents",
+                    "Whether a commission's publication made its conclusions universally accepted",
+                    "Whether the report proves that all villages acted for one reason",
+                    "How the inquiry gathered evidence and whether other sources support its account"
+                ],
+                "answer": 3,
+                "explanation": "An official inquiry selects and organises testimony to answer particular questions. Comparing it with independent evidence can reveal whose interests or experiences were underrepresented."
+            }
+        ]
+    },
+    {
+        "title": "Rebels and the Raj",
+        "note_id": 212,
+        "questions": [
+            {
+                "prompt": "Why did rebels who reached Delhi from Meerut in 1857 seek Bahadur Shah Zafar’s leadership?",
+                "options": [
+                    "He controlled the entire British army across India.",
+                    "He had issued the Doctrine of Lapse.",
+                    "His Mughal title could lend wider legitimacy to resistance against Company rule.",
+                    "He had already secured independence through a constitutional agreement."
+                ],
+                "answer": 2,
+                "explanation": "The Mughal emperor’s political power was limited, but his title carried symbolic authority. That could help people in different places rally in the name of a recognised ruler."
+            },
+            {
+                "prompt": "Which city was a major centre of resistance led by Begum Hazrat Mahal?",
+                "options": [
+                    "Lucknow",
+                    "Kanpur",
+                    "Jhansi",
+                    "Meerut"
+                ],
+                "answer": 0,
+                "explanation": "Begum Hazrat Mahal helped lead resistance in Awadh, centred on Lucknow, in support of her son Birjis Qadr."
+            },
+            {
+                "prompt": "A Company dispatch and a rebel proclamation describe the same uprising in sharply different terms. What comparison is most useful?",
+                "options": [
+                    "Which text has the greater number of pages?",
+                    "Which text uses words most familiar to present-day readers?",
+                    "Which author provides the shortest explanation of events?",
+                    "Who wrote each source, whom they addressed and what actions they sought to justify"
+                ],
+                "answer": 3,
+                "explanation": "The authors’ purposes and audiences help explain their choice of language and evidence. Other sources can test their descriptions of particular events."
+            },
+            {
+                "prompt": "How did the Company’s annexation of Awadh in 1856 contribute to the 1857 uprising?",
+                "options": [
+                    "It resolved the grievances of rural landholders.",
+                    "It disrupted established political and landholding arrangements and angered groups linked to the region.",
+                    "It abolished the Company’s authority in Bengal.",
+                    "It transferred power in Awadh to the elected provincial assembly."
+                ],
+                "answer": 1,
+                "explanation": "Annexation removed Awadh’s ruler and affected landholding, livelihoods and local authority. It added to grievances among landed groups, cultivators and sepoys with ties to Awadh."
+            }
+        ]
+    },
+    {
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "note_id": 213,
+        "questions": [
+            {
+                "prompt": "Why was making salt at Dandi an effective opening act for Civil Disobedience?",
+                "options": [
+                    "Salt was used only by officials, so the protest avoided public attention.",
+                    "Defying the salt law linked an everyday necessity to colonial control.",
+                    "Producing salt brought an immediate end to all British taxes.",
+                    "Dandi was the headquarters of the Constituent Assembly."
+                ],
+                "answer": 1,
+                "explanation": "Salt was widely used and its production and sale were controlled by colonial law. Defying that law made the political issue accessible and opened a way for people to participate."
+            },
+            {
+                "prompt": "Which event took place at Champaran in 1917?",
+                "options": [
+                    "The adoption of the Quit India resolution",
+                    "The beginning of the Salt March",
+                    "The suspension of Civil Disobedience after a pact",
+                    "Gandhi’s intervention over the demands imposed on indigo cultivators"
+                ],
+                "answer": 3,
+                "explanation": "Gandhi worked with indigo cultivators in Champaran, Bihar, to challenge oppressive cultivation arrangements. It became an early demonstration of his methods in India."
+            },
+            {
+                "prompt": "After violence at Chauri Chaura in 1922, what did Gandhi do?",
+                "options": [
+                    "He launched the Quit India Movement.",
+                    "He signed the Gandhi–Irwin Pact.",
+                    "He withdrew the Non-Cooperation Movement.",
+                    "He announced the first Round Table Conference."
+                ],
+                "answer": 2,
+                "explanation": "Gandhi withdrew Non-Cooperation after Chauri Chaura because he did not believe the movement could continue along the non-violent lines he considered essential."
+            },
+            {
+                "prompt": "A nationalist newspaper emphasises high turnout at a march, while a police report concentrates on arrests. How should a historian interpret the difference?",
+                "options": [
+                    "Compare what each source was trying to record and test both against other evidence.",
+                    "Accept the more positive account because it has more participants.",
+                    "Assume the reports cannot refer to the same march.",
+                    "Average the numbers of participants and arrests to calculate the actual turnout."
+                ],
+                "answer": 0,
+                "explanation": "The newspaper and police report had different purposes. Each can offer useful evidence, but neither automatically gives a complete picture of participation."
+            }
+        ]
+    },
+    {
+        "title": "Framing of the Constitution",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Why is 26 January 1950 distinguished from 26 November 1949 in the history of the Indian Constitution?",
+                "options": [
+                    "The Constitution was amended on the first date and repealed on the second.",
+                    "The Constituent Assembly first met on the first date and dissolved on the second.",
+                    "The Constitution was approved by referendum on the first date and written on the second.",
+                    "Most provisions came into force on the first date, after the Assembly adopted the Constitution on the second."
+                ],
+                "answer": 3,
+                "explanation": "The Assembly adopted the Constitution on 26 November 1949. Most of its provisions took effect on 26 January 1950, when India became a republic under the Constitution."
+            },
+            {
+                "prompt": "Which description of B. R. Ambedkar’s role in the Constituent Assembly is correct?",
+                "options": [
+                    "He presided over the Assembly while Rajendra Prasad chaired the Drafting Committee.",
+                    "He chaired the Drafting Committee, which prepared and revised the draft Constitution.",
+                    "He introduced the Objectives Resolution as head of the interim government.",
+                    "He served as the British official directing the Cabinet Mission."
+                ],
+                "answer": 1,
+                "explanation": "Ambedkar chaired the Drafting Committee. Rajendra Prasad was President of the Constituent Assembly, and Jawaharlal Nehru introduced the Objectives Resolution."
+            },
+            {
+                "prompt": "What is the difference between reserved seats in a joint electorate and separate electorates?",
+                "options": [
+                    "In a joint electorate the voters share an electorate, while some seats can be reserved for eligible candidates from a particular group.",
+                    "In a joint electorate only the group eligible for a reserved seat votes for its representative.",
+                    "A separate electorate lets all people vote in all constituencies regardless of residence.",
+                    "Reserved seats in a joint electorate mean every seat is open to every candidate."
+                ],
+                "answer": 0,
+                "explanation": "Joint electorates retain a shared body of voters. Reservation can limit eligibility for specified seats without creating a separate group-based electoral roll."
+            },
+            {
+                "prompt": "A member's Assembly speech calls for strong central powers, while another member warns of centralisation. What do these speeches directly establish?",
+                "options": [
+                    "The exact balance of powers finally adopted",
+                    "How every Indian voter wanted powers divided",
+                    "The competing positions expressed during constitution-making",
+                    "That the final Constitution gave every power to either the Union or the states"
+                ],
+                "answer": 2,
+                "explanation": "Assembly debates document arguments and alternatives. The final distribution of powers must be checked against the adopted provisions of the Constitution."
+            }
+        ]
+    }
+]
