@@ -11,6 +11,8 @@ class PracticeCatalog
         'history' => 'History',
         'physics' => 'Physics',
         'chemistry' => 'Chemistry',
+        'mathematics' => 'Mathematics',
+        'biology' => 'Biology',
     ];
 
     public const FULL_SYLLABUS = 'full-syllabus';

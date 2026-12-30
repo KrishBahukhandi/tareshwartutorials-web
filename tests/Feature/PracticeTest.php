@@ -2,6 +2,7 @@
 
 use App\Mail\PracticeResult;
 use App\Support\PracticeCatalog;
+use Database\Seeders\ChapterNotesSeeder;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
@@ -27,7 +28,37 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
     $this->get($base.'&mode=full')->assertOk()->assertSee('Full-syllabus practice test')
         ->assertSee(($chapters * 2).' questions')
         ->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]));
-})->with([['history', 12], ['physics', 14], ['chemistry', 10]]);
+})->with([['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13]]);
+
+test('the new subjects offer a free graded test spanning every chapter', function (string $subject) {
+    Mail::fake();
+    $this->seed(ChapterNotesSeeder::class);
+    $subjectName = PracticeCatalog::SUBJECTS[$subject];
+    $list = route('practice.index', ['class' => 12, 'subject' => $subject]);
+    $this->get(route('notes.index', ['class' => 12, 'subject' => $subjectName]))->assertOk()->assertSee($list);
+
+    $assignments = PracticeCatalog::assignments($subject);
+    $full = $assignments[PracticeCatalog::FULL_SYLLABUS];
+    unset($assignments[PracticeCatalog::FULL_SYLLABUS]);
+    $expected = [];
+    foreach ($assignments as $slug => $chapter) {
+        expect($chapter['questions'])->toHaveCount(4);
+        array_push($expected, ...array_slice($chapter['questions'], 0, 2));
+        $this->get(route('practice.tests.show', [$subject, $slug]))->assertOk()
+            ->assertSee($chapter['title'])->assertDontSee('Result email');
+    }
+    expect($full['questions'])->toBe($expected);
+
+    $start = $this->post(route('practice.tests.start', [$subject, PracticeCatalog::FULL_SYLLABUS]), ['delivery' => 'screen'])
+        ->assertRedirect();
+    $attempt = session('practice.attempt.id');
+    $this->get($start->headers->get('Location'))->assertOk()->assertSee('26 questions')
+        ->assertSee($expected[25]['prompt'])->assertDontSee($expected[25]['explanation']);
+    $this->post(route('practice.attempt.submit', $attempt), ['answers' => array_column($expected, 'answer')])
+        ->assertRedirect(route('practice.attempt.show', $attempt));
+    $this->get(route('practice.attempt.show', $attempt))->assertOk()->assertSee('26 of 26')->assertSee('Answer review');
+    Mail::assertNothingSent();
+})->with(['mathematics', 'biology']);
 
 test('practice rejects unavailable classes subjects and assignments', function () {
     $this->get('/practice?class=11')->assertNotFound();

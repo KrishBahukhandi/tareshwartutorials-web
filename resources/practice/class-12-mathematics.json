@@ -1,0 +1,652 @@
+[
+    {
+        "title": "Relations and Functions",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "On the set of integers, a is related to b when 4 divides a − b. Which statement describes this relation?",
+                "options": [
+                    "It is an equivalence relation",
+                    "It is reflexive and symmetric only",
+                    "It is symmetric and transitive only",
+                    "It is reflexive and transitive only"
+                ],
+                "answer": 0,
+                "explanation": "The difference a − a is divisible by 4. Negating a divisible difference preserves divisibility, and adding a − b and b − c proves transitivity."
+            },
+            {
+                "prompt": "For f: ℝ → ℝ defined by f(x) = 3x − 2, which statement is true?",
+                "options": [
+                    "f is one-to-one but not onto",
+                    "f is both one-to-one and onto",
+                    "f is onto but not one-to-one",
+                    "f is neither one-to-one nor onto"
+                ],
+                "answer": 1,
+                "explanation": "Equal outputs imply equal inputs because the slope is nonzero. For any real output y, the real input (y + 2)/3 produces it."
+            },
+            {
+                "prompt": "Define a relation on ℤ by a R b if and only if a ≤ b. Which properties does it have?",
+                "options": [
+                    "Reflexive and symmetric, but not transitive",
+                    "Symmetric and transitive, but not reflexive",
+                    "Reflexive and transitive, but not symmetric",
+                    "Reflexive, symmetric and transitive"
+                ],
+                "answer": 2,
+                "explanation": "Every integer satisfies a ≤ a. If a ≤ b ≤ c, then a ≤ c. Symmetry fails because 1 ≤ 2 while 2 ≤ 1 is false."
+            },
+            {
+                "prompt": "Let f: {1, 2, 3, 4} → {p, q, r}, with f(1) = f(2) = p, f(3) = q and f(4) = r. How is f classified?",
+                "options": [
+                    "One-to-one but not onto",
+                    "Both one-to-one and onto",
+                    "Neither one-to-one nor onto",
+                    "Onto but not one-to-one"
+                ],
+                "answer": 3,
+                "explanation": "Each element of the codomain occurs as an output. The distinct inputs 1 and 2 produce the same output p."
+            }
+        ]
+    },
+    {
+        "title": "Inverse Trigonometric Functions",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Find the principal value of arccos(cos(5π/4)).",
+                "options": [
+                    "5π/4",
+                    "3π/4",
+                    "−3π/4",
+                    "π/4"
+                ],
+                "answer": 1,
+                "explanation": "The principal range of arccos is [0, π]. Both 5π/4 and 3π/4 have cosine −√2/2, and only 3π/4 belongs to that range."
+            },
+            {
+                "prompt": "What is the real domain of f(x) = arcsin(2x − 1)?",
+                "options": [
+                    "[0, 1]",
+                    "[−1, 1]",
+                    "(0, 1)",
+                    "[−1/2, 1/2]"
+                ],
+                "answer": 0,
+                "explanation": "The input of arcsin must lie in [−1, 1]. Solving −1 ≤ 2x − 1 ≤ 1 gives 0 ≤ x ≤ 1, including both endpoints."
+            },
+            {
+                "prompt": "Find the principal value of arctan(tan(−3π/4)).",
+                "options": [
+                    "−3π/4",
+                    "−π/4",
+                    "3π/4",
+                    "π/4"
+                ],
+                "answer": 3,
+                "explanation": "Adding π to −3π/4 gives π/4 without changing its tangent. This angle lies in the principal arctan range (−π/2, π/2)."
+            },
+            {
+                "prompt": "Which point lies on the graph of y = arccos x?",
+                "options": [
+                    "(1/2, π/6)",
+                    "(0, 0)",
+                    "(1/2, π/3)",
+                    "(−1, 0)"
+                ],
+                "answer": 2,
+                "explanation": "Cosine of π/3 is 1/2, and π/3 lies in the principal range [0, π]. At x = 0 and x = −1 the graph instead gives π/2 and π respectively."
+            }
+        ]
+    },
+    {
+        "title": "Matrices",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Let A = [[1, 2], [0, 3]] and B = [[2, 0], [−1, 4]]. What is the top-right entry of AB?",
+                "options": [
+                    "4",
+                    "6",
+                    "8",
+                    "12"
+                ],
+                "answer": 2,
+                "explanation": "Multiply the first row of A by the second column of B. This gives 1 × 0 + 2 × 4 = 8."
+            },
+            {
+                "prompt": "For A = [[2, 3], [−3, 1]], what is its symmetric part (A + Aᵀ)/2?",
+                "options": [
+                    "[[0, 3], [−3, 0]]",
+                    "[[2, 3], [3, 1]]",
+                    "[[4, 0], [0, 2]]",
+                    "[[2, 0], [0, 1]]"
+                ],
+                "answer": 3,
+                "explanation": "Adding the transpose cancels the off-diagonal entries and doubles the diagonal entries. Dividing by 2 leaves the stated diagonal matrix."
+            },
+            {
+                "prompt": "Let A = [[1, 0], [0, 0]]. Which nonzero matrix B gives AB equal to the zero matrix?",
+                "options": [
+                    "[[0, 0], [0, 2]]",
+                    "[[1, 0], [0, 0]]",
+                    "[[0, 2], [0, 0]]",
+                    "[[2, 0], [1, 0]]"
+                ],
+                "answer": 0,
+                "explanation": "Multiplication by A on the left preserves the first row of B and replaces the second row with zeros. Of the four options, only the stated B has a zero first row."
+            },
+            {
+                "prompt": "If A and B are invertible matrices of the same order, what expression always equals (AB)⁻¹?",
+                "options": [
+                    "A⁻¹B⁻¹",
+                    "B⁻¹A⁻¹",
+                    "AB⁻¹",
+                    "BA⁻¹"
+                ],
+                "answer": 1,
+                "explanation": "Associativity gives (AB)(B⁻¹A⁻¹) = A(BB⁻¹)A⁻¹ = I. The same candidate also produces I on the other side, so it is the inverse."
+            }
+        ]
+    },
+    {
+        "title": "Determinants",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Evaluate det([[2, 1, 0], [3, −1, 0], [4, 2, 5]]).",
+                "options": [
+                    "25",
+                    "−5",
+                    "5",
+                    "−25"
+                ],
+                "answer": 3,
+                "explanation": "Expanding along the third column gives 5 times the 2 × 2 determinant 2(−1) − 1(3) = −5. The product is −25."
+            },
+            {
+                "prompt": "What is the area of the triangle with vertices (1, 2), (5, 3) and (3, 6)?",
+                "options": [
+                    "14 square units",
+                    "5 square units",
+                    "7 square units",
+                    "8 square units"
+                ],
+                "answer": 2,
+                "explanation": "Subtract the first vertex from the others to get (4, 1) and (2, 4). Their 2 × 2 determinant is 16 − 2 = 14. Half its absolute value is 7."
+            },
+            {
+                "prompt": "Find the cofactor of the entry in row 2, column 3 of [[1, 2, 3], [0, 5, 6], [4, −1, 7]].",
+                "options": [
+                    "−9",
+                    "9",
+                    "7",
+                    "−7"
+                ],
+                "answer": 1,
+                "explanation": "Deleting row 2 and column 3 leaves the minor 1(−1) − 2(4) = −9. The cofactor sign is (−1)⁵ = −1, making the cofactor 9."
+            },
+            {
+                "prompt": "The coefficient determinant of 2x + y = 8 and x − y = 1 is nonzero. What is the unique ordered pair (x, y)?",
+                "options": [
+                    "(3, 2)",
+                    "(2, 3)",
+                    "(4, 0)",
+                    "(1, 6)"
+                ],
+                "answer": 0,
+                "explanation": "The determinant of [[2, 1], [1, −1]] is −3, so the system has a unique solution. Adding the equations gives 3x = 9. Then y = x − 1 = 2."
+            }
+        ]
+    },
+    {
+        "title": "Continuity and Differentiability",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Define f(x) = (x² − 4)/(x − 2) for x ≠ 2 and f(2) = k. Which k makes f continuous at 2?",
+                "options": [
+                    "4",
+                    "0",
+                    "2",
+                    "−4"
+                ],
+                "answer": 0,
+                "explanation": "For x ≠ 2 the quotient simplifies to x + 2, whose limit as x approaches 2 is 4. Continuity requires f(2) to equal that limit."
+            },
+            {
+                "prompt": "The curve x² + xy + y² = 7 contains (1, 2). What is dy/dx there?",
+                "options": [
+                    "4/5",
+                    "−4/5",
+                    "−5/4",
+                    "−2/3"
+                ],
+                "answer": 1,
+                "explanation": "Differentiation gives 2x + y + (x + 2y)dy/dx = 0. At (1, 2) the numerator 2x + y is 4 and the denominator x + 2y is 5."
+            },
+            {
+                "prompt": "For f(x) = e²ˣ sin x, with x in radians, what is f′(0)?",
+                "options": [
+                    "0",
+                    "2",
+                    "1",
+                    "3"
+                ],
+                "answer": 2,
+                "explanation": "The product rule gives f′(x) = e²ˣ(2 sin x + cos x). At zero, the exponential and cosine equal 1 and the sine equals 0."
+            },
+            {
+                "prompt": "For x > 0, what is the derivative of y = xˣ at x = e?",
+                "options": [
+                    "eᵉ",
+                    "e × eᵉ",
+                    "2e",
+                    "2eᵉ"
+                ],
+                "answer": 3,
+                "explanation": "Taking logs gives ln y = x ln x, so y′/y = ln x + 1. At x = e this factor is 2 and y = eᵉ."
+            }
+        ]
+    },
+    {
+        "title": "Application of Derivatives",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "On which interval is f(x) = x³ − 12x strictly decreasing?",
+                "options": [
+                    "(−∞, −2)",
+                    "(−2, 2)",
+                    "(2, ∞)",
+                    "(−∞, ∞)"
+                ],
+                "answer": 1,
+                "explanation": "Here f′(x) = 3(x² − 4), which is negative exactly when −2 < x < 2. It is positive on both outer intervals."
+            },
+            {
+                "prompt": "A circular mat's radius is 3 cm and increasing at 2 cm/s. How quickly is its area increasing at that instant?",
+                "options": [
+                    "12π cm²/s",
+                    "6π cm²/s",
+                    "18π cm²/s",
+                    "36π cm²/s"
+                ],
+                "answer": 0,
+                "explanation": "From A = πr², differentiate with respect to time to get dA/dt = 2πr dr/dt. Substitution gives 2π × 3 × 2 = 12π."
+            },
+            {
+                "prompt": "A rectangular enclosure against a straight wall uses 40 m of fencing for its two widths and its far length. What is its maximum area?",
+                "options": [
+                    "100 m²",
+                    "160 m²",
+                    "400 m²",
+                    "200 m²"
+                ],
+                "answer": 3,
+                "explanation": "For width x the far length is 40 − 2x. The area x(40 − 2x) is a downward-opening quadratic maximised at x = 10, where the far length is 20 m."
+            },
+            {
+                "prompt": "For f(x) = x³ − 6x² + 9x, what occurs at x = 1?",
+                "options": [
+                    "A local minimum",
+                    "A stationary inflection point",
+                    "A local maximum",
+                    "A point where f′(1) is nonzero"
+                ],
+                "answer": 2,
+                "explanation": "The derivative is 3(x − 1)(x − 3), so x = 1 is stationary. The second derivative 6x − 12 equals −6 there, giving a local maximum."
+            }
+        ]
+    },
+    {
+        "title": "Integrals",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Find ∫ x/(x² + 4) dx.",
+                "options": [
+                    "ln(x² + 4) + C",
+                    "(1/2) ln|x| + C",
+                    "(1/2) ln(x² + 4) + C",
+                    "arctan(x/2) + C"
+                ],
+                "answer": 2,
+                "explanation": "Set u = x² + 4 so that du = 2x dx. The integral becomes (1/2)∫ du/u, and u is positive for every real x."
+            },
+            {
+                "prompt": "Find ∫ x eˣ dx.",
+                "options": [
+                    "(x + 1)eˣ + C",
+                    "x eˣ + C",
+                    "(x²/2)eˣ + C",
+                    "(x − 1)eˣ + C"
+                ],
+                "answer": 3,
+                "explanation": "Integrate by parts with u = x and dv = eˣ dx. This gives x eˣ − ∫ eˣ dx = (x − 1)eˣ + C."
+            },
+            {
+                "prompt": "What is the definite integral of sin x from x = 0 to x = π?",
+                "options": [
+                    "2",
+                    "0",
+                    "1",
+                    "−2"
+                ],
+                "answer": 0,
+                "explanation": "An antiderivative is −cos x. Its upper value is 1 and its lower value is −1, so the difference is 2."
+            },
+            {
+                "prompt": "Find ∫ dx/[x(x + 2)] on an interval excluding x = 0 and x = −2.",
+                "options": [
+                    "ln|x/(x + 2)| + C",
+                    "(1/2) ln|x/(x + 2)| + C",
+                    "(1/2) ln|x(x + 2)| + C",
+                    "(1/2) ln|(x + 2)/x| + C"
+                ],
+                "answer": 1,
+                "explanation": "Partial fractions give 1/[x(x + 2)] = (1/2)(1/x − 1/(x + 2)). Integrating the difference gives the stated logarithm."
+            }
+        ]
+    },
+    {
+        "title": "Application of Integrals",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What is the area enclosed by y = 4 − x² and the x-axis?",
+                "options": [
+                    "16/3 square units",
+                    "8 square units",
+                    "16 square units",
+                    "32/3 square units"
+                ],
+                "answer": 3,
+                "explanation": "The curve crosses the axis at x = −2 and x = 2 and stays above it between them. The integral is [4x − x³/3] from −2 to 2, which equals 32/3."
+            },
+            {
+                "prompt": "What is the area under the upper semicircle y = √(9 − x²) from x = −3 to x = 3?",
+                "options": [
+                    "9π square units",
+                    "3π/2 square units",
+                    "9π/2 square units",
+                    "9π/4 square units"
+                ],
+                "answer": 2,
+                "explanation": "The graph is the upper half of x² + y² = 9, a circle of radius 3. Its enclosed area above the x-axis is half of π × 3²."
+            },
+            {
+                "prompt": "Find the area between y = 2x + 1, the x-axis, x = 1 and x = 3.",
+                "options": [
+                    "8 square units",
+                    "10 square units",
+                    "12 square units",
+                    "14 square units"
+                ],
+                "answer": 1,
+                "explanation": "The line is positive throughout the interval. The integral of 2x + 1 is [x² + x] from 1 to 3, which gives 12 − 2 = 10."
+            },
+            {
+                "prompt": "What is the area in the first quadrant enclosed by x²/16 + y²/4 = 1 and the coordinate axes?",
+                "options": [
+                    "2π square units",
+                    "4π square units",
+                    "8π square units",
+                    "π square units"
+                ],
+                "answer": 0,
+                "explanation": "The ellipse has semi-axes 4 and 2, so its full area is π × 4 × 2 = 8π. Symmetry gives one quarter of that area in the first quadrant."
+            }
+        ]
+    },
+    {
+        "title": "Differential Equations",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Find the solution of dy/dx = 3x² satisfying y(1) = 5.",
+                "options": [
+                    "y = x³ + 4",
+                    "y = x³ + 5",
+                    "y = 3x³ + 2",
+                    "y = x² + 4"
+                ],
+                "answer": 0,
+                "explanation": "Integrating gives y = x³ + C. Substituting x = 1 and y = 5 gives C = 4."
+            },
+            {
+                "prompt": "What is the general solution of the first-order equation dy/dx + 2y = 6?",
+                "options": [
+                    "y = 3 + C e²ˣ",
+                    "y = 3 + C e⁻²ˣ",
+                    "y = 6 + C e⁻²ˣ",
+                    "y = 3x + C e⁻²ˣ"
+                ],
+                "answer": 1,
+                "explanation": "Multiply by the integrating factor e²ˣ. Then d(e²ˣy)/dx = 6e²ˣ. Integrating gives e²ˣy = 3e²ˣ + C."
+            },
+            {
+                "prompt": "What are the order and degree, in that order, of (d²y/dx²)³ + (dy/dx)² = y?",
+                "options": [
+                    "3, 2",
+                    "2, 2",
+                    "2, 3",
+                    "3, 3"
+                ],
+                "answer": 2,
+                "explanation": "The highest derivative is the second derivative, so the order is 2. The equation is polynomial in the derivatives, and the highest derivative is cubed, giving degree 3."
+            },
+            {
+                "prompt": "For x > 0, what is the general solution of dy/dx = 1 + y/x?",
+                "options": [
+                    "y = ln x + Cx",
+                    "y = x + C ln x",
+                    "y = −x ln x + Cx",
+                    "y = x ln x + Cx"
+                ],
+                "answer": 3,
+                "explanation": "Set v = y/x, so dy/dx = v + x dv/dx. The equation becomes x dv/dx = 1. Integrating gives v = ln x + C, and multiplying by x gives y."
+            }
+        ]
+    },
+    {
+        "title": "Vector Algebra",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What is the angle between vectors (1, 2, −1) and (2, 0, 2)?",
+                "options": [
+                    "0°",
+                    "90°",
+                    "45°",
+                    "180°"
+                ],
+                "answer": 1,
+                "explanation": "The dot product is 1(2) + 2(0) + (−1)(2) = 0. Both vectors are nonzero, so they are perpendicular."
+            },
+            {
+                "prompt": "Adjacent sides of a parallelogram are represented by (1, 2, 0) and (0, 1, 2). What is its area?",
+                "options": [
+                    "√21 square units",
+                    "√17 square units",
+                    "21 square units",
+                    "√21/2 square units"
+                ],
+                "answer": 0,
+                "explanation": "Their cross product is (4, −2, 1). The parallelogram area is its magnitude √(16 + 4 + 1) = √21."
+            },
+            {
+                "prompt": "P = (1, 0, 2) and Q = (7, 3, −1). Point R divides PQ internally so that PR:RQ = 1:2. Find R.",
+                "options": [
+                    "(5, 2, 0)",
+                    "(4, 3/2, 1/2)",
+                    "(2, 1, 2)",
+                    "(3, 1, 1)"
+                ],
+                "answer": 3,
+                "explanation": "Since R is one third of the way from P to Q, use R = P + (Q − P)/3. This gives (3, 1, 1)."
+            },
+            {
+                "prompt": "Which is the unit vector pointing in the same direction as (2, 1, 2)?",
+                "options": [
+                    "(2/9, 1/9, 2/9)",
+                    "(1/3, 1/3, 1/3)",
+                    "(2/3, 1/3, 2/3)",
+                    "(−2/3, −1/3, −2/3)"
+                ],
+                "answer": 2,
+                "explanation": "The magnitude is √(4 + 1 + 4) = 3. Divide each component by 3 without reversing the signs."
+            }
+        ]
+    },
+    {
+        "title": "Three Dimensional Geometry",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which Cartesian equation describes the line through (−1, 2, 3) and (1, 5, 2)?",
+                "options": [
+                    "(x − 1)/2 = (y − 2)/3 = (z − 3)/(−1)",
+                    "(x + 1)/2 = (y − 2)/3 = (z − 3)/1",
+                    "(x + 1)/2 = (y − 2)/3 = (z − 3)/(−1)",
+                    "(x + 1)/3 = (y − 2)/2 = (z − 3)/(−1)"
+                ],
+                "answer": 2,
+                "explanation": "Subtract the first point from the second to get direction ratios (2, 3, −1). Form the coordinate differences from the first point and divide by those ratios."
+            },
+            {
+                "prompt": "What is the shortest distance between lines (x, y, z) = (t, 0, 0) and (x, y, z) = (0, s, 4), where s and t are real?",
+                "options": [
+                    "0 units",
+                    "2 units",
+                    "8 units",
+                    "4 units"
+                ],
+                "answer": 3,
+                "explanation": "Any connecting segment has squared length t² + s² + 16. This is least when both parameters are zero, making the shortest distance 4."
+            },
+            {
+                "prompt": "Two lines have direction ratios (1, 1, 0) and (1, 0, 1). What is the acute angle between them?",
+                "options": [
+                    "60°",
+                    "30°",
+                    "45°",
+                    "90°"
+                ],
+                "answer": 0,
+                "explanation": "The dot product of the direction vectors is 1 and each magnitude is √2. The acute angle has cosine 1/2."
+            },
+            {
+                "prompt": "Choose the direction cosines for the direction vector (1, −2, −2).",
+                "options": [
+                    "(1/9, −2/9, −2/9)",
+                    "(1/3, −2/3, −2/3)",
+                    "(1/3, 2/3, 2/3)",
+                    "(1/2, −1, −1)"
+                ],
+                "answer": 1,
+                "explanation": "The vector has magnitude √(1 + 4 + 4) = 3. Dividing its components by 3 gives the direction cosines with their correct signs."
+            }
+        ]
+    },
+    {
+        "title": "Linear Programming",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "For x, y ≥ 0, x + y ≤ 5, x ≤ 4 and y ≤ 3, which feasible point maximises Z = 3x + 4y?",
+                "options": [
+                    "(4, 1)",
+                    "(4, 0)",
+                    "(0, 3)",
+                    "(2, 3)"
+                ],
+                "answer": 3,
+                "explanation": "At the five vertices (0, 0), (4, 0), (4, 1), (2, 3) and (0, 3), Z takes values 0, 12, 16, 18 and 12. The vertex with the highest value is (2, 3)."
+            },
+            {
+                "prompt": "In the unbounded region x ≥ 0, y ≥ 0 and x + y ≥ 7, what is the minimum of Z = x + y?",
+                "options": [
+                    "0",
+                    "14",
+                    "7",
+                    "No finite minimum exists"
+                ],
+                "answer": 2,
+                "explanation": "The constraint gives the lower bound Z ≥ 7. Feasible points on x + y = 7, such as (7, 0), attain it despite the region being unbounded."
+            },
+            {
+                "prompt": "Which point satisfies x ≥ 0, y ≥ 0, x + y ≤ 7 and 2x + y ≤ 10?",
+                "options": [
+                    "(3, 5)",
+                    "(2, 4)",
+                    "(5, 1)",
+                    "(−1, 2)"
+                ],
+                "answer": 1,
+                "explanation": "For (2, 4), the sums x + y and 2x + y are 6 and 8. The first two alternatives violate one of the upper bounds and the last has negative x."
+            },
+            {
+                "prompt": "For x ≥ 0, y ≥ 0 and x + 2y ≤ 6, which feasible points maximise Z = x + 2y?",
+                "options": [
+                    "Every point on the segment from (6, 0) to (0, 3)",
+                    "Only (6, 0)",
+                    "Only (0, 3)",
+                    "Only the midpoint (3, 3/2)"
+                ],
+                "answer": 0,
+                "explanation": "The objective cannot exceed 6 and equals 6 along the entire feasible edge x + 2y = 6. The endpoints and every point between them are optimal."
+            }
+        ]
+    },
+    {
+        "title": "Probability",
+        "note_id": 178,
+        "questions": [
+            {
+                "prompt": "If P(B) = 0.45 and P(A ∩ B) = 0.18, what is P(A | B)?",
+                "options": [
+                    "0.40",
+                    "0.081",
+                    "0.27",
+                    "0.63"
+                ],
+                "answer": 0,
+                "explanation": "Once B has occurred, its probability is the denominator. The conditional probability is P(A ∩ B)/P(B) = 0.18/0.45 = 0.40."
+            },
+            {
+                "prompt": "Workshop A makes 70% of the items, of which 2% are faulty. Workshop B makes the rest, of which 6% are faulty. Given that a randomly chosen item is faulty, what is the probability it came from B?",
+                "options": [
+                    "3/10",
+                    "9/16",
+                    "3/4",
+                    "7/16"
+                ],
+                "answer": 1,
+                "explanation": "The probability of being faulty and from B is 0.30 × 0.06 = 0.018. The total faulty probability is 0.70 × 0.02 + 0.018 = 0.032. Bayes’ theorem gives 0.018/0.032 = 9/16."
+            },
+            {
+                "prompt": "Suppose A and B are independent, with P(A) = 0.30 and P(B) = 0.50. Find P(A ∪ B).",
+                "options": [
+                    "0.15",
+                    "0.80",
+                    "0.65",
+                    "0.35"
+                ],
+                "answer": 2,
+                "explanation": "Independence gives P(A ∩ B) = 0.30 × 0.50 = 0.15. Add the two event probabilities and subtract this overlap to get 0.65."
+            },
+            {
+                "prompt": "Box 1 is chosen with probability 2/5 and Box 2 with probability 3/5. A draw is red with probability 3/4 from Box 1 and 1/3 from Box 2. What is the total probability of drawing red?",
+                "options": [
+                    "3/10",
+                    "1/5",
+                    "13/20",
+                    "1/2"
+                ],
+                "answer": 3,
+                "explanation": "The two box choices are mutually exclusive and exhaustive. Weight each conditional probability by its box probability to get (2/5)(3/4) + (3/5)(1/3) = 3/10 + 1/5 = 1/2."
+            }
+        ]
+    }
+]

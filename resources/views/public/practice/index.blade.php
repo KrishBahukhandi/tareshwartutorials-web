@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('title', 'Free Class 12 Practice Tests | Chapter and Full Syllabus')
-@section('description', 'Take a free Class 12 History, Physics or Chemistry quiz. Choose a chapter or the full syllabus, then check your score and answer explanations.')
+@section('description', 'Free Class 12 chapter quizzes and full-syllabus tests in '.implode(', ', $subjects).'. Get instant scores and explanations.')
 @section('canonical', route('practice.index'))
 
 @section('content')

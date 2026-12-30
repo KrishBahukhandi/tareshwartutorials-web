@@ -97,8 +97,9 @@ jobs:
                   assert response.read() == Path(f"resources/revision/{filename}").read_bytes()
           practice = f"{origin}/practice"
           assert practice in urls
-          with urlopen(practice + "?class=12&subject=physics&mode=full", timeout=10) as response:
-              assert b"28 questions" in response.read()
+          for subject, count in [("history", 24), ("physics", 28), ("chemistry", 20), ("mathematics", 26), ("biology", 26)]:
+              with urlopen(f"{practice}?class=12&subject={subject}&mode=full", timeout=10) as response:
+                  assert f"{count} questions".encode() in response.read(), subject
           browser = build_opener(HTTPCookieProcessor(CookieJar()))
           test_url = practice + "/tests/physics/electric-charges-and-fields"
 

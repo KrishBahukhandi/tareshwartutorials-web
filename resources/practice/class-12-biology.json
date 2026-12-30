@@ -1,0 +1,652 @@
+[
+    {
+        "title": "Sexual Reproduction in Flowering Plants",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "In a flowering plant with diploid somatic cells, a sperm nucleus fuses with the two haploid polar nuclei of the central cell. What is the ploidy of the resulting primary endosperm nucleus?",
+                "options": [
+                    "Haploid (n)",
+                    "Diploid (2n)",
+                    "Triploid (3n)",
+                    "Tetraploid (4n)"
+                ],
+                "answer": 2,
+                "explanation": "Triple fusion combines three haploid nuclei. The resulting triploid primary endosperm nucleus forms the endosperm, which supports the developing embryo."
+            },
+            {
+                "prompt": "A flower rejects its own viable pollen, but genetically compatible pollen from another plant of the same species forms pollen tubes on its stigma. Which mechanism best explains the observation?",
+                "options": [
+                    "Self-incompatibility",
+                    "Parthenocarpy",
+                    "Polyembryony",
+                    "Apomixis"
+                ],
+                "answer": 0,
+                "explanation": "Self-incompatibility prevents self-pollen from completing fertilisation. Compatible pollen can proceed, so the mechanism favours outcrossing."
+            },
+            {
+                "prompt": "In a typical three-celled mature pollen grain, which cells are present?",
+                "options": [
+                    "One egg cell and two synergids",
+                    "Two vegetative cells and one sperm cell",
+                    "One vegetative cell, one generative cell and one sperm cell",
+                    "One vegetative cell and two sperm cells"
+                ],
+                "answer": 3,
+                "explanation": "The generative cell has divided to form two sperm cells by the three-celled stage. The third cell is the vegetative cell, which forms the pollen tube."
+            },
+            {
+                "prompt": "An ovary develops into a seedless fruit even though its ovules have not been fertilised. Which term describes fruit development in this case?",
+                "options": [
+                    "Apomixis",
+                    "Parthenocarpy",
+                    "Polyembryony",
+                    "Triple fusion"
+                ],
+                "answer": 1,
+                "explanation": "Parthenocarpy is fruit development without fertilisation. Apomixis concerns seed formation, whereas the observation here describes the fruit."
+            }
+        ]
+    },
+    {
+        "title": "Human Reproduction",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "During a typical menstrual cycle, which hormonal event directly triggers the release of a mature oocyte from the ovary?",
+                "options": [
+                    "A sudden fall in circulating luteinising hormone",
+                    "A rise in placental human chorionic gonadotropin",
+                    "A surge in prolactin",
+                    "A surge in luteinising hormone"
+                ],
+                "answer": 3,
+                "explanation": "The midcycle luteinising hormone (LH) surge triggers ovulation. It causes the mature follicle to rupture and release the secondary oocyte."
+            },
+            {
+                "prompt": "Which stage of early human development normally attaches to the uterine lining at implantation?",
+                "options": [
+                    "Blastocyst",
+                    "Zygote",
+                    "Unfertilised secondary oocyte",
+                    "Two-cell embryo"
+                ],
+                "answer": 0,
+                "explanation": "The early embryo develops into a blastocyst before implantation. Its outer trophoblast layer attaches to the uterine lining."
+            },
+            {
+                "prompt": "Which statement correctly describes the placenta’s role during pregnancy?",
+                "options": [
+                    "It normally mixes fetal and maternal blood into a single circulation.",
+                    "It permits exchange of materials between maternal and fetal circulations.",
+                    "It produces the sperm cells required for fertilisation.",
+                    "It initiates ovulation at the start of each menstrual cycle."
+                ],
+                "answer": 1,
+                "explanation": "The placenta allows exchange of substances such as oxygen, nutrients and wastes across an interface. Maternal and fetal blood normally remain in separate circulations."
+            },
+            {
+                "prompt": "One human primary spermatocyte completes both meiotic divisions. What is the immediate outcome?",
+                "options": [
+                    "Two diploid spermatids",
+                    "Four diploid spermatogonia",
+                    "Four haploid spermatids",
+                    "Two haploid spermatozoa and two polar bodies"
+                ],
+                "answer": 2,
+                "explanation": "Meiosis I gives two haploid secondary spermatocytes. Meiosis II then produces four haploid spermatids, which can differentiate into spermatozoa."
+            }
+        ]
+    },
+    {
+        "title": "Reproductive Health",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which contraceptive method is classified as a barrier method because it physically prevents sperm from entering the female reproductive tract?",
+                "options": [
+                    "Copper intrauterine device",
+                    "Oral hormonal pill",
+                    "External condom",
+                    "Vasectomy"
+                ],
+                "answer": 2,
+                "explanation": "An external condom forms a physical barrier. The other listed options are classed as an intrauterine, hormonal or surgical method respectively."
+            },
+            {
+                "prompt": "Which event is referred to by the term in vitro fertilisation (IVF)?",
+                "options": [
+                    "Joining an egg and sperm outside the body",
+                    "An embryo attaching to the uterine lining",
+                    "Release of an oocyte from the ovary",
+                    "Transfer of unfertilised gametes into a fallopian tube"
+                ],
+                "answer": 0,
+                "explanation": "In IVF, fertilisation takes place outside the body. Implantation and transfer of gametes describe different events."
+            },
+            {
+                "prompt": "Which pair of services best illustrates the broad scope of reproductive health?",
+                "options": [
+                    "Vision screening and hearing checks",
+                    "First aid and treatment of bone fractures",
+                    "Dental care and screening for high blood pressure",
+                    "Age-appropriate reproductive education and counselling for infertility"
+                ],
+                "answer": 3,
+                "explanation": "Reproductive health includes informed decision-making and access to reproductive care. Education and infertility counselling address these different aspects."
+            },
+            {
+                "prompt": "Which change explains the contraceptive effect of a vasectomy once it is effective?",
+                "options": [
+                    "The testes stop producing testosterone.",
+                    "Sperm can no longer pass through the vas deferens to reach the ejaculate.",
+                    "The prostate stops making its secretions.",
+                    "The ovaries stop releasing oocytes."
+                ],
+                "answer": 1,
+                "explanation": "A vasectomy blocks sperm transport through the vas deferens. This does not by itself stop testosterone production or the formation of accessory gland secretions."
+            }
+        ]
+    },
+    {
+        "title": "Principles of Inheritance and Variation",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A plant heterozygous at two independently assorting loci, AaBb, is crossed with aabb. What ratio of offspring genotypes is expected?",
+                "options": [
+                    "AaBb : Aabb : aaBb : aabb = 9 : 3 : 3 : 1",
+                    "AaBb : Aabb : aaBb : aabb = 3 : 1 : 1 : 3",
+                    "AaBb : Aabb : aaBb : aabb = 1 : 2 : 2 : 1",
+                    "AaBb : Aabb : aaBb : aabb = 1 : 1 : 1 : 1"
+                ],
+                "answer": 3,
+                "explanation": "The heterozygote makes AB, Ab, aB and ab gametes in equal proportions, while aabb makes only ab gametes. Each offspring genotype is therefore expected with equal probability."
+            },
+            {
+                "prompt": "One parent has AB blood group and the other has O blood group. Assuming ordinary ABO inheritance, what blood groups are possible among their children?",
+                "options": [
+                    "A and B only",
+                    "AB and O only",
+                    "A, B, AB and O",
+                    "O only"
+                ],
+                "answer": 0,
+                "explanation": "The AB parent can pass on Iᴬ or Iᴮ, while the O parent can pass on only i. The children may therefore have genotype Iᴬi or Iᴮi, giving blood group A or B."
+            },
+            {
+                "prompt": "In a flower species, RR is red, Rr is pink and rr is white. In a cross between two pink plants, what proportion is expected to have pink flowers?",
+                "options": [
+                    "1/4",
+                    "1/2",
+                    "3/4",
+                    "All offspring"
+                ],
+                "answer": 1,
+                "explanation": "The cross Rr × Rr gives one RR, two Rr and one rr on average. Pink is the heterozygous phenotype, so its expected frequency is 2/4."
+            },
+            {
+                "prompt": "A human karyotype shows three copies of chromosome 21. Which condition does this finding describe?",
+                "options": [
+                    "Turner syndrome",
+                    "Klinefelter syndrome",
+                    "Down syndrome",
+                    "Thalassemia"
+                ],
+                "answer": 2,
+                "explanation": "Down syndrome is associated with an extra copy of chromosome 21. Turner and Klinefelter syndromes involve sex chromosomes, and thalassemia involves inherited changes in globin genes."
+            }
+        ]
+    },
+    {
+        "title": "Molecular Basis of Inheritance",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A double-stranded DNA sample contains 22% adenine. What percentage of its bases is guanine?",
+                "options": [
+                    "22%",
+                    "28%",
+                    "44%",
+                    "56%"
+                ],
+                "answer": 1,
+                "explanation": "Adenine pairs with thymine, so together they account for 44% of the bases. Guanine and cytosine share the remaining 56% equally, giving 28% guanine."
+            },
+            {
+                "prompt": "During translation, which molecule brings an amino acid to the ribosome and pairs its anticodon with the matching mRNA codon?",
+                "options": [
+                    "DNA polymerase",
+                    "Ribosomal RNA",
+                    "Messenger RNA",
+                    "Transfer RNA"
+                ],
+                "answer": 3,
+                "explanation": "A transfer RNA has an anticodon that pairs with an mRNA codon and carries the corresponding amino acid. It connects the nucleotide sequence with the amino-acid sequence."
+            },
+            {
+                "prompt": "What is meant by semiconservative DNA replication?",
+                "options": [
+                    "Each daughter DNA duplex contains one parental strand and one newly made strand.",
+                    "Both parental strands stay together in one daughter duplex, while the other duplex contains only new strands.",
+                    "Both strands in each daughter duplex are mixtures of randomly distributed old and new sections.",
+                    "Only one parental strand is copied, leaving the second daughter molecule single-stranded."
+                ],
+                "answer": 0,
+                "explanation": "Each parental strand serves as a template for a complementary new strand. The two daughter duplexes each have one parental strand and one new strand."
+            },
+            {
+                "prompt": "Two different mRNA codons specify the same amino acid. Which property of the genetic code does this illustrate?",
+                "options": [
+                    "That a single codon always specifies several amino acids",
+                    "That codons each contain two bases",
+                    "Degeneracy of the code",
+                    "That the code is read from both ends of the mRNA at once"
+                ],
+                "answer": 2,
+                "explanation": "A degenerate code uses more than one codon for some amino acids. Each individual sense codon still specifies a particular amino acid in the standard code."
+            }
+        ]
+    },
+    {
+        "title": "Evolution",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A population is in Hardy–Weinberg equilibrium for two alleles at one locus, and 36% of individuals are homozygous for the recessive allele. What heterozygote frequency is expected?",
+                "options": [
+                    "0.16",
+                    "0.24",
+                    "0.48",
+                    "0.60"
+                ],
+                "answer": 2,
+                "explanation": "If q² = 0.36, then q = 0.60 and p = 1 − q = 0.40. The heterozygote frequency is 2pq = 2 × 0.40 × 0.60 = 0.48."
+            },
+            {
+                "prompt": "In a bird population, both very small and very large beaks allow access to abundant foods, while intermediate beaks are less effective for either food type. If beak size is inherited and affects reproductive success, which kind of selection is illustrated?",
+                "options": [
+                    "Disruptive selection",
+                    "Stabilising selection",
+                    "Directional selection for larger beaks",
+                    "Directional selection for smaller beaks"
+                ],
+                "answer": 0,
+                "explanation": "Disruptive selection favours both extremes over intermediate forms. Here, small and large beaks each have a possible advantage that intermediate beaks lack."
+            },
+            {
+                "prompt": "A bat’s wing and a whale’s flipper share an underlying forelimb bone pattern but serve different functions. What does this similarity most strongly support?",
+                "options": [
+                    "Both structures evolved independently to serve the same function.",
+                    "The species share no common ancestry.",
+                    "All differences between the structures are caused by differences in use during life.",
+                    "The structures are homologous and reflect common ancestry."
+                ],
+                "answer": 3,
+                "explanation": "Homologous structures share a basic anatomical pattern because of common ancestry, even when selection has modified them for different functions."
+            },
+            {
+                "prompt": "A landslide randomly leaves only a small number of individuals from a large population. Allele frequencies among the survivors differ sharply from those in the original population. Which process best explains the difference?",
+                "options": [
+                    "Gene flow into the population",
+                    "Genetic drift through a population bottleneck",
+                    "Stabilising selection on every trait",
+                    "Mutation producing new alleles in every survivor"
+                ],
+                "answer": 1,
+                "explanation": "A sudden reduction in population size can leave a chance sample of the original alleles. This form of genetic drift is called a bottleneck effect."
+            }
+        ]
+    },
+    {
+        "title": "Human Health and Diseases",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which defence is part of innate immunity because it is present before exposure to a particular antigen?",
+                "options": [
+                    "Memory B cells formed after vaccination",
+                    "Antibodies produced during a secondary immune response",
+                    "Memory T cells generated after a specific infection",
+                    "Intact skin acting as a physical barrier"
+                ],
+                "answer": 3,
+                "explanation": "Intact skin provides a general physical barrier. Antigen-specific antibodies and memory cells are features of adaptive immunity."
+            },
+            {
+                "prompt": "Why is an adaptive immune response often faster on a later encounter with the same antigen?",
+                "options": [
+                    "Specialised memory cells respond to that antigen.",
+                    "The skin changes to recognise that antigen.",
+                    "All immune cells start producing the same antibody without recognition.",
+                    "The later response no longer depends on recognising the antigen."
+                ],
+                "answer": 0,
+                "explanation": "Memory B and T cells remain after an earlier response. Their antigen-specific recognition enables a faster response on repeat exposure."
+            },
+            {
+                "prompt": "Which example illustrates passive immunity?",
+                "options": [
+                    "Producing antibodies after a first exposure to an antigen",
+                    "Developing persistent memory cells in response to a vaccine",
+                    "Receiving antibodies that were already produced by another individual",
+                    "Activating B cells to form antibody-secreting plasma cells"
+                ],
+                "answer": 2,
+                "explanation": "Passive immunity transfers existing antibodies rather than requiring the recipient to make them. It can provide temporary protection without creating immune memory in the recipient."
+            },
+            {
+                "prompt": "Which feature distinguishes a malignant tumour from a benign tumour?",
+                "options": [
+                    "Its cells never divide.",
+                    "It can invade neighbouring tissues and spread to distant sites.",
+                    "It consists exclusively of red blood cells.",
+                    "Its growth is always fully controlled by the normal mechanisms of the tissue."
+                ],
+                "answer": 1,
+                "explanation": "Malignant cells can invade nearby tissue and can spread elsewhere in the body. Benign tumours remain localised."
+            }
+        ]
+    },
+    {
+        "title": "Microbes in Human Welfare",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Why does milk become more acidic as it changes into curd?",
+                "options": [
+                    "Milk proteins release oxygen.",
+                    "Lactic acid bacteria convert some milk sugar into lactic acid.",
+                    "Calcium ions turn into enzymes.",
+                    "The milk fat is converted into starch."
+                ],
+                "answer": 1,
+                "explanation": "Lactic acid bacteria use lactose and release lactic acid. The change in acidity also helps milk proteins form the curd."
+            },
+            {
+                "prompt": "What does a high biochemical oxygen demand (BOD) in a water sample usually indicate?",
+                "options": [
+                    "The sample contains mostly dissolved mineral salts.",
+                    "The water has no decomposers.",
+                    "Microbes need more oxygen to break down the biodegradable material in the sample.",
+                    "The sample necessarily has more dissolved oxygen than clean water."
+                ],
+                "answer": 2,
+                "explanation": "BOD measures the oxygen used by microbes as they break down biodegradable material. A high value indicates a greater demand for oxygen."
+            },
+            {
+                "prompt": "How do nitrogen-fixing bacteria in the root nodules of legumes benefit the plant?",
+                "options": [
+                    "They replace the need for photosynthesis.",
+                    "They turn minerals into sunlight.",
+                    "They stop the roots from taking up water.",
+                    "They convert atmospheric nitrogen into a form the plant can use."
+                ],
+                "answer": 3,
+                "explanation": "In the nodule partnership, bacteria fix atmospheric nitrogen into forms that support plant growth. The plant supplies the bacteria with organic compounds."
+            },
+            {
+                "prompt": "Why is it important to use antibiotics only when medically indicated?",
+                "options": [
+                    "Unnecessary use increases selection for antibiotic-resistant bacteria.",
+                    "Every antibiotic is equally effective against every type of infection.",
+                    "Antibiotics replace the immune system’s memory.",
+                    "Antibiotic resistance always disappears immediately when treatment ends."
+                ],
+                "answer": 0,
+                "explanation": "When susceptible bacteria are killed or inhibited, resistant bacteria are more likely to survive. Avoiding unnecessary use reduces this selection pressure."
+            }
+        ]
+    },
+    {
+        "title": "Biotechnology - Principles and Processes",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What does the term recombinant DNA describe?",
+                "options": [
+                    "A chain of amino acids made from an RNA message",
+                    "A chromosome made entirely of protein",
+                    "An RNA molecule with no bases",
+                    "A DNA molecule containing sequences joined from different sources"
+                ],
+                "answer": 3,
+                "explanation": "Recombinant DNA contains DNA sequences from different sources joined in one molecule. The term refers to the DNA molecule itself."
+            },
+            {
+                "prompt": "A report shows that a particular gene is present in a sample. What conclusion is justified by that observation alone?",
+                "options": [
+                    "The sample contains that DNA sequence.",
+                    "The corresponding protein is present in a measured amount.",
+                    "Every gene in the sample is expressed.",
+                    "The protein has already changed a visible trait."
+                ],
+                "answer": 0,
+                "explanation": "Finding a gene shows that its DNA is present. A separate observation is needed to conclude that the gene is expressed or that its product is present."
+            },
+            {
+                "prompt": "A DNA change is made deliberately to study a trait. Which term best describes that intentional change?",
+                "options": [
+                    "Natural selection",
+                    "Ecological succession",
+                    "Genetic engineering",
+                    "Independent assortment"
+                ],
+                "answer": 2,
+                "explanation": "Genetic engineering means deliberately altering genetic material. Natural selection and independent assortment describe different biological processes."
+            },
+            {
+                "prompt": "Which statement correctly distinguishes a gene from the protein it may encode?",
+                "options": [
+                    "Both are made of the same sequence of amino acids.",
+                    "A gene is a DNA sequence, while a protein is a chain of amino acids.",
+                    "The protein is part of the original DNA strand.",
+                    "Proteins carry the same nucleotide sequence as genes."
+                ],
+                "answer": 1,
+                "explanation": "DNA stores information in the order of nucleotides. Proteins have a different chemical structure and are made of amino acids."
+            }
+        ]
+    },
+    {
+        "title": "Biotechnology and its Applications",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which product is an example of biotechnology used in human health?",
+                "options": [
+                    "A glass measuring cylinder",
+                    "A cotton bandage",
+                    "Recombinant human insulin",
+                    "Sterile saline made by dissolving salt in water"
+                ],
+                "answer": 2,
+                "explanation": "Recombinant human insulin is a biotechnology product used to manage blood glucose in people who need insulin."
+            },
+            {
+                "prompt": "What is the purpose of assessing a proposed biotechnology product for biosafety?",
+                "options": [
+                    "To determine its brand name",
+                    "To guarantee that every laboratory study predicts every real-world outcome",
+                    "To set a selling price before examining the evidence",
+                    "To evaluate possible effects on health and the environment"
+                ],
+                "answer": 3,
+                "explanation": "Biosafety assessment considers evidence about potential harms to health and the environment, along with the conditions under which the product would be used."
+            },
+            {
+                "prompt": "A company claims an exclusive commercial right over a traditional use of a plant without permission or benefit sharing with the community that holds the knowledge. What issue does this illustrate?",
+                "options": [
+                    "Biopiracy",
+                    "Ecological succession",
+                    "Adaptive radiation",
+                    "In situ conservation"
+                ],
+                "answer": 0,
+                "explanation": "Biopiracy involves using biological resources or associated traditional knowledge without appropriate authorization or fair sharing of benefits."
+            },
+            {
+                "prompt": "Which property of stem cells makes them valuable in studies of tissue development?",
+                "options": [
+                    "They perform exactly the same function in every tissue.",
+                    "They can self-renew and give rise to specialized cell types.",
+                    "They never divide.",
+                    "They contain proteins but no genetic material."
+                ],
+                "answer": 1,
+                "explanation": "Stem cells can make more stem cells through self-renewal. Depending on the kind of stem cell, they can also develop into one or more specialized cell types."
+            }
+        ]
+    },
+    {
+        "title": "Organisms and Populations",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A lichen partner supplies sugars through photosynthesis while the fungus provides shelter and helps retain moisture. Which interaction is illustrated?",
+                "options": [
+                    "Mutualism",
+                    "Predation",
+                    "Competition",
+                    "Parasitism"
+                ],
+                "answer": 0,
+                "explanation": "Both partners benefit in this example. One supplies products of photosynthesis, while the fungus provides protection and access to moisture."
+            },
+            {
+                "prompt": "In the logistic growth model, what happens to net population growth as the population approaches its carrying capacity?",
+                "options": [
+                    "It accelerates without limit.",
+                    "It slows toward zero.",
+                    "It stays at its highest rate.",
+                    "It becomes unrelated to resources."
+                ],
+                "answer": 1,
+                "explanation": "Carrying capacity is the population size the environment can sustain under the model. Resource limitations reduce net growth as the population approaches that size."
+            },
+            {
+                "prompt": "A population starts with 200 individuals. Over one year, 30 are born, 18 die, 5 immigrate and 9 emigrate. What is the population at the end of the year?",
+                "options": [
+                    "204",
+                    "212",
+                    "226",
+                    "208"
+                ],
+                "answer": 3,
+                "explanation": "Add births and immigration, then subtract deaths and emigration. The final population is 200 + 30 + 5 − 18 − 9 = 208."
+            },
+            {
+                "prompt": "Which age distribution is most consistent with a population that is expanding, assuming similar survival and fertility rates across the examples?",
+                "options": [
+                    "A larger share of individuals past reproductive age than before it",
+                    "Only individuals past reproductive age",
+                    "A larger share of individuals before reproductive age than in either older group",
+                    "No individuals below reproductive age"
+                ],
+                "answer": 2,
+                "explanation": "A broad base in the age pyramid means many individuals are approaching reproductive age. That distribution is typical of an expanding population under similar demographic conditions."
+            }
+        ]
+    },
+    {
+        "title": "Ecosystem",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "In an ecosystem, gross primary productivity is 1,000 kJ m⁻² yr⁻¹ and producers use 400 kJ m⁻² yr⁻¹ in respiration. What is net primary productivity?",
+                "options": [
+                    "400 kJ m⁻² yr⁻¹",
+                    "600 kJ m⁻² yr⁻¹",
+                    "1,000 kJ m⁻² yr⁻¹",
+                    "1,400 kJ m⁻² yr⁻¹"
+                ],
+                "answer": 1,
+                "explanation": "Net primary productivity is gross primary productivity minus the energy producers use in respiration. Here it is 1,000 − 400 = 600 kJ m⁻² yr⁻¹."
+            },
+            {
+                "prompt": "Why is an ecological pyramid of energy always upright?",
+                "options": [
+                    "Species richness rises at each higher trophic level.",
+                    "Individual organisms must be smaller at higher trophic levels.",
+                    "All energy in the ecosystem is recycled back to producers.",
+                    "Only a fraction of the energy at one trophic level reaches the next."
+                ],
+                "answer": 3,
+                "explanation": "Organisms use much of their acquired energy for metabolism and lose some as heat or waste. Less energy is transferred to each successive trophic level."
+            },
+            {
+                "prompt": "Which process returns mineral nutrients to inorganic forms as dead organic matter breaks down?",
+                "options": [
+                    "Condensation",
+                    "Predation",
+                    "Mineralization",
+                    "Transpiration"
+                ],
+                "answer": 2,
+                "explanation": "Mineralization is the release of inorganic nutrients from organic matter during decomposition. Plants can take up some of those nutrients again."
+            },
+            {
+                "prompt": "In a lake, the standing biomass of phytoplankton is lower than that of the zooplankton they support. Which explanation is consistent with this observation?",
+                "options": [
+                    "Phytoplankton turn over rapidly and replace the biomass that is eaten.",
+                    "Zooplankton are the main producers in the food chain.",
+                    "More energy passes to zooplankton than phytoplankton capture.",
+                    "The standing biomass must stay constant all year."
+                ],
+                "answer": 0,
+                "explanation": "Standing biomass measures how much living material is present at one time. Rapid phytoplankton growth can support a larger standing biomass of consumers while energy still decreases up the food chain."
+            }
+        ]
+    },
+    {
+        "title": "Biodiversity and its Conservation",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which action is an example of in situ conservation?",
+                "options": [
+                    "Protecting a threatened orchid in its natural forest habitat",
+                    "Saving the orchid’s seeds in a seed bank",
+                    "Maintaining the orchid in a botanical garden outside its native range",
+                    "Storing some of the orchid’s tissue in a laboratory freezer"
+                ],
+                "answer": 0,
+                "explanation": "In situ conservation protects organisms where they naturally occur. Seed banks, botanical gardens and laboratory collections conserve material outside the natural habitat."
+            },
+            {
+                "prompt": "What two characteristics are used to identify a biodiversity hotspot?",
+                "options": [
+                    "A low number of native species and little habitat loss",
+                    "A large human population and an entirely intact habitat",
+                    "Many endemic species and substantial loss of original habitat",
+                    "A high latitude and few native plants"
+                ],
+                "answer": 2,
+                "explanation": "A biodiversity hotspot has unusually high endemism and has lost much of its original habitat. Endemic species are native to a particular geographic area."
+            },
+            {
+                "prompt": "A once-continuous forest is divided into small patches by roads and construction. Why can this increase the risk of local extinction?",
+                "options": [
+                    "It creates more continuous forest for interior species.",
+                    "It can isolate small populations and limit movement between patches.",
+                    "It increases gene flow in all species across the region.",
+                    "It guarantees that each patch will develop into a new habitat for the same species."
+                ],
+                "answer": 1,
+                "explanation": "Habitat fragmentation can isolate populations. If individuals struggle to move between patches, small populations may be less likely to recover after a decline."
+            },
+            {
+                "prompt": "What type of ecosystem does the Ramsar Convention focus on conserving and using wisely?",
+                "options": [
+                    "Only dry deserts",
+                    "Only grasslands above the tree line",
+                    "Only urban forests",
+                    "Wetlands"
+                ],
+                "answer": 3,
+                "explanation": "The Ramsar Convention focuses on wetlands and their wise use. Designated Ramsar sites are wetlands of international importance."
+            }
+        ]
+    }
+]

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\FreeResource;
 use App\Support\BundledChapters;
 use App\Support\NoteCatalog;
+use App\Support\PracticeCatalog;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
 use Illuminate\Support\Facades\Storage;
@@ -43,8 +44,9 @@ class ResourceController extends Controller
         [$prescribed, $supplementary] = $subjects->get($subject, collect())->partition(
             fn (FreeResource $note): bool => ($catalog[$note->getKey()]['curriculum_label'] ?? null) === 'CBSE chapter',
         );
+        $practiceSubject = $classLevel === '12' ? array_search($subject, PracticeCatalog::SUBJECTS, true) : false;
 
-        return view('public.resources.index', compact('subjects', 'classLevel', 'subject', 'syllabus', 'prescribed', 'supplementary'));
+        return view('public.resources.index', compact('subjects', 'classLevel', 'subject', 'syllabus', 'prescribed', 'supplementary', 'practiceSubject'));
     }
 
     public function show(FreeResource $freeResource): View
