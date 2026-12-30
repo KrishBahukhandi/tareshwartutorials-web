@@ -2325,5 +2325,145 @@
         "slug": "biomolecules-class-12",
         "description": "Class 12 Biomolecules notes on carbohydrates, proteins, enzymes, vitamins, nucleic acids and hormones, with model answers.",
         "curriculum_label": "CBSE chapter"
+    },
+    "252": {
+        "title": "Electric Charges and Fields",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 1",
+        "file_path": "notes/electric-charges-and-fields-class-12.pdf",
+        "slug": "electric-charges-and-fields-class-12",
+        "description": "Electric Charges and Fields notes on Coulomb’s law, superposition, dipoles and Gauss’s law, with solved Class 12 Physics questions.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "253": {
+        "title": "Electrostatic Potential and Capacitance",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 2",
+        "file_path": "notes/electrostatic-potential-and-capacitance-class-12.pdf",
+        "slug": "electrostatic-potential-and-capacitance-class-12",
+        "description": "Electrostatic Potential and Capacitance notes with potential energy, equipotentials, dielectrics, capacitor combinations and solved numericals.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "254": {
+        "title": "Current Electricity",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 3",
+        "file_path": "notes/current-electricity-class-12.pdf",
+        "slug": "current-electricity-class-12",
+        "description": "Current Electricity notes with drift velocity, resistivity, cell combinations, Kirchhoff’s rules, Wheatstone bridges and solved circuits.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "255": {
+        "title": "Moving Charges and Magnetism",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 4",
+        "file_path": "notes/moving-charges-and-magnetism-class-12.pdf",
+        "slug": "moving-charges-and-magnetism-class-12",
+        "description": "Moving Charges and Magnetism notes on fields of wires and loops, magnetic force, torque, galvanometer conversion and solved examples.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "256": {
+        "title": "Magnetism and Matter",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 5",
+        "file_path": "notes/magnetism-and-matter-class-12.pdf",
+        "slug": "magnetism-and-matter-class-12",
+        "description": "Study bar magnets and field lines, the field and torque of a magnetic dipole, dia-, para- and ferromagnetic materials, magnetisation and the effect of temperature.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "257": {
+        "title": "Electromagnetic Induction",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 6",
+        "file_path": "notes/electromagnetic-induction-class-12.pdf",
+        "slug": "electromagnetic-induction-class-12",
+        "description": "Use magnetic flux, Faraday’s and Lenz’s laws, motional emf, self-inductance and mutual inductance to explain and calculate electromagnetic induction.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "258": {
+        "title": "Alternating Current",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 7",
+        "file_path": "notes/alternating-current-class-12.pdf",
+        "slug": "alternating-current-class-12",
+        "description": "Calculate peak and rms quantities, analyse series LCR phasors and power, and explain resonance, AC generators and transformers.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "259": {
+        "title": "Electromagnetic Waves",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 8",
+        "file_path": "notes/electromagnetic-waves-class-12.pdf",
+        "slug": "electromagnetic-waves-class-12",
+        "description": "Explain displacement current and the transverse nature of electromagnetic waves, and compare the seven spectrum regions and their uses.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "260": {
+        "title": "Ray Optics and Optical Instruments",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 9",
+        "file_path": "notes/ray-optics-and-optical-instruments-class-12.pdf",
+        "slug": "ray-optics-and-optical-instruments-class-12",
+        "description": "Apply reflection and refraction, mirror and lens equations, total internal reflection, prisms and the magnifying powers of microscopes and astronomical telescopes.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "261": {
+        "title": "Wave Optics",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 10",
+        "file_path": "notes/wave-optics-class-12.pdf",
+        "slug": "wave-optics-class-12",
+        "description": "Understand wavefronts, Huygens’ principle, Young’s double-slit fringes and single-slit diffraction with solved Class 12 Physics problems.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "262": {
+        "title": "Dual Nature of Radiation and Matter",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 11",
+        "file_path": "notes/dual-nature-of-radiation-and-matter-class-12.pdf",
+        "slug": "dual-nature-of-radiation-and-matter-class-12",
+        "description": "Study the photoelectric effect, Einstein’s equation, stopping-potential graphs and de Broglie matter waves with solved Class 12 Physics examples.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "263": {
+        "title": "Atoms",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 12",
+        "file_path": "notes/atoms-class-12.pdf",
+        "slug": "atoms-class-12",
+        "description": "Revise Rutherford’s scattering evidence, Bohr’s hydrogen model, orbital radius, speed, energy and hydrogen’s spectral lines with worked examples.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "264": {
+        "title": "Nuclei",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 13",
+        "file_path": "notes/nuclei-class-12.pdf",
+        "slug": "nuclei-class-12",
+        "description": "Study nuclear size and forces, mass defect, and binding energy. Use the binding-energy curve to explain why fission and fusion can release energy.",
+        "curriculum_label": "CBSE chapter"
+    },
+    "265": {
+        "title": "Semiconductor Electronics: Materials, Devices and Simple Circuits",
+        "class_level": "12",
+        "subject": "Physics",
+        "chapter": "Chapter 14",
+        "file_path": "notes/semiconductor-electronics-materials-devices-and-simple-circuits-class-12.pdf",
+        "slug": "semiconductor-electronics-materials-devices-and-simple-circuits-class-12",
+        "description": "Learn energy bands, intrinsic and doped semiconductors, p–n junction bias and diode I–V curves, then use them to explain half-wave and full-wave rectification.",
+        "curriculum_label": "CBSE chapter"
     }
 }

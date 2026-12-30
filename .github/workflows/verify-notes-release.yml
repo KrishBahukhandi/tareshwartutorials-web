@@ -51,10 +51,18 @@ jobs:
               sitemap = ElementTree.fromstring(response.read())
           urls = {element.text for element in sitemap.findall(".//{*}loc")}
           catalog = json.loads(Path("resources/revision/catalog.json").read_text())
-          assert set(map(str, range(6, 242))) <= set(catalog)
+          assert set(map(str, range(6, 266))) <= set(catalog)
           missing = {f"{origin}/notes/{note}" for note in catalog} - urls
           assert not missing, {"missing": len(missing), "first_sitemap_urls": sorted(urls)[:4]}
-          for note, slug in [(58, "consumer-rights"), (212, "rebels-and-the-raj"), (242, "solutions-class-12"), (251, "biomolecules-class-12")]:
+          samples = [
+              (58, "consumer-rights"),
+              (212, "rebels-and-the-raj"),
+              (242, "solutions-class-12"),
+              (251, "biomolecules-class-12"),
+              (252, "electric-charges-and-fields-class-12"),
+              (265, "semiconductor-electronics-materials-devices-and-simple-circuits-class-12"),
+          ]
+          for note, slug in samples:
               with urlopen(f"{origin}/notes/{note}", timeout=10) as response:
                   assert b"In this chapter" in response.read()
               pdf = Path(f"resources/revision/{slug}.pdf").read_bytes()
