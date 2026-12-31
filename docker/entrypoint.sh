@@ -32,6 +32,12 @@ php artisan db:seed --class=ChapterNotesSeeder --force --no-interaction
 php artisan route:cache --no-interaction
 php artisan view:cache --no-interaction
 
+if [ -n "${SUPABASE_DB_URL:-}" ]; then
+    if ! timeout --kill-after=2s 10s php artisan practice:check-database --no-interaction; then
+        printf '%s\n' 'Supabase progress database check did not succeed. Starting the site with bundled notes.'
+    fi
+fi
+
 if [ "${NOTES_RUNTIME:-bundled}" != "bundled" ]; then
     php artisan storage:link --no-interaction
 fi
