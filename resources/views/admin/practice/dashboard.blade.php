@@ -1,29 +1,8 @@
-<!doctype html>
-<html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="noindex,nofollow">
-    <title>Class 12 Biology · Practice admin</title>
-    @vite('resources/css/app.css')
-</head>
-<body class="bg-slate-50!">
-    <header class="border-b border-slate-200 bg-white">
-        <div class="wrap flex min-h-18 items-center justify-between gap-3 py-3">
-            <div class="flex items-center gap-3 font-bold tracking-tight">
-                <span aria-hidden="true" class="brand-mark"><i></i><i></i></span>
-                <span><span class="hidden sm:inline">Tareshwar Tutorials <span class="mx-2 font-normal text-slate-300">/</span></span> Practice admin</span>
-            </div>
-            <div class="flex items-center gap-5 text-sm">
-                <span class="hidden text-slate-600 md:inline">{{ $email }}</span>
-                <form method="POST" action="{{ route('practice-admin.logout', absolute: false) }}">
-                    @csrf
-                    <button class="rounded-lg border border-slate-200 px-3 py-2 font-semibold hover:bg-slate-100">Sign out</button>
-                </form>
-            </div>
-        </div>
-    </header>
-    <main class="wrap py-6 sm:py-10">
+@extends('admin.practice.layout')
+
+@section('title', 'Class 12 Biology')
+
+@section('content')
         <section class="relative isolate overflow-hidden rounded-3xl bg-[#241e4e] px-6 py-7 text-white sm:px-10 sm:py-9">
             <svg viewBox="0 0 340 290" aria-hidden="true" class="absolute -top-5 -right-4 -z-10 hidden h-80 -rotate-12 lg:block">
                 @for($i = 0; $i <= 32; $i++)
@@ -98,6 +77,4 @@
             </div>
             <p class="mt-4 text-sm text-slate-500">Chapter list from Supabase · Read-only view of current student assignments. Full tests reuse chapter questions.</p>
         </section>
-    </main>
-</body>
-</html>
+@endsection

@@ -19,6 +19,7 @@ class PracticeDashboardController extends Controller
             ->join('subjects', 'subjects.id', '=', 'chapters.subject_id')
             ->join('classes', 'classes.id', '=', 'subjects.class_id')
             ->where('classes.slug', 'class-12')->where('subjects.slug', 'biology')
+            ->whereIn('chapters.slug', PracticeCatalog::biologyChapterSlugs())
             ->orderBy('chapters.number')->get(['chapters.number', 'chapters.slug', 'chapters.title']);
         $assignments = collect(PracticeCatalog::assignments('biology'))->whereNotNull('difficulty');
         $sets = $assignments->where('mode', 'chapter');

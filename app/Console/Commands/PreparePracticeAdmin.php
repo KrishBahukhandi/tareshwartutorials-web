@@ -2,6 +2,7 @@
 
 namespace App\Console\Commands;
 
+use App\Support\PracticeCatalog;
 use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
@@ -52,7 +53,8 @@ class PreparePracticeAdmin extends Command
                 $this->provisionOwner($db);
                 $chapterCount = $db->table('chapters')->join('subjects', 'subjects.id', '=', 'chapters.subject_id')
                     ->join('classes', 'classes.id', '=', 'subjects.class_id')
-                    ->where('classes.slug', 'class-12')->where('subjects.slug', 'biology')->count();
+                    ->where('classes.slug', 'class-12')->where('subjects.slug', 'biology')
+                    ->whereIn('chapters.slug', PracticeCatalog::biologyChapterSlugs())->count();
                 if ($chapterCount !== 13) {
                     throw new RuntimeException;
                 }

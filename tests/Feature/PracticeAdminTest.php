@@ -126,3 +126,105 @@ test('practice setup refuses other projects or schema overrides before making ch
     'postgresql://db.fpuzbcehtoljadawepxv.supabase.co/postgres?search_path=public',
     'postgresql://db.fpuzbcehtoljadawepxv.supabase.co/postgres?sslmode=disable',
 ]);
+
+test('an admin manages classes, subjects and chapters through the private catalog', function () {
+    $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
+    $headers = ['Cf-Access-Jwt-Assertion' => practiceAdminToken()];
+    $root = $this->origin.'/catalog';
+
+    $this->get($root, $headers)->assertOk()->assertSee('Add a class')->assertSee('No classes yet');
+    $this->post($root, ['label' => 'Class 11'], $headers)->assertRedirect($root);
+    $class = $this->practiceDb->table('classes')->sole();
+    $this->patch($root.'/'.$class->id, ['label' => 'Grade 11'], $headers)->assertRedirect($root);
+    $this->assertDatabaseHas('classes', ['id' => $class->id, 'name' => 'Grade 11', 'slug' => 'class-11'], 'supabase_progress');
+
+    $subjects = $root.'/classes/'.$class->id.'/subjects';
+    $this->get($root, $headers)->assertOk()->assertSee('Grade 11')->assertSee('/catalog/classes/'.$class->id.'/subjects', false)->assertSee('Changes saved.', false);
+    $this->get($subjects, $headers)->assertOk()->assertSee('Add a subject')->assertSee('Grade 11');
+    $this->post($subjects, ['label' => 'हिन्दी'], $headers)->assertRedirect($subjects);
+    $this->get($subjects, $headers)->assertOk()->assertSee('हिन्दी');
+    $this->post($subjects, ['label' => 'Chemistry'], $headers)->assertRedirect($subjects);
+    $subject = $this->practiceDb->table('subjects')->where('slug', 'chemistry')->sole();
+    $this->patch($subjects.'/'.$subject->id, ['label' => 'Applied Chemistry'], $headers)->assertRedirect($subjects);
+
+    $chapters = $subjects.'/'.$subject->id.'/chapters';
+    $this->get($chapters, $headers)->assertOk()->assertSee('Add a chapter')->assertSee('Applied Chemistry');
+    $this->post($chapters, ['number' => 3, 'label' => 'Atomic Structure'], $headers)->assertRedirect($chapters);
+    $this->post($chapters, ['number' => 1, 'label' => 'Basic Concepts'], $headers)->assertRedirect($chapters);
+    $chapter = $this->practiceDb->table('chapters')->where('number', 3)->first();
+    $this->get($chapters, $headers)->assertOk()->assertSeeInOrder(['Basic Concepts', 'Atomic Structure']);
+    $this->get($chapters.'?edit='.$chapter->id, $headers)->assertOk()->assertSee('Save changes');
+    $this->patch($chapters.'/'.$chapter->id, ['number' => 2, 'label' => 'Structure of Atom'], $headers)->assertRedirect($chapters);
+    $this->assertDatabaseHas('chapters', ['number' => 2, 'title' => 'Structure of Atom', 'slug' => 'atomic-structure', 'subject_id' => $subject->id], 'supabase_progress');
+
+    $this->get($chapters.'?remove='.$chapter->id, $headers)->assertOk()->assertSee('Remove Structure of Atom?');
+    $this->delete($chapters.'/'.$chapter->id, [], $headers)->assertRedirect($chapters);
+    $this->assertDatabaseMissing('chapters', ['id' => $chapter->id], 'supabase_progress');
+    $this->assertDatabaseHas('activity_logs', ['action' => 'catalog.chapters.deleted:'.$chapter->id], 'supabase_progress');
+});
+
+test('catalog mutations require admin access and cannot target a different parent', function () {
+    $this->seed(PracticeBiologySeeder::class);
+    $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
+    $headers = ['Cf-Access-Jwt-Assertion' => practiceAdminToken()];
+    $root = $this->origin.'/catalog';
+    $biology = $this->practiceDb->table('subjects')->sole();
+    $chapter = $this->practiceDb->table('chapters')->where('number', 1)->first();
+    $otherClass = $this->practiceDb->table('classes')->insertGetId(['slug' => 'class-11', 'name' => 'Class 11']);
+    $otherSubject = $this->practiceDb->table('subjects')->insertGetId(['class_id' => $biology->class_id, 'slug' => 'physics', 'name' => 'Physics']);
+    $otherChapters = $root.'/classes/'.$biology->class_id.'/subjects/'.$otherSubject.'/chapters';
+
+    $this->get($root)->assertNotFound();
+    $this->post($root, ['label' => 'Unapproved'], [])->assertNotFound();
+    $this->get('https://app.tareshwartutorials.com/catalog', $headers)->assertNotFound();
+    $this->get($otherChapters.'?edit='.$chapter->id, $headers)->assertNotFound();
+    $this->patch($otherChapters.'/'.$chapter->id, ['label' => 'Wrong subject', 'number' => 1], $headers)->assertNotFound();
+    $this->delete($root.'/classes/'.$otherClass.'/subjects/'.$biology->id, [], $headers)->assertNotFound();
+    $this->practiceDb->table('admins')->update(['active' => false]);
+    $this->delete($root.'/'.$otherClass, [], $headers)->assertNotFound();
+});
+
+test('catalog rejects duplicate and invalid values and protects bundled Biology entries', function () {
+    $this->seed(PracticeBiologySeeder::class);
+    $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
+    $headers = ['Cf-Access-Jwt-Assertion' => practiceAdminToken()];
+    $root = $this->origin.'/catalog';
+    $biology = $this->practiceDb->table('subjects')->sole();
+    $chapter = $this->practiceDb->table('chapters')->where('number', 1)->first();
+    $subjects = $root.'/classes/'.$biology->class_id.'/subjects';
+    $chapters = $subjects.'/'.$biology->id.'/chapters';
+
+    $this->from($root)->post($root, ['label' => 'class 12'], $headers)->assertSessionHasErrors('label');
+    $this->from($subjects)->post($subjects, ['label' => 'Biology'], $headers)->assertSessionHasErrors('label');
+    $this->from($chapters)->post($chapters, ['number' => 1, 'label' => 'Duplicate number'], $headers)->assertSessionHasErrors('number');
+    $this->from($chapters)->post($chapters, ['number' => 0, 'label' => 'Invalid number'], $headers)->assertSessionHasErrors('number');
+    $this->from($chapters)->patch($chapters.'/'.$chapter->id, ['number' => 15, 'label' => $chapter->title], $headers)->assertSessionHasErrors('number');
+    $this->from($chapters)->delete($chapters.'/'.$chapter->id, [], $headers)->assertSessionHasErrors('remove');
+    $this->from($subjects)->delete($subjects.'/'.$biology->id, [], $headers)->assertSessionHasErrors('remove');
+
+    $this->post($chapters, ['number' => 14, 'label' => 'Extra Revision'], $headers)->assertRedirect($chapters);
+    $this->seed(PracticeBiologySeeder::class);
+    expect($this->practiceDb->table('chapters')->count())->toBe(14);
+    $this->get($chapters, $headers)->assertOk()->assertSee('Extra Revision');
+    $this->get($this->origin, $headers)->assertOk()->assertSee('39')->assertDontSee('Extra Revision');
+});
+
+test('deletion leaves nonempty classes subjects and chapters intact', function () {
+    $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
+    $headers = ['Cf-Access-Jwt-Assertion' => practiceAdminToken()];
+    $root = $this->origin.'/catalog';
+    $class = $this->practiceDb->table('classes')->insertGetId(['name' => 'Class 10', 'slug' => 'class-10']);
+    $subject = $this->practiceDb->table('subjects')->insertGetId(['class_id' => $class, 'name' => 'Science', 'slug' => 'science']);
+    $chapter = $this->practiceDb->table('chapters')->insertGetId(['subject_id' => $subject, 'title' => 'Light', 'number' => 1, 'slug' => 'light']);
+    $this->practiceDb->table('assignments')->insert(['subject_id' => $subject, 'chapter_id' => $chapter, 'title' => 'Light test', 'slug' => 'light-test', 'difficulty' => 'easy']);
+    $subjects = $root.'/classes/'.$class.'/subjects';
+    $chapters = $subjects.'/'.$subject.'/chapters';
+
+    $this->get($root.'?remove='.$class, $headers)->assertOk()->assertSee('Remove its linked subjects first.');
+    $this->from($root)->delete($root.'/'.$class, [], $headers)->assertSessionHasErrors('remove');
+    $this->from($subjects)->delete($subjects.'/'.$subject, [], $headers)->assertSessionHasErrors('remove');
+    $this->from($chapters)->delete($chapters.'/'.$chapter, [], $headers)->assertSessionHasErrors('remove');
+    expect($this->practiceDb->table('chapters')->count())->toBe(1)
+        ->and($this->practiceDb->table('subjects')->count())->toBe(1)
+        ->and($this->practiceDb->table('classes')->count())->toBe(1);
+});

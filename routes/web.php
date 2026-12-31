@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\PracticeCatalogController;
 use App\Http\Controllers\Admin\PracticeDashboardController;
 use App\Http\Controllers\Admin\ResourceController as AdminResourceController;
 use App\Http\Controllers\Auth\ForgotPasswordController;
@@ -19,9 +20,24 @@ use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 Route::domain(config('practice.admin_host'))->name('practice-admin.')
     ->middleware(['throttle:60,1', RequirePracticeAdmin::class])
-    ->controller(PracticeDashboardController::class)->group(function () {
-        Route::get('/', 'index')->name('dashboard');
-        Route::post('/sign-out', 'logout')->name('logout');
+    ->group(function () {
+        Route::get('/', [PracticeDashboardController::class, 'index'])->name('dashboard');
+        Route::post('/sign-out', [PracticeDashboardController::class, 'logout'])->name('logout');
+
+        $catalogPaths = [
+            'classes' => '/catalog',
+            'subjects' => '/catalog/classes/{classId}/subjects',
+            'chapters' => '/catalog/classes/{classId}/subjects/{subjectId}/chapters',
+        ];
+        foreach ($catalogPaths as $level => $path) {
+            Route::whereNumber(['classId', 'subjectId', 'entry'])->controller(PracticeCatalogController::class)->group(function () use ($level, $path) {
+                Route::get($path, 'index')->defaults('catalogLevel', $level)->name("catalog.{$level}");
+                Route::post($path, 'save')->defaults('catalogLevel', $level)->name("catalog.{$level}.store");
+                Route::patch($path.'/{entry}', 'save')->defaults('catalogLevel', $level)->name("catalog.{$level}.update");
+                Route::delete($path.'/{entry}', 'destroy')->defaults('catalogLevel', $level)->name("catalog.{$level}.destroy");
+            });
+        }
+
         Route::any('/{path}', fn () => abort(404))->where('path', '.*');
     });
 

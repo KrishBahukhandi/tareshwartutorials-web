@@ -37,6 +37,12 @@ class PracticeCatalog
 
     private const BIOLOGY_FULL_QUESTIONS_PER_CHAPTER = 3;
 
+    /** @return list<string> */
+    public static function biologyChapterSlugs(): array
+    {
+        return array_keys(array_filter(self::assignments('biology'), fn (array $assignment): bool => $assignment['mode'] === 'chapter' && ! isset($assignment['difficulty'])));
+    }
+
     /**
      * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string, passage?: string, chapter?: array{slug: string, title: string}}>, topics?: string|null, difficulty?: 'easy'|'medium'|'hard', chapter_slug?: string, chapter_count?: int, next_assignment?: string|null}>
      */
