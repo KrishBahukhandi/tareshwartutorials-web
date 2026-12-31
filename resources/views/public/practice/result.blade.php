@@ -31,12 +31,28 @@
             @isset($attempt['assignment'])
                 <a class="button @if(isset($attempt['test']['next_assignment'])) secondary @endif" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
             @endisset
-            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject']]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
+            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject'], 'mode' => isset($attempt['test']['chapter_count']) ? 'full' : null]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
         </div>
         @if(isset($attempt['test']['difficulty'], $attempt['test']['note_id']))
             <a class="text-link mt-4" href="{{ route('notes.show', $attempt['test']['note_id']) }}">Review the study notes <x-icon name="arrow"/></a>
         @endif
     </section>
+
+    @if(isset($attempt['chapterScores']))
+        <details class="mb-8 max-w-[900px] rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-5">
+            <summary class="cursor-pointer font-semibold">Score by chapter</summary>
+            <ul class="mt-3 divide-y divide-(--line)">
+                @foreach($attempt['chapterScores'] as $slug => $chapterScore)
+                    <li class="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3 py-2">
+                        <a class="text-link min-w-0 text-sm" href="{{ route('practice.tests.show', [$attempt['subject'], $slug.'-'.$attempt['test']['difficulty']]) }}">
+                            <span class="sr-only">Practise </span>{{ $chapterScore['title'] }}
+                        </a>
+                        <span class="font-semibold">{{ $chapterScore['score'] }} of {{ $chapterScore['total'] }}</span>
+                    </li>
+                @endforeach
+            </ul>
+        </details>
+    @endif
 
     <section class="mb-14 max-w-[900px]" aria-labelledby="answer-review" data-practice-result>
         <h2 class="mb-4" id="answer-review">Answer review</h2>

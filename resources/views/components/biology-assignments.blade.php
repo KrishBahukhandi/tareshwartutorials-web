@@ -8,7 +8,10 @@
 <section class="home-section max-w-[1040px]" aria-labelledby="biology-assignments">
     <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
         <h2 id="biology-assignments">Biology chapter assignments</h2>
-        <a class="text-link text-sm" href="{{ route('notes.index', ['class' => 12, 'subject' => 'Biology']) }}">Browse Biology notes <x-icon name="arrow"/></a>
+        <div class="flex flex-wrap gap-x-4 gap-y-1">
+            <a class="text-link text-sm" href="{{ route('practice.index', ['class' => 12, 'subject' => 'biology', 'mode' => 'full']) }}">Full-syllabus tests <x-icon name="arrow"/></a>
+            <a class="text-link text-sm" href="{{ route('notes.index', ['class' => 12, 'subject' => 'Biology']) }}">Browse Biology notes <x-icon name="arrow"/></a>
+        </div>
     </div>
     <p class="muted mt-1 text-sm">Six questions in each free assignment.</p>
     <dl class="mt-4 grid gap-3 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:grid-cols-3 sm:p-5">

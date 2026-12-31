@@ -99,13 +99,22 @@ jobs:
           assert practice in urls
           full_tests = [
               ("history", 24), ("physics", 28), ("chemistry", 20),
-              ("mathematics", 26), ("biology", 26), ("business-studies", 24), ("economics", 28),
+              ("mathematics", 26), ("biology", 39), ("business-studies", 24), ("economics", 28),
               ("political-science", 30), ("geography", 34),
               ("english", 50), ("hindi", 60),
           ]
           for subject, count in full_tests:
               with urlopen(f"{practice}?class=12&subject={subject}&mode=full", timeout=10) as response:
                   assert f"{count} questions".encode() in response.read(), subject
+          with urlopen(f"{practice}?class=12&subject=biology&mode=full", timeout=10) as response:
+              biology_full = response.read()
+          for level in ("easy", "medium", "hard"):
+              url = f"{practice}/tests/biology/full-syllabus-{level}"
+              assert url.encode() in biology_full, level
+              with urlopen(url, timeout=10) as response:
+                  content = response.read()
+                  assert f"{level.title()} · Full syllabus".encode() in content and b"Covers all 13 theory chapters" in content
+                  assert b"Result email" not in content
           with urlopen(practice, timeout=10) as response:
               biology = response.read()
           assert b"Class 12 Biology practice" in biology

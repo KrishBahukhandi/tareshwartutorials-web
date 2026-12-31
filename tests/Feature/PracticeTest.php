@@ -25,9 +25,17 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
     $this->get($base)->assertOk()->assertCookieMissing(config('session.cookie'))
         ->assertSee('Chapter-wise')->assertSee($subject === 'biology' ? 'Six questions in each free assignment' : '4 questions')
         ->assertDontSee('Full-syllabus practice test');
-    $this->get($base.'&mode=full')->assertOk()->assertSee('Full-syllabus practice test')
-        ->assertSee(($chapters * 2).' questions')
-        ->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]));
+    $fullList = $this->get($base.'&mode=full')->assertOk();
+    if ($subject === 'biology') {
+        $fullList->assertSee('Choose your difficulty')->assertSee('39 questions')
+            ->assertSee('13 chapters')->assertDontSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]).'"', false);
+        foreach (array_keys(PracticeCatalog::DIFFICULTIES) as $difficulty) {
+            $fullList->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS.'-'.$difficulty]));
+        }
+    } else {
+        $fullList->assertSee('Full-syllabus practice test')->assertSee(($chapters * 2).' questions')
+            ->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]));
+    }
 })->with([
     ['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13],
     ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17],
@@ -72,14 +80,15 @@ test('a free full-syllabus test grades a selection from every chapter', function
 
 test('Biology chapter practice offers three six-question assignments per prescribed chapter', function () {
     $assignments = PracticeCatalog::assignments('biology');
-    $chapterTests = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter' && ! isset($test['difficulty']));
+    $chapterAssignments = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter');
+    $chapterTests = array_filter($chapterAssignments, fn (array $test): bool => ! isset($test['difficulty']));
     $levels = array_keys(PracticeCatalog::DIFFICULTIES);
     $chooser = $this->get(route('practice.index'))->assertOk()
         ->assertSee('Class 12 Biology practice')->assertSee('Biology chapter assignments')
         ->assertSee('Genetics and Evolution')->assertSee('Ecology and Environment')
         ->assertDontSee('Environmental Issues');
 
-    expect($chapterTests)->toHaveCount(13)->and($assignments)->toHaveCount(53);
+    expect($chapterTests)->toHaveCount(13)->and($chapterAssignments)->toHaveCount(52);
     $prompts = [];
     foreach ($chapterTests as $chapterSlug => $chapter) {
         foreach ($levels as $level) {
@@ -102,6 +111,55 @@ test('Biology chapter practice offers three six-question assignments per prescri
 
     $this->get(route('practice.tests.show', ['biology', 'ecosystem-expert']))->assertNotFound();
 });
+
+test('a Biology full-syllabus difficulty covers every chapter and reports chapter scores', function (string $level, ?string $nextLevel) {
+    Mail::fake();
+    $subject = 'biology';
+    $assignment = PracticeCatalog::FULL_SYLLABUS.'-'.$level;
+    $assignments = PracticeCatalog::assignments($subject);
+    $chapters = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter' && ! isset($test['difficulty']));
+    $questions = $assignments[$assignment]['questions'];
+
+    expect($assignments[$assignment]['chapter_count'])->toBe(13)->and($questions)->toHaveCount(39);
+    foreach (array_chunk($questions, 3) as $index => $group) {
+        $slug = array_keys($chapters)[$index];
+        expect(array_column($group, 'chapter'))->toBe(array_fill(0, 3, ['slug' => $slug, 'title' => $chapters[$slug]['title']]))
+            ->and(array_column($group, 'prompt'))->toBe(array_slice(array_column($assignments[$slug.'-'.$level]['questions'], 'prompt'), 0, 3));
+    }
+
+    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
+        ->assertSee(ucfirst($level).' · Full syllabus')->assertSee('Covers all 13 theory chapters')
+        ->assertDontSee('Result email');
+    $start = $this->post(route('practice.tests.start', [$subject, $assignment]), ['delivery' => 'screen'])
+        ->assertRedirect()->assertSessionHas('practice.attempt.test.questions', $questions);
+    $attempt = session('practice.attempt.id');
+    $resultUrl = route('practice.attempt.show', $attempt);
+    $this->get($start->headers->get('Location'))->assertOk()
+        ->assertSee('39 questions')->assertSee($questions[38]['prompt'])->assertDontSee($questions[38]['explanation']);
+
+    $answers = array_column($questions, 'answer');
+    foreach ([0, 37, 38] as $index) {
+        $answers[$index] = ($answers[$index] + 1) % 4;
+    }
+    $this->post(route('practice.attempt.submit', $attempt), ['answers' => $answers])->assertRedirect($resultUrl)
+        ->assertSessionHas('practice.attempt.chapterScores', function (array $scores) {
+            expect($scores)->toHaveCount(13)
+                ->and(array_sum(array_column($scores, 'score')))->toBe(36)
+                ->and($scores['sexual-reproduction-in-flowering-plants']['score'])->toBe(2)
+                ->and($scores['biodiversity-and-its-conservation'])->toMatchArray(['score' => 1, 'total' => 3]);
+
+            return true;
+        });
+    $result = $this->get($resultUrl)->assertOk()->assertSee('36 of 39')->assertSee('Score by chapter')
+        ->assertSee($questions[38]['explanation'])->assertSee(route('practice.index', ['subject' => $subject, 'mode' => 'full']))
+        ->assertSee(route('practice.tests.show', [$subject, 'biodiversity-and-its-conservation-'.$level]));
+    if ($nextLevel) {
+        $result->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS.'-'.$nextLevel]));
+    } else {
+        $result->assertDontSee('Try Hard next')->assertDontSee('Try Medium next');
+    }
+    Mail::assertNothingSent();
+})->with([['easy', 'medium'], ['medium', 'hard'], ['hard', null]]);
 
 test('each Biology difficulty uses its own questions and offers the next level after grading', function (string $level, ?string $nextLevel) {
     Mail::fake();

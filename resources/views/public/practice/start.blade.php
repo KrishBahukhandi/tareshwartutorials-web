@@ -11,10 +11,16 @@
         <h1 lang="{{ $subject === 'hindi' && $test['mode'] === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</h1>
         <div class="metadata">
             <span>Class 12 {{ $subjectName }}</span>
-            <span>{{ isset($test['difficulty']) ? ucfirst($test['difficulty']).' assignment' : ($test['mode'] === 'full' ? 'Full syllabus' : 'Chapter-wise') }}</span>
+            @if($test['mode'] === 'full')
+                <span>{{ isset($test['difficulty']) ? ucfirst($test['difficulty']).' · ' : '' }}Full syllabus</span>
+            @else
+                <span>{{ isset($test['difficulty']) ? ucfirst($test['difficulty']).' assignment' : 'Chapter-wise' }}</span>
+            @endif
             @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
         </div>
-        @if(isset($test['difficulty']))
+        @if(isset($test['chapter_count']))
+            <p class="mt-3">Covers all {{ $test['chapter_count'] }} theory chapters. Your results include a score for each chapter.</p>
+        @elseif(isset($test['topics']))
             <p class="mt-3">{{ $test['topics'] }}</p>
         @endif
     </div>

@@ -28,9 +28,10 @@ class PracticeController extends Controller
 
         abort_unless($classLevel === '12' && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
 
+        $showDifficultyLevels = $subject === 'biology' && $mode === 'full';
         $assignments = array_filter(
             PracticeCatalog::assignments($subject),
-            fn (array $test): bool => $test['mode'] === $mode && ! isset($test['difficulty']),
+            fn (array $test): bool => $test['mode'] === $mode && isset($test['difficulty']) === $showDifficultyLevels,
         );
 
         return view('public.practice.index', [
@@ -109,8 +110,17 @@ class PracticeController extends Controller
         ]);
         $answers = array_map('intval', $validated['answers']);
         $score = 0;
+        $chapterScores = [];
         foreach ($questions as $index => $question) {
-            $score += (int) ($question['answer'] === $answers[$index]);
+            $mark = (int) ($question['answer'] === $answers[$index]);
+            $score += $mark;
+            if (isset($question['chapter'])) {
+                $chapter = $question['chapter'];
+                $slug = $chapter['slug'];
+                $chapterScores[$slug] ??= ['title' => $chapter['title'], 'score' => 0, 'total' => 0];
+                $chapterScores[$slug]['score'] += $mark;
+                $chapterScores[$slug]['total']++;
+            }
         }
 
         $contact = $state['contact'];
@@ -119,6 +129,9 @@ class PracticeController extends Controller
         $state['score'] = $score;
         $state['total'] = $total;
         $state['emailStatus'] = $contact === null ? 'off' : 'unconfirmed';
+        if ($chapterScores !== []) {
+            $state['chapterScores'] = $chapterScores;
+        }
 
         $request->session()->put('practice.attempt', $state);
         $request->session()->save();
@@ -132,7 +145,7 @@ class PracticeController extends Controller
     }
 
     /**
-     * @return array{id: string, subject: string, subjectName: string, assignment?: string, test: array, contact?: array{name: string, email: string}|null, score?: int, total?: int, answers?: list<int>, emailStatus?: string}
+     * @return array{id: string, subject: string, subjectName: string, assignment?: string, test: array, contact?: array{name: string, email: string}|null, score?: int, total?: int, answers?: list<int>, emailStatus?: string, chapterScores?: array<string, array{title: string, score: int, total: int}>}
      */
     private function attempt(Request $request, string $id): array
     {
