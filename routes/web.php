@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\PracticeAssignmentController;
 use App\Http\Controllers\Admin\PracticeCatalogController;
 use App\Http\Controllers\Admin\PracticeDashboardController;
 use App\Http\Controllers\Admin\ResourceController as AdminResourceController;
@@ -23,6 +24,13 @@ Route::domain(config('practice.admin_host'))->name('practice-admin.')
     ->group(function () {
         Route::get('/', [PracticeDashboardController::class, 'index'])->name('dashboard');
         Route::post('/sign-out', [PracticeDashboardController::class, 'logout'])->name('logout');
+
+        Route::prefix('assignments')->name('assignments.')->controller(PracticeAssignmentController::class)->group(function () {
+            Route::get('/', 'index')->name('index');
+            Route::get('/template/{scope}.csv', 'template')->whereIn('scope', ['chapter', 'full'])->name('template');
+            Route::post('/', 'store')->name('store');
+            Route::get('/{assignment}', 'show')->whereNumber('assignment')->name('show');
+        });
 
         $catalogPaths = [
             'classes' => '/catalog',

@@ -5,40 +5,10 @@ use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
 
-function practiceAdminToken(array $claims = [], array $header = []): string
-{
-    static $key = null;
-    $key ??= openssl_pkey_new(['private_key_bits' => 2048, 'private_key_type' => OPENSSL_KEYTYPE_RSA]);
-    Http::fake(['https://school.cloudflareaccess.com/cdn-cgi/access/certs' => Http::response([
-        'public_certs' => [['kid' => 'test', 'cert' => openssl_pkey_get_details($key)['key']]],
-    ])]);
-    $encode = fn (string $input): string => rtrim(strtr(base64_encode($input), '+/', '-_'), '=');
-    $payload = [
-        'iss' => 'https://school.cloudflareaccess.com',
-        'sub' => 'owner-id', 'type' => 'app', 'aud' => ['practice-only'],
-        'iat' => time(), 'nbf' => time(), 'exp' => time() + 1800,
-        'email' => 'owner@example.test', ...$claims,
-    ];
-    $parts = $encode(json_encode(['alg' => 'RS256', 'kid' => 'test', ...$header])).'.'.$encode(json_encode($payload));
-    openssl_sign($parts, $signature, $key, OPENSSL_ALGO_SHA256);
-
-    return $parts.'.'.$encode($signature);
-}
-
 beforeEach(function () {
-    Http::preventStrayRequests();
-    config([
-        'practice.owner_email' => 'owner@example.test',
-        'practice.access_team' => 'school',
-        'practice.access_audience' => 'practice-only',
-        'database.connections.supabase_progress' => ['driver' => 'sqlite', 'database' => ':memory:', 'url' => 'sqlite:///:memory:', 'search_path' => 'practice', 'sslmode' => 'require'],
-    ]);
-    DB::purge('supabase_progress');
+    setUpPracticeAdminDatabase();
     $this->origin = 'https://'.config('practice.admin_host');
     $this->practiceDb = DB::connection('supabase_progress');
-    foreach (glob(database_path('migrations/practice/*.php')) as $file) {
-        (require $file)->up();
-    }
 });
 
 test('the Biology pilot seeds once on a separate connection with no default admin', function () {

@@ -1,0 +1,148 @@
+<?php
+
+namespace App\Support;
+
+use Illuminate\Database\Connection;
+use Illuminate\Database\Query\Builder;
+use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
+use Illuminate\Validation\ValidationException;
+use RuntimeException;
+
+class PracticeAssignmentAdmin
+{
+    private readonly Connection $db;
+
+    public function __construct(private readonly PracticeAssignmentCsv $csv)
+    {
+        $this->db = DB::connection('supabase_progress');
+    }
+
+    /** @return array<string, mixed> */
+    public function page(): array
+    {
+        $classes = $this->db->table('classes')->orderBy('name')->get(['id', 'name', 'slug']);
+        $subjects = $this->db->table('subjects')->orderBy('name')->get(['id', 'class_id', 'name', 'slug']);
+        $defaultClass = $classes->firstWhere('slug', 'class-12')?->id;
+
+        return [
+            'classes' => $classes,
+            'subjects' => $subjects,
+            'chapters' => $this->db->table('chapters')->orderBy('number')->get(['id', 'subject_id', 'number', 'title']),
+            'defaultClass' => $defaultClass,
+            'defaultSubject' => $subjects->where('class_id', $defaultClass)->firstWhere('slug', 'biology')?->id,
+            'levels' => PracticeCatalog::DIFFICULTIES,
+            'maxRows' => PracticeAssignmentCsv::MAX_ROWS,
+            'maxMb' => PracticeAssignmentCsv::MAX_KB / 1024,
+            'drafts' => $this->drafts()->selectSub($this->db->table('assignment_questions')
+                ->whereColumn('assignment_version_id', 'v.id')->selectRaw('count(*)'), 'question_count')
+                ->orderByDesc('a.id')->simplePaginate(10),
+        ];
+    }
+
+    private function drafts(): Builder
+    {
+        return $this->db->table('assignments as a')->join('subjects as s', 's.id', '=', 'a.subject_id')
+            ->join('classes as c', 'c.id', '=', 's.class_id')
+            ->leftJoin('chapters as ch', 'ch.id', '=', 'a.chapter_id')
+            ->join('assignment_versions as v', 'v.assignment_id', '=', 'a.id')
+            ->where('a.status', 'draft')->where('v.version', 1)
+            ->select(['a.id', 'a.title', 'a.difficulty', 's.name as subject', 'c.name as school_class',
+                'ch.number', 'ch.title as chapter', 'v.id as version_id']);
+    }
+
+    /** @return array<string, mixed> */
+    public function detail(int $id): array
+    {
+        $draft = $this->drafts()->where('a.id', $id)->first() ?? abort(404);
+        $questions = $this->db->table('assignment_questions as aq')
+            ->join('questions as q', 'q.id', '=', 'aq.question_id')
+            ->join('chapters as ch', 'ch.id', '=', 'q.chapter_id')
+            ->where('aq.assignment_version_id', $draft->version_id)
+            ->orderBy('aq.position')->get(['q.*', 'aq.position', 'ch.number', 'ch.title as chapter']);
+        $options = $this->db->table('question_options')->whereIn('question_id', $questions->pluck('id'))
+            ->orderBy('label')->get(['question_id', 'label', 'content'])->groupBy('question_id');
+
+        return compact('draft', 'questions', 'options');
+    }
+
+    /** @param array{class_id:int|string, subject_id:int|string, scope:string, chapter_id?:int|string|null, difficulty:string, title:string, csv:UploadedFile} $input */
+    public function create(array $input, int $admin): int
+    {
+        $rows = $this->csv->read($input['csv'], $input['scope']);
+
+        return $this->db->transaction(function () use ($input, $admin, $rows): int {
+            if ($this->db->getDriverName() === 'pgsql') {
+                $this->db->selectOne("SELECT pg_advisory_xact_lock(hashtext('tareshwar:practice:setup'))");
+            }
+            $subject = (int) $input['subject_id'];
+            if (! $this->db->table('subjects')->where('class_id', $input['class_id'])->where('id', $subject)->exists()) {
+                throw ValidationException::withMessages(['subject_id' => 'Select a subject in this class.']);
+            }
+            $chapters = $this->db->table('chapters')->where('subject_id', $subject)->pluck('id', 'number');
+            $chapter = $input['scope'] === 'chapter' ? (int) $input['chapter_id'] : null;
+            if ($chapter && ! $chapters->contains($chapter)) {
+                throw ValidationException::withMessages(['chapter_id' => 'Select a chapter in this subject.']);
+            }
+
+            $slug = (Str::limit(Str::slug($input['title']), 180, '') ?: 'assignment').'-'.Str::lower((string) Str::ulid());
+            $timestamps = ['created_at' => now(), 'updated_at' => now()];
+            $id = $this->db->table('assignments')->insertGetId([
+                'subject_id' => $subject, 'chapter_id' => $chapter, 'title' => $input['title'],
+                'slug' => $slug, 'difficulty' => $input['difficulty'], 'status' => 'draft', ...$timestamps,
+            ]);
+            $version = $this->db->table('assignment_versions')->insertGetId([
+                'assignment_id' => $id, 'version' => 1, ...$timestamps,
+            ]);
+
+            $questions = [];
+            foreach ($rows as $number => $row) {
+                $chapterId = $chapter ?? $chapters->get((int) $row['chapter_number']);
+                if (! $chapterId) {
+                    throw ValidationException::withMessages(['csv' => "Row {$number} — chapter {$row['chapter_number']} is missing from this subject."]);
+                }
+                $questions[] = [
+                    'chapter_id' => $chapterId, 'difficulty' => $input['difficulty'], 'prompt' => $row['question'],
+                    'passage' => $row['passage'] === '' ? null : $row['passage'],
+                    'topic' => $row['topic'] === '' ? null : $row['topic'],
+                    'solution' => $row['solution'] === '' ? null : $row['solution'],
+                    'reasoning' => $row['reasoning'], 'correct_option' => $row['correct_option'], ...$timestamps,
+                ];
+            }
+            $this->storeQuestions($version, $questions, $rows);
+            $this->db->table('imports')->insert([
+                'admin_id' => $admin, 'assignment_id' => $id, 'status' => 'completed', 'row_count' => count($rows), ...$timestamps,
+            ]);
+            $this->db->table('activity_logs')->insert(['admin_id' => $admin, 'action' => "assignment.draft.created:{$id}"]);
+
+            return $id;
+        });
+    }
+
+    /**
+     * Match returned IDs by validated unique question and passage, independent of database return order.
+     *
+     * @param  list<array<string, mixed>>  $questions
+     * @param  array<int, array<string, string>>  $rows
+     */
+    private function storeQuestions(int $version, array $questions, array $rows): void
+    {
+        $ids = $this->db->table('questions')->insertOrIgnoreReturning($questions, ['id', 'prompt', 'passage'])
+            ->keyBy(fn (object $q): string => $this->csv->key($q->prompt, $q->passage));
+        if ($ids->count() !== count($rows)) {
+            throw new RuntimeException('Incomplete question import.');
+        }
+        $links = [];
+        $options = [];
+        foreach (array_values($rows) as $index => $row) {
+            $id = $ids[$this->csv->key($row['question'], $row['passage'])]->id;
+            $links[] = ['assignment_version_id' => $version, 'question_id' => $id, 'position' => $index + 1];
+            foreach (['A', 'B', 'C', 'D'] as $label) {
+                $options[] = ['question_id' => $id, 'label' => $label, 'content' => $row['option_'.strtolower($label)]];
+            }
+        }
+        $this->db->table('question_options')->insert($options);
+        $this->db->table('assignment_questions')->insert($links);
+    }
+}
