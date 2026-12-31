@@ -47,7 +47,220 @@
                 "answer": 1,
                 "explanation": "Parthenocarpy is fruit development without fertilisation. Apomixis concerns seed formation, whereas the observation here describes the fruit."
             }
-        ]
+        ],
+        "section": "Reproduction",
+        "topics": "Gametophytes, pollination, double fertilisation and seed formation",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which part of a stamen contains the microsporangia?",
+                    "options": [
+                        "Anther",
+                        "Filament",
+                        "Stigma",
+                        "Ovary"
+                    ],
+                    "answer": 0,
+                    "explanation": "The anther contains the pollen sacs, or microsporangia, in which microspores develop."
+                },
+                {
+                    "prompt": "Which structure is the female gametophyte in a flowering plant?",
+                    "options": [
+                        "Ovary wall",
+                        "Pollen tube",
+                        "Seed coat",
+                        "Embryo sac"
+                    ],
+                    "answer": 3,
+                    "explanation": "The embryo sac develops inside an ovule and contains the egg apparatus and central cell."
+                },
+                {
+                    "prompt": "What does geitonogamy describe?",
+                    "options": [
+                        "Pollen transfer within one flower",
+                        "Pollen transfer between flowers on genetically different plants",
+                        "Pollen transfer between different flowers on the same plant",
+                        "Fusion of two nuclei inside the embryo sac"
+                    ],
+                    "answer": 2,
+                    "explanation": "Geitonogamy involves two flowers, but both belong to a single plant."
+                },
+                {
+                    "prompt": "What does syngamy produce in a flowering plant?",
+                    "options": [
+                        "Primary endosperm nucleus",
+                        "Zygote",
+                        "Seed coat",
+                        "Pollen grain"
+                    ],
+                    "answer": 1,
+                    "explanation": "Syngamy is the fusion of one male gamete with the egg cell to form the zygote."
+                },
+                {
+                    "prompt": "What do the integuments of the ovule become after seed development?",
+                    "options": [
+                        "Seed coats",
+                        "Fruit wall",
+                        "Endosperm",
+                        "Cotyledons"
+                    ],
+                    "answer": 0,
+                    "explanation": "Integuments surround the ovule and develop into protective layers around the seed."
+                },
+                {
+                    "prompt": "What term means that a single seed contains more than one embryo?",
+                    "options": [
+                        "Apomixis",
+                        "Parthenocarpy",
+                        "Autogamy",
+                        "Polyembryony"
+                    ],
+                    "answer": 3,
+                    "explanation": "Polyembryony describes embryo number. It does not identify how fertilisation or seed formation occurred."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A flower has exposed anthers, a feathery stigma and abundant light pollen. Which pollinating agent best matches these features?",
+                    "options": [
+                        "Bees",
+                        "Wind",
+                        "Birds",
+                        "Water"
+                    ],
+                    "answer": 1,
+                    "explanation": "Exposed anthers release pollen into the air, and the feathery stigma traps airborne grains."
+                },
+                {
+                    "prompt": "The anthers of a bisexual flower shed pollen before its own stigma becomes receptive. How can this promote outcrossing?",
+                    "options": [
+                        "The timing reduces overlap between pollen release and stigma receptivity",
+                        "It prevents pollen from other plants reaching the stigma",
+                        "It switches pollen transfer from insects to water",
+                        "It causes fruits to develop without seeds"
+                    ],
+                    "answer": 0,
+                    "explanation": "Different maturation times reduce the chance of successful self-pollination in the same flower."
+                },
+                {
+                    "prompt": "A diploid megaspore mother cell has 24 chromosomes. How many chromosomes does its functional megaspore normally contain?",
+                    "options": [
+                        "24",
+                        "36",
+                        "48",
+                        "12"
+                    ],
+                    "answer": 3,
+                    "explanation": "Meiosis halves the chromosome number. The functional megaspore is therefore haploid with 12 chromosomes."
+                },
+                {
+                    "prompt": "A pollen tube enters the ovule through the micropyle. Which cells help guide it towards the egg apparatus?",
+                    "options": [
+                        "Antipodal cells",
+                        "Integuments",
+                        "Synergids",
+                        "Tapetal cells"
+                    ],
+                    "answer": 2,
+                    "explanation": "Synergids lie beside the egg. Their filiform apparatus helps guide the pollen tube into the embryo sac."
+                },
+                {
+                    "prompt": "A seed has a small embryo surrounded by abundant starchy tissue at maturity. What is the most likely identity of the food-storing tissue?",
+                    "options": [
+                        "Seed coat derived from integuments",
+                        "Persistent endosperm",
+                        "Ovary wall",
+                        "Tapetum from the anther"
+                    ],
+                    "answer": 1,
+                    "explanation": "Endosperm supports embryo development and can persist as storage tissue in the mature seed."
+                },
+                {
+                    "prompt": "A plant produces seeds whose embryos form without gamete fusion. What process does this observation demonstrate?",
+                    "options": [
+                        "Apomixis",
+                        "Parthenocarpy",
+                        "Geitonogamy",
+                        "Triple fusion"
+                    ],
+                    "answer": 0,
+                    "explanation": "Apomixis produces seeds without fertilisation. Parthenocarpy describes fruit formation without fertilisation."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Species X is diploid with 2n = 20. After ordinary double fertilisation, what chromosome counts are expected in the embryo, endosperm and maternal seed coat respectively?",
+                    "options": [
+                        "10, 20 and 10",
+                        "20, 20 and 30",
+                        "20, 30 and 20",
+                        "30, 20 and 10"
+                    ],
+                    "answer": 2,
+                    "explanation": "The egg and one male gamete form a 2n embryo. The other male gamete and two polar nuclei form 3n endosperm. Maternal integuments form the 2n seed coat.",
+                    "passage": "Assume the embryo sac develops from a haploid megaspore and contains two haploid polar nuclei."
+                },
+                {
+                    "prompt": "Which observation best separates a stigma-level rejection mechanism from a failure of the embryo to develop?",
+                    "options": [
+                        "Self-pollinated flowers produce fewer mature fruits",
+                        "Self pollen stops at the stigma while cross pollen reaches the ovules and yields seeds",
+                        "Self pollen and cross pollen are equally viable on the anthers",
+                        "Mature seeds vary in mass after cross pollination"
+                    ],
+                    "answer": 1,
+                    "explanation": "Observing where development first diverges locates the problem before fertilisation. Mature fruit counts alone cannot identify the failed stage.",
+                    "passage": "Researchers apply equally viable self pollen and cross pollen to comparable flowers of the same plant, then inspect pollen tubes and count mature seeds."
+                },
+                {
+                    "prompt": "Why might a breeder value this apomictic hybrid if the trait is expressed consistently?",
+                    "options": [
+                        "Its seed offspring can retain the hybrid’s genotype without segregation through sexual reproduction",
+                        "Every seed gains a new combination of paternal alleles",
+                        "The seeds produce fruit only after cross-pollination",
+                        "Each seed must form two genetically different embryos"
+                    ],
+                    "answer": 0,
+                    "explanation": "If embryos develop from unreduced maternal cells without fertilisation, they can preserve the maternal hybrid genotype across seed generations.",
+                    "passage": "A hybrid plant combines two desired traits. Its embryos arise from unreduced maternal cells without gamete fusion."
+                },
+                {
+                    "prompt": "A mutant pollen tube releases just one viable sperm cell. It fuses with the egg. Which fertilisation product should be present and which should be absent?",
+                    "options": [
+                        "A primary endosperm nucleus should be present and a zygote should be absent",
+                        "Both a zygote and primary endosperm nucleus should be present",
+                        "Both should be absent because the egg cannot fuse with one male gamete",
+                        "A zygote should be present and a primary endosperm nucleus should be absent"
+                    ],
+                    "answer": 3,
+                    "explanation": "Syngamy produces the zygote from the egg and one male gamete. Triple fusion requires the second male gamete, so the primary endosperm nucleus fails to form."
+                },
+                {
+                    "prompt": "Which result would provide the clearest evidence that insects normally contribute pollen to this plant?",
+                    "options": [
+                        "Open flowers and bagged flowers left untouched both set many seeds",
+                        "Hand-crossed flowers and unpollinated bagged flowers both fail to set seeds",
+                        "Open flowers and hand-crossed bagged flowers set many seeds, but bagged flowers left untouched set few",
+                        "All treatments set few seeds regardless of pollen addition"
+                    ],
+                    "answer": 2,
+                    "explanation": "The untouched bags test seed set without insect exposure. The successful hand-crossed control shows that bagged flowers can make seeds if compatible pollen is delivered.",
+                    "passage": "A flower species is suspected to rely strongly on insects. Fine bags exclude insect visits, and equivalent flowers can be left open, bagged without added pollen, or bagged and supplied with cross pollen by hand."
+                },
+                {
+                    "prompt": "Which two developmental processes explain the fruit and embryo observations together?",
+                    "options": [
+                        "Apomixis occurred in the first treatment, and fruit formation without fertilisation occurred in the second",
+                        "Seedless fruit development occurred in the first treatment, and polyembryony occurred in the second",
+                        "Triple fusion occurred in the first treatment, and autogamy occurred in the second",
+                        "Self-incompatibility occurred in the first treatment, and the seed coats became embryos in the second"
+                    ],
+                    "answer": 1,
+                    "explanation": "Fruit formation without fertilisation is parthenocarpy. Multiple embryos within a seed demonstrate polyembryony, irrespective of their precise origins.",
+                    "passage": "Untreated ovules in unpollinated flowers do not form embryos, but the ovaries still become seedless fruits. In compatible cross-pollinated flowers of the same species, some seeds contain two embryos."
+                }
+            ]
+        }
     },
     {
         "title": "Human Reproduction",
@@ -97,7 +310,217 @@
                 "answer": 2,
                 "explanation": "Meiosis I gives two haploid secondary spermatocytes. Meiosis II then produces four haploid spermatids, which can differentiate into spermatozoa."
             }
-        ]
+        ],
+        "section": "Reproduction",
+        "topics": "Reproductive anatomy, gamete formation, menstrual cycle and pregnancy",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Where does spermatogenesis occur?",
+                    "options": [
+                        "Vas deferens",
+                        "Seminiferous tubules",
+                        "Prostate gland",
+                        "Seminal vesicles"
+                    ],
+                    "answer": 1,
+                    "explanation": "The seminiferous tubules in each testis contain the germ cells that develop into sperm."
+                },
+                {
+                    "prompt": "What do Leydig cells in the testis secrete?",
+                    "options": [
+                        "Androgens",
+                        "Follicle-stimulating hormone",
+                        "Oxytocin",
+                        "Prolactin"
+                    ],
+                    "answer": 0,
+                    "explanation": "Leydig cells lie between seminiferous tubules and secrete androgens such as testosterone."
+                },
+                {
+                    "prompt": "What is the name of the mature ovarian follicle that ruptures at ovulation?",
+                    "options": [
+                        "Corpus luteum",
+                        "Corpus albicans",
+                        "Primary follicle",
+                        "Graafian follicle"
+                    ],
+                    "answer": 3,
+                    "explanation": "The Graafian follicle is the mature follicle. Its remnants form the corpus luteum after ovulation."
+                },
+                {
+                    "prompt": "Which hormone is the main product of the corpus luteum during the luteal phase?",
+                    "options": [
+                        "Oxytocin",
+                        "Follicle-stimulating hormone",
+                        "Progesterone",
+                        "Prolactin"
+                    ],
+                    "answer": 2,
+                    "explanation": "Progesterone from the corpus luteum supports the endometrium after ovulation."
+                },
+                {
+                    "prompt": "What is the usual site of fertilisation in humans?",
+                    "options": [
+                        "Ovarian cortex",
+                        "Ampullary–isthmic junction of the oviduct",
+                        "Uterine cavity",
+                        "Cervical canal"
+                    ],
+                    "answer": 1,
+                    "explanation": "The sperm and secondary oocyte normally meet near the junction between the ampulla and isthmus."
+                },
+                {
+                    "prompt": "What is colostrum?",
+                    "options": [
+                        "The early milk, rich in protective antibodies",
+                        "The outer cell layer of a blastocyst",
+                        "The hormone that initiates milk synthesis",
+                        "Fluid secreted by the corpus luteum"
+                    ],
+                    "answer": 0,
+                    "explanation": "Colostrum is produced in the first days after birth. Its antibodies help provide passive protection."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "The scrotum helps keep the testes cooler than the body core. Which process does this directly support?",
+                    "options": [
+                        "Embryo implantation",
+                        "Milk secretion",
+                        "Normal sperm production",
+                        "Placental exchange"
+                    ],
+                    "answer": 2,
+                    "explanation": "Spermatogenesis works best below core body temperature, and the scrotal position helps maintain that difference."
+                },
+                {
+                    "prompt": "A cell from a seminiferous tubule is identified as a haploid spermatid. What change must occur before it has the shape of a mature sperm?",
+                    "options": [
+                        "An additional meiotic division",
+                        "Differentiation by spermiogenesis",
+                        "Fusion with another spermatid",
+                        "Formation of a new diploid chromosome set"
+                    ],
+                    "answer": 1,
+                    "explanation": "Spermiogenesis reshapes spermatids into spermatozoa without another meiotic division."
+                },
+                {
+                    "prompt": "An ovarian section shows a follicle with a large fluid-filled cavity. What is this cavity called?",
+                    "options": [
+                        "Antrum",
+                        "Blastocoel",
+                        "Seminiferous lumen",
+                        "Uterine cavity"
+                    ],
+                    "answer": 0,
+                    "explanation": "The follicular fluid-filled space is called the antrum. The blastocoel, by contrast, is in the blastocyst."
+                },
+                {
+                    "prompt": "An ovulated secondary oocyte has not encountered a sperm. Which division has not yet been completed?",
+                    "options": [
+                        "Meiosis I",
+                        "The mitotic divisions of oogonia",
+                        "The first cleavage of a zygote",
+                        "Meiosis II"
+                    ],
+                    "answer": 3,
+                    "explanation": "Human oocytes usually complete meiosis I before ovulation, then pause in meiosis II until fertilisation."
+                },
+                {
+                    "prompt": "After a fertilised egg divides into two, four and eight cells, the whole embryo has grown very little. Which process explains this?",
+                    "options": [
+                        "Rapid growth occurs without any cell division",
+                        "Implantation continually removes cells from the embryo",
+                        "Cleavage divides existing cytoplasm into smaller blastomeres",
+                        "Meiosis makes each embryonic cell haploid"
+                    ],
+                    "answer": 2,
+                    "explanation": "Cleavage partitions the zygote through a series of mitotic divisions, with little early change in total size."
+                },
+                {
+                    "prompt": "Uterine contractions stimulate further oxytocin release during labour. What type of regulation is this?",
+                    "options": [
+                        "Negative feedback",
+                        "Positive feedback",
+                        "A loss of all hormonal regulation",
+                        "Receptor independence"
+                    ],
+                    "answer": 1,
+                    "explanation": "The initial contractions produce signals that stimulate more oxytocin, which strengthens contractions and amplifies the response."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Which change best explains the onset of bleeding on day 28 in this model cycle?",
+                    "options": [
+                        "The day 13 LH peak directly caused the endometrium to shed on day 28",
+                        "The newly implanted embryo stopped releasing progesterone",
+                        "Breast milk production lowered ovarian hormone secretion",
+                        "The corpus luteum regressed and progesterone withdrawal destabilised the endometrium"
+                    ],
+                    "answer": 3,
+                    "explanation": "The LH rise is linked with ovulation. In a cycle without implantation, the corpus luteum later regresses and progesterone falls, leading to menstruation.",
+                    "passage": "Blood samples show a sharp LH rise around day 13, high progesterone on day 21, and low progesterone on day 28. No implantation occurred."
+                },
+                {
+                    "prompt": "What best explains why both progesterone and the uterine lining are maintained after early implantation?",
+                    "options": [
+                        "Release of milk by the mammary glands maintains the ovarian follicle",
+                        "A new LH surge causes menstrual shedding while the embryo implants",
+                        "The developing trophoblast releases hCG, which supports the corpus luteum and its progesterone secretion",
+                        "The embryo’s yolk alone maintains the maternal endometrium"
+                    ],
+                    "answer": 2,
+                    "explanation": "After implantation, chorionic gonadotropin from the developing trophoblast helps maintain the corpus luteum. Its progesterone supports the lining during early pregnancy."
+                },
+                {
+                    "prompt": "Which pathway makes sense if the mammary glands produce milk but reflex milk ejection is reduced?",
+                    "options": [
+                        "A reduced prolactin response can stop ejection while oxytocin drives milk synthesis",
+                        "Prolactin can support milk production, while a reduced oxytocin response can limit ejection",
+                        "Lower progesterone alone stops both formation and ejection indefinitely",
+                        "The placenta must still be producing milk after birth"
+                    ],
+                    "answer": 1,
+                    "explanation": "Milk synthesis and release are distinct. Prolactin supports production, while oxytocin causes contractions that move milk towards the nipple."
+                },
+                {
+                    "prompt": "Which event sequence accounts for a diploid embryo inside the uterus several days later?",
+                    "options": [
+                        "Gamete fusion in the oviduct → mitotic cleavage during transit → blastocyst contact with the endometrium",
+                        "Gamete fusion in the ovary → meiotic cleavage → attachment to the cervix",
+                        "Blastocyst formation in the ovary → gamete fusion in the uterine wall",
+                        "Attachment in the oviduct → gamete fusion in the uterine cavity → formation of a secondary oocyte"
+                    ],
+                    "answer": 0,
+                    "explanation": "Fertilisation restores diploidy in the oviduct. Mitotic cleavage develops the embryo while travelling, and the blastocyst later reaches the endometrium."
+                },
+                {
+                    "prompt": "Which developmental comparison correctly links gamete number to the way cytoplasm is divided?",
+                    "options": [
+                        "One primary oocyte yields four equally large functional gametes, while one primary spermatocyte yields one sperm",
+                        "Both primary cells produce just one haploid cell and three polar bodies",
+                        "Both primary cells produce four equal-sized mature gametes immediately after meiosis I",
+                        "One primary oocyte usually supplies one large functional gamete, while one primary spermatocyte can supply four spermatids"
+                    ],
+                    "answer": 3,
+                    "explanation": "Unequal oocyte divisions retain most cytoplasm in one cell and shed polar bodies. The divisions of a primary spermatocyte yield four haploid spermatids."
+                },
+                {
+                    "prompt": "What arrangement can account for both observations?",
+                    "options": [
+                        "Maternal and fetal red cells circulate freely through a single common vessel",
+                        "Oxygen moves directly from the maternal lungs into the fetal lungs",
+                        "Maternal and fetal blood remain mostly separate, but substances cross the placental interface",
+                        "The amniotic fluid circulates as maternal and fetal blood"
+                    ],
+                    "answer": 2,
+                    "explanation": "Placental exchange allows small molecules and waste products to move across the interface while the two fetal and maternal circulatory systems remain largely separate.",
+                    "passage": "A teaching model uses differently coloured red cells on the two sides of the placenta. The cells remain on their respective sides, while oxygen and glucose move towards the fetus."
+                }
+            ]
+        }
     },
     {
         "title": "Reproductive Health",
@@ -147,11 +570,225 @@
                 "answer": 1,
                 "explanation": "A vasectomy blocks sperm transport through the vas deferens. This does not by itself stop testosterone production or the formation of accessory gland secretions."
             }
-        ]
+        ],
+        "section": "Reproduction",
+        "topics": "Reproductive wellbeing, contraception, infection prevention and assisted reproduction",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "What does reproductive health include besides the absence of disease?",
+                    "options": [
+                        "Only the ability to have children",
+                        "Only successful fertilisation",
+                        "Physical, emotional and social wellbeing related to reproduction",
+                        "Only access to surgery"
+                    ],
+                    "answer": 2,
+                    "explanation": "The concept includes wellbeing, education and access to care as well as prevention and treatment of disease."
+                },
+                {
+                    "prompt": "What does the term intrauterine device (IUD) indicate?",
+                    "options": [
+                        "A barrier placed in the oviduct",
+                        "A contraceptive device placed in the uterus",
+                        "A hormone from the testis",
+                        "An embryo transferred into the uterus"
+                    ],
+                    "answer": 1,
+                    "explanation": "An IUD is a device used in the uterine cavity. Different types act by different mechanisms."
+                },
+                {
+                    "prompt": "Which structures are interrupted in tubectomy?",
+                    "options": [
+                        "The two fallopian tubes",
+                        "The two ureters",
+                        "The ovarian arteries",
+                        "The vas deferens"
+                    ],
+                    "answer": 0,
+                    "explanation": "Tubectomy interrupts the oviducts, limiting contact between sperm and the oocyte."
+                },
+                {
+                    "prompt": "Which statement describes medical termination of pregnancy (MTP)?",
+                    "options": [
+                        "An operation that permanently prevents all pregnancies",
+                        "Prevention of sperm transfer before fertilisation",
+                        "Transfer of an early embryo into the uterus",
+                        "An induced ending of an established pregnancy"
+                    ],
+                    "answer": 3,
+                    "explanation": "MTP refers to ending an established pregnancy. Contraceptive methods are intended to prevent pregnancy."
+                },
+                {
+                    "prompt": "What kind of sample is collected in amniocentesis?",
+                    "options": [
+                        "Milk from mammary glands",
+                        "Follicular cells from the ovary",
+                        "Amniotic fluid containing fetal cells",
+                        "A sample of semen"
+                    ],
+                    "answer": 2,
+                    "explanation": "Amniotic fluid contains fetal cells that may be examined for certain prenatal diagnoses."
+                },
+                {
+                    "prompt": "What does STI stand for?",
+                    "options": [
+                        "Sperm transport inhibition",
+                        "Sexually transmitted infection",
+                        "Sterile tissue implantation",
+                        "Secondary tubal infertility"
+                    ],
+                    "answer": 1,
+                    "explanation": "STI refers to an infection that can spread through sexual contact. Infection can occur without noticeable symptoms."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A student classifies a method by its action: it releases copper ions in the uterus and lowers sperm motility and fertilising capacity. Which method fits?",
+                    "options": [
+                        "A barrier diaphragm",
+                        "Tubectomy",
+                        "A combined oral contraceptive pill",
+                        "A copper-releasing IUD"
+                    ],
+                    "answer": 3,
+                    "explanation": "Copper-releasing IUDs impair sperm function in the uterus. Diaphragms, surgery and oral methods work differently."
+                },
+                {
+                    "prompt": "An oral contraceptive acts mainly by preventing release of an oocyte. Which event is being inhibited?",
+                    "options": [
+                        "Implantation of an existing embryo",
+                        "Milk ejection",
+                        "Ovulation",
+                        "Sperm formation in the testes"
+                    ],
+                    "answer": 2,
+                    "explanation": "Ovulation is the release of an oocyte from the ovary. Suppressing it reduces the chance that a sperm will meet an oocyte."
+                },
+                {
+                    "prompt": "An educational poster says that anyone with an STI will always show clear symptoms. What is the key correction?",
+                    "options": [
+                        "STIs always cause the same symptoms",
+                        "Some STIs can have no noticeable symptoms",
+                        "Symptoms alone identify the organism in every case",
+                        "Infections without symptoms cannot be transmitted"
+                    ],
+                    "answer": 1,
+                    "explanation": "Several STIs may be asymptomatic. Visible signs alone are therefore a poor measure of whether someone has an infection."
+                },
+                {
+                    "prompt": "An assisted-reproduction diagram shows a donor ovum entering the recipient’s fallopian tube before fertilisation. Which approach is illustrated?",
+                    "options": [
+                        "GIFT",
+                        "ZIFT",
+                        "Embryo transfer into the uterine cavity",
+                        "Amniocentesis"
+                    ],
+                    "answer": 0,
+                    "explanation": "Gamete intrafallopian transfer involves transfer before fertilisation. Zygote intrafallopian transfer is performed after fertilisation."
+                },
+                {
+                    "prompt": "Why would blocking both oviducts reduce the chance of pregnancy?",
+                    "options": [
+                        "It immediately stops the ovary from releasing hormones",
+                        "It always prevents fertilisation in external culture",
+                        "It permanently removes the uterine lining",
+                        "It interrupts the route through which sperm and the oocyte normally meet"
+                    ],
+                    "answer": 3,
+                    "explanation": "The oviduct connects the route to the oocyte and its usual fertilisation site. Blocking the passage separates the gametes."
+                },
+                {
+                    "prompt": "A sample containing fetal cells is studied for a suspected inherited condition. Which principle explains the relevance of the sample?",
+                    "options": [
+                        "The fluid itself supplies denser information than cells in every case",
+                        "Fetal cells always have the maternal genotype",
+                        "The fetal cells can carry information about the fetus’s chromosomes or genes",
+                        "The sample establishes every aspect of the child’s future health"
+                    ],
+                    "answer": 2,
+                    "explanation": "Fetal cell material can provide information about some specific conditions. It cannot predict all traits or outcomes."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Which labels correctly match the two methods?",
+                    "options": [
+                        "P is GIFT and Q is ZIFT",
+                        "P is ZIFT and Q is GIFT",
+                        "P and Q are both GIFT",
+                        "P and Q are both amniocentesis"
+                    ],
+                    "answer": 0,
+                    "explanation": "The first route transfers a gamete before fertilisation. The second transfers a zygote already produced outside the body.",
+                    "passage": "In classroom diagram P, a donor ovum is placed in the recipient’s fallopian tube before fertilisation. In diagram Q, fertilisation happens outside the body and the resulting zygote is placed in a fallopian tube."
+                },
+                {
+                    "prompt": "Which interpretation is best supported by these results?",
+                    "options": [
+                        "The methods have the same effect on every outcome because their pregnancy counts are similar",
+                        "The infection difference proves that the non-barrier device increased transmission above the no-method group",
+                        "The pregnancy difference proves which method should be selected for every individual",
+                        "The barrier in the model reduced both outcomes, while the non-barrier device showed pregnancy prevention without strong infection protection"
+                    ],
+                    "answer": 3,
+                    "explanation": "The two outcomes must be read separately. Similar pregnancy counts do not establish similar protection against sexually transmitted infection.",
+                    "passage": "In a simplified class model of 100 observations per group, no method yields 20 pregnancies and 12 infections; a barrier method yields 5 pregnancies and 3 infections; a non-barrier contraceptive yields 4 pregnancies and 11 infections. The numbers are fictional."
+                },
+                {
+                    "prompt": "Which intervention in the model would bypass canal P but still depend on a receptive uterus?",
+                    "options": [
+                        "GIFT into blocked canal P",
+                        "Prevention of ovulation",
+                        "Fertilisation outside the body followed by embryo transfer to the uterus",
+                        "An IUD placed in the uterus"
+                    ],
+                    "answer": 2,
+                    "explanation": "Using external fertilisation bypasses the oviduct as the place of gamete meeting. Transfer to the uterus still depends on conditions suitable for implantation.",
+                    "passage": "In a model, the ovaries produce oocytes normally and the uterus can support implantation. Both fallopian tubes, labelled P, are blocked."
+                },
+                {
+                    "prompt": "Why can an embryo still be produced outside the body using separately available gametes?",
+                    "options": [
+                        "Tubectomy prevents ovulation but automatically causes sperm to enter the uterus",
+                        "Tubectomy affects gamete transport in the body, not the ability of viable sperm and an oocyte to fuse elsewhere",
+                        "The fallopian tubes normally release sperm",
+                        "Blocking the oviduct removes all eggs and all ovarian hormones"
+                    ],
+                    "answer": 1,
+                    "explanation": "A tubectomy separates the gametes by blocking the oviducts. In principle, gametes from both sides can still participate in fertilisation outside that tract.",
+                    "passage": "A worksheet shows oocytes being released, but the oviducts are interrupted after a tubectomy. Assume both sperm and an oocyte are available outside the body."
+                },
+                {
+                    "prompt": "Which conclusion can the class draw from its two indicators?",
+                    "options": [
+                        "Knowledge improved, but the symptom count cannot establish how the number of infections changed",
+                        "Knowledge improved and the total number of infections definitely fell to zero",
+                        "The two indicators prove reproduction education has no value",
+                        "The low symptom count proves that all students without symptoms are infection-free"
+                    ],
+                    "answer": 0,
+                    "explanation": "The knowledge survey measures awareness. The symptom count cannot supply actual infection counts because some infections are asymptomatic and some symptoms have other causes.",
+                    "passage": "Before an anonymous school awareness exercise, 34 of 100 responses correctly identified that STIs can be asymptomatic. Afterwards, 83 of 100 did. A separate survey found fewer self-reported symptoms, with no testing data."
+                },
+                {
+                    "prompt": "Which distinction helps explain why these are not stages of one single method?",
+                    "options": [
+                        "P is prenatal diagnosis, Q is contraception and R is assisted reproduction",
+                        "P and R are both contraception, while Q is prenatal diagnosis",
+                        "All three are ways to interrupt the menstrual cycle",
+                        "P is contraception, Q is assisted reproduction and R is prenatal diagnosis"
+                    ],
+                    "answer": 3,
+                    "explanation": "The interventions have different aims and timing: before fertilisation, assisting fertilisation, and examining a sample during an ongoing pregnancy.",
+                    "passage": "Card P describes a method intended to prevent sperm reaching an ovum. Card Q depicts fertilisation outside the body. Card R depicts fetal cell analysis from amniotic fluid."
+                }
+            ]
+        }
     },
     {
         "title": "Principles of Inheritance and Variation",
-        "note_id": null,
+        "note_id": 184,
         "questions": [
             {
                 "prompt": "A plant heterozygous at two independently assorting loci, AaBb, is crossed with aabb. What ratio of offspring genotypes is expected?",
@@ -197,11 +834,225 @@
                 "answer": 2,
                 "explanation": "Down syndrome is associated with an extra copy of chromosome 21. Turner and Klinefelter syndromes involve sex chromosomes, and thalassemia involves inherited changes in globin genes."
             }
-        ]
+        ],
+        "section": "Genetics and Evolution",
+        "topics": "Mendelian crosses, inheritance patterns, linkage and chromosome disorders",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which Mendelian law explains why a diploid heterozygote contributes only one of its two alleles at a locus to each gamete?",
+                    "options": [
+                        "Law of dominance",
+                        "Chromosomal linkage",
+                        "Law of acquired characters",
+                        "Law of segregation"
+                    ],
+                    "answer": 3,
+                    "explanation": "The two alleles separate when homologous chromosomes segregate in meiosis, leaving one allele in each ordinary gamete."
+                },
+                {
+                    "prompt": "What does codominance mean at a single locus?",
+                    "options": [
+                        "Neither allele has an effect in a heterozygote",
+                        "One allele must prevent the other allele being inherited",
+                        "Both alleles show their effects in a heterozygote",
+                        "Both alleles combine into a new, intermediate allele"
+                    ],
+                    "answer": 2,
+                    "explanation": "Codominance means that both copies are expressed in the heterozygote, as with A and B antigens in the ABO system."
+                },
+                {
+                    "prompt": "Which term describes one gene influencing several traits?",
+                    "options": [
+                        "Polygenic inheritance",
+                        "Pleiotropy",
+                        "Crossing over",
+                        "Complete dominance"
+                    ],
+                    "answer": 1,
+                    "explanation": "In pleiotropy, variation in a single gene can affect multiple characteristics. Polygenic inheritance involves multiple genes influencing one trait."
+                },
+                {
+                    "prompt": "Which chromosomal combination typically produces a male in the standard human XX/XY model?",
+                    "options": [
+                        "XY",
+                        "XX",
+                        "ZW",
+                        "ZZ"
+                    ],
+                    "answer": 0,
+                    "explanation": "In the standard human model, a Y-bearing sperm fertilising an X-bearing ovum gives an XY zygote."
+                },
+                {
+                    "prompt": "Which process exchanges corresponding segments between non-sister chromatids of homologous chromosomes?",
+                    "options": [
+                        "DNA translation",
+                        "Cytokinesis",
+                        "Chromosome duplication",
+                        "Crossing over"
+                    ],
+                    "answer": 3,
+                    "explanation": "Crossing over occurs in meiosis and can produce new combinations of alleles on a chromosome."
+                },
+                {
+                    "prompt": "What is the fundamental defect in thalassemia?",
+                    "options": [
+                        "An extra copy of chromosome 21 in every affected cell",
+                        "Failure of the body to digest dietary starch",
+                        "Reduced synthesis of one or more globin chains of haemoglobin",
+                        "Loss of all blood-group antigens"
+                    ],
+                    "answer": 2,
+                    "explanation": "Thalassemias are inherited disorders involving reduced production of particular haemoglobin globin chains."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A heterozygous tall pea plant is crossed with a homozygous short plant. Tallness is completely dominant. What fraction of descendants is expected to be short?",
+                    "options": [
+                        "1/2",
+                        "1/4",
+                        "3/4",
+                        "0"
+                    ],
+                    "answer": 0,
+                    "explanation": "The heterozygote Tt makes T and t gametes in equal proportions. Its tt partner can supply only t, giving half Tt and half tt."
+                },
+                {
+                    "prompt": "One parent has genotype Iᴬi and the other has Iᴮi. What is the probability of a child with no A or B antigen on red blood cells in the ordinary ABO model?",
+                    "options": [
+                        "1/2",
+                        "3/4",
+                        "0",
+                        "1/4"
+                    ],
+                    "answer": 3,
+                    "explanation": "The O phenotype requires ii. Each parent supplies i with probability 1/2, so the combined probability is 1/4."
+                },
+                {
+                    "prompt": "Which outcome would support several genes contributing additively to a trait?",
+                    "options": [
+                        "Every heterozygote shows an exact two-antigen combination",
+                        "Several unrelated traits always depend on one allele",
+                        "Offspring show a series of gradually differing phenotypes",
+                        "Every offspring has the same trait value as one parent"
+                    ],
+                    "answer": 2,
+                    "explanation": "Additive effects from several loci can generate many intermediate trait values rather than a small number of discrete phenotypes."
+                },
+                {
+                    "prompt": "In birds the female is ZW and the male is ZZ. Which sex chromosome from the mother yields daughters in this model?",
+                    "options": [
+                        "Z",
+                        "W",
+                        "Either Z or W, depending on the father",
+                        "No sex chromosome"
+                    ],
+                    "answer": 1,
+                    "explanation": "The father always contributes Z. A W-bearing egg produces a ZW daughter, whereas a Z-bearing egg produces a ZZ son."
+                },
+                {
+                    "prompt": "A honey bee egg develops without fertilisation. What ploidy and usual sex are expected in this model?",
+                    "options": [
+                        "Haploid male",
+                        "Diploid female",
+                        "Diploid male",
+                        "Haploid female"
+                    ],
+                    "answer": 0,
+                    "explanation": "In the standard honey bee model, males develop from unfertilised haploid eggs and females from fertilised diploid eggs."
+                },
+                {
+                    "prompt": "A classroom karyotype shows 47 chromosomes with an XXY complement. Which chromosomal condition does this represent?",
+                    "options": [
+                        "Turner syndrome",
+                        "Down syndrome",
+                        "An X-linked recessive allele alone",
+                        "Klinefelter syndrome"
+                    ],
+                    "answer": 3,
+                    "explanation": "XXY is the extra-X chromosomal pattern associated with Klinefelter syndrome. Turner syndrome typically involves a single X chromosome."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "How should the allele arrangement and recombination frequency in the heterozygote be reported?",
+                    "options": [
+                        "Ab and aB are parental combinations, with 16% recombination",
+                        "AB and ab are parental combinations, with 16% recombination",
+                        "AB and ab are parental combinations, with 8% recombination",
+                        "Ab and aB are parental combinations, with 84% recombination"
+                    ],
+                    "answer": 1,
+                    "explanation": "In a test cross, offspring report the heterozygote’s gametes. The large AB and ab classes are parental. Recombinants are 80 of 500, or 16%.",
+                    "passage": "In a test cross to aabb, the offspring classes reflecting gametes from the double heterozygote are AB: 208, ab: 212, Ab: 42 and aB: 38."
+                },
+                {
+                    "prompt": "What is the probability that the next child will be a son with the trait in this cross?",
+                    "options": [
+                        "1/4",
+                        "1/2",
+                        "1/8",
+                        "3/4"
+                    ],
+                    "answer": 0,
+                    "explanation": "A son receives the father’s Y and one of the mother’s X chromosomes. The chance of receiving both the Y and the affected allele is 1/2 × 1/2 = 1/4.",
+                    "passage": "An unaffected father and an unaffected carrier mother have children. Consider an X-linked recessive allele, equal proportions of X- and Y-bearing sperm, and equal transmission of the mother’s X chromosomes."
+                },
+                {
+                    "prompt": "What proportion of all offspring is expected to be type O and show the recessive marker in this simplified teaching model?",
+                    "options": [
+                        "1/8",
+                        "1/4",
+                        "1/2",
+                        "1/16"
+                    ],
+                    "answer": 3,
+                    "explanation": "Type O requires both parents to pass i, giving 1/4. The independent recessive phenotype requires both to pass r, also giving 1/4. Multiplying gives 1/16.",
+                    "passage": "Two independently assorting loci are tracked in a model: IᴬiRr × IᴮiRr. The ABO locus follows ordinary inheritance, and the separate marker has phenotype r only in rr offspring."
+                },
+                {
+                    "prompt": "What result would support incomplete dominance while also showing Mendelian segregation?",
+                    "options": [
+                        "All the selfed heterozygotes produce intermediate offspring because parental alleles are permanently blended",
+                        "Only the dark phenotype appears after selfing because the dark allele removes its partner",
+                        "The selfed heterozygotes produce about one dark, two intermediate and one pale offspring per four",
+                        "Fewer offspring survive, but only whenever the parents are unrelated"
+                    ],
+                    "answer": 2,
+                    "explanation": "The intermediate offspring are heterozygous. Selfing them yields genotypes in a 1:2:1 ratio, and each has its own phenotype under incomplete dominance.",
+                    "passage": "In a plant, crossing pure dark and pure pale parents gives intermediate-coloured offspring. Those intermediate plants are then self-pollinated."
+                },
+                {
+                    "prompt": "Which inference best separates a single-gene disorder from a chromosome-number disorder in this example?",
+                    "options": [
+                        "Both results must be caused by identical additional copies of chromosome 21",
+                        "Family A is consistent with recessive inheritance at one gene, while family B shows a chromosome-number change",
+                        "Family A shows dominance in every generation, while family B shows incomplete dominance",
+                        "Both results show that all autosomes failed to segregate"
+                    ],
+                    "answer": 1,
+                    "explanation": "The recessive trait can appear with the normal number of chromosomes if both unaffected parents carry the allele. A third chromosome 21 is a direct chromosomal-number observation.",
+                    "passage": "Family A has unaffected parents and an affected child with a normal chromosome count and two copies of the same recessive gene variant. In case B, a karyotype shows a third copy of chromosome 21."
+                },
+                {
+                    "prompt": "What proportion of the tall offspring in this cross is expected to be homozygous at the height locus?",
+                    "options": [
+                        "1/3",
+                        "1/4",
+                        "1/2",
+                        "2/3"
+                    ],
+                    "answer": 0,
+                    "explanation": "The full offspring classes are 1 TT, 2 Tt and 1 tt. Among the three tall classes by proportion, only one is TT, giving 1/3.",
+                    "passage": "A complete-dominance model defines T as tall and t as short. Two Tt plants are crossed. The question concerns the tall subset only."
+                }
+            ]
+        }
     },
     {
         "title": "Molecular Basis of Inheritance",
-        "note_id": null,
+        "note_id": 184,
         "questions": [
             {
                 "prompt": "A double-stranded DNA sample contains 22% adenine. What percentage of its bases is guanine?",
@@ -247,11 +1098,221 @@
                 "answer": 2,
                 "explanation": "A degenerate code uses more than one codon for some amino acids. Each individual sense codon still specifies a particular amino acid in the standard code."
             }
-        ]
+        ],
+        "section": "Genetics and Evolution",
+        "topics": "DNA evidence and packaging, gene expression, genome projects and DNA fingerprints",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "What is a nucleosome?",
+                    "options": [
+                        "An RNA copy of a gene attached to a ribosome",
+                        "A pair of sister chromatids joined at a centromere",
+                        "A segment of DNA wrapped around a core of histone proteins",
+                        "A cluster of tRNAs carrying amino acids"
+                    ],
+                    "answer": 2,
+                    "explanation": "Histone proteins form a core that DNA wraps around. Repeated nucleosomes help package long eukaryotic DNA molecules into chromatin."
+                },
+                {
+                    "prompt": "Which base is normally found in RNA in place of thymine?",
+                    "options": [
+                        "Uracil",
+                        "Guanine",
+                        "Adenine",
+                        "Cytosine"
+                    ],
+                    "answer": 0,
+                    "explanation": "RNA normally contains uracil, which pairs with adenine. Adenine, guanine and cytosine occur in both DNA and RNA."
+                },
+                {
+                    "prompt": "What is produced directly when a gene is transcribed?",
+                    "options": [
+                        "A polypeptide",
+                        "A complete copy of the chromosome",
+                        "A pair of daughter cells",
+                        "An RNA molecule"
+                    ],
+                    "answer": 3,
+                    "explanation": "During transcription an RNA sequence is copied from a DNA template. For a protein-coding gene, translation later uses the message carried by its RNA."
+                },
+                {
+                    "prompt": "Which DNA region helps specify where transcription starts?",
+                    "options": [
+                        "The centromere",
+                        "The promoter",
+                        "The anticodon",
+                        "The stop codon"
+                    ],
+                    "answer": 1,
+                    "explanation": "A promoter helps position the transcription machinery. A stop codon instead tells the ribosome to finish translation."
+                },
+                {
+                    "prompt": "Which intracellular structure reads mRNA codons to build a polypeptide?",
+                    "options": [
+                        "A ribosome",
+                        "A nucleosome",
+                        "A lysosome",
+                        "A centriole"
+                    ],
+                    "answer": 0,
+                    "explanation": "A ribosome positions the mRNA and incoming tRNAs so amino acids are linked in the order specified by the codons."
+                },
+                {
+                    "prompt": "Why can the lengths of some repeated DNA regions differ among people?",
+                    "options": [
+                        "Every chromosome in a cell has a different genetic code.",
+                        "Each repeat is converted into a different protein during transcription.",
+                        "Individuals can inherit different numbers of repeat units at the same region.",
+                        "The order of the four DNA bases changes each time a sample is stored."
+                    ],
+                    "answer": 2,
+                    "explanation": "Variable numbers of repeat units produce different lengths at the same region. The combined pattern from several regions can help distinguish DNA samples."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "One strand of a DNA fragment reads 5′-AGTC-3′. Which complementary strand is shown in its correct orientation alongside it?",
+                    "options": [
+                        "5′-TCAG-3′",
+                        "3′-TCAG-5′",
+                        "3′-AGTC-5′",
+                        "3′-UCAG-5′"
+                    ],
+                    "answer": 1,
+                    "explanation": "A pairs with T, and G pairs with C. The opposite strand also runs antiparallel, so it is labelled 3′ on the left and 5′ on the right."
+                },
+                {
+                    "prompt": "An mRNA codon is written as 5′-UGG-3′. Which tRNA anticodon can pair with it in the indicated orientation?",
+                    "options": [
+                        "3′-TCC-5′",
+                        "3′-UGG-5′",
+                        "3′-ACC-5′",
+                        "3′-GGA-5′"
+                    ],
+                    "answer": 2,
+                    "explanation": "The anticodon pairs in the opposite direction to the codon, with A pairing with U and each C pairing with G."
+                },
+                {
+                    "prompt": "At a replication fork, one template runs 5′ to 3′ in the direction the fork opens. How is the new strand built on that template?",
+                    "options": [
+                        "The new strand is built in short fragments and later joined.",
+                        "The new strand is synthesised continuously in the 3′ to 5′ direction.",
+                        "The template is copied as RNA with no DNA synthesis.",
+                        "The template is copied only after both parental strands have disappeared."
+                    ],
+                    "answer": 0,
+                    "explanation": "New DNA is always made in the 5′ to 3′ direction. On the lagging strand that means synthesis proceeds in fragments, which are then joined."
+                },
+                {
+                    "prompt": "A coding substitution changes the mRNA codon GAA to GAG. Both specify glutamate. What is the direct result for this codon?",
+                    "options": [
+                        "Translation ends at that codon.",
+                        "One extra amino acid is added to the polypeptide.",
+                        "The ribosome shifts the reading frame by one base.",
+                        "The amino acid remains glutamate."
+                    ],
+                    "answer": 3,
+                    "explanation": "This substitution is synonymous. It alters one base in the codon without changing the encoded amino acid or the grouping of later codons."
+                },
+                {
+                    "prompt": "The lac repressor can bind the operator, and no lactose is available in the standard textbook model. What happens to transcription of the lac structural genes?",
+                    "options": [
+                        "It rises because the repressor recruits ribosomes to the operator.",
+                        "It rises because the operator is translated in place of the structural genes.",
+                        "It stays low because the bound repressor obstructs transcription.",
+                        "It stays high because the repressor binds only after lactose appears."
+                    ],
+                    "answer": 2,
+                    "explanation": "In the basic negative-control model, absence of the inducer lets the repressor occupy the operator. This keeps structural-gene transcription low."
+                },
+                {
+                    "prompt": "A rice reference genome is available, and a researcher wants to locate a gene sequence on a rice chromosome. Which use of the reference is appropriate?",
+                    "options": [
+                        "Read the gene’s activity directly from its chromosome number.",
+                        "Compare the sequence with the reference and record where it matches.",
+                        "Use the reference to infer that all rice varieties have identical sequences.",
+                        "Use the chromosome label alone to determine the protein’s shape."
+                    ],
+                    "answer": 1,
+                    "explanation": "A reference sequence can help map genes and compare DNA. It does not by itself measure expression, and varieties can differ in sequence."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "In a classroom model, every DNA molecule initially has two heavy-labelled strands. After transfer to light-labelled conditions and three complete rounds of semiconservative replication, which DNA molecules remain?",
+                    "options": [
+                        "50% have one heavy and one light strand, and 50% have two light strands.",
+                        "25% have two heavy strands, and 75% have two light strands.",
+                        "All have one heavy and one light strand.",
+                        "25% have one heavy and one light strand, and 75% have two light strands."
+                    ],
+                    "answer": 3,
+                    "explanation": "Starting from one double helix gives eight molecules after three rounds. Its two original heavy strands persist in two separate hybrids, so 2 out of 8 molecules are hybrid and the rest are fully light."
+                },
+                {
+                    "prompt": "A template strand reads 3′-TAC GAA CCT ATT-5′. What polypeptide is made from the resulting mRNA, starting at the first codon?",
+                    "options": [
+                        "Met–Glu–Pro",
+                        "Met–Leu–Gly",
+                        "Tyr–Glu–Pro–Ile",
+                        "Met–Leu–Gly–Val"
+                    ],
+                    "answer": 1,
+                    "explanation": "The template is complementary to the mRNA, yielding 5′-AUG CUU GGA UAA-3′. The first three codons encode Met, Leu and Gly, and UAA ends translation.",
+                    "passage": "Mini genetic-code key: AUG = Met (start), CUU = Leu, GGA = Gly, UAA = stop, GAA = Glu, CCU = Pro."
+                },
+                {
+                    "prompt": "A proofreading exercise compares an original mRNA with a variant missing its fourth base. Which comparison correctly diagnoses the earliest difference and its cause?",
+                    "options": [
+                        "Both start with AUG, but a shift in codon grouping makes the next codon UAA, an early stop.",
+                        "Both have the same second codon because one deletion cannot affect grouping.",
+                        "The start codon changes first because any deletion shifts all preceding codons.",
+                        "The variant reads the second codon as GUA because the fourth base remains at the start of that codon."
+                    ],
+                    "answer": 0,
+                    "explanation": "Removing the G immediately after AUG changes the next codon from GUA to UAA. Grouping from the intact start codon reveals both a frameshift and the introduction of an early stop.",
+                    "passage": "Original mRNA: 5′-AUGGUAAACGGU-3′. The ribosome starts at the displayed AUG."
+                },
+                {
+                    "prompt": "A child inherits one allele per DNA repeat locus from each parent. A known parent has alleles 3/5, 7/8 and 2/4. The child has 5/6, 7/9 and 2/3 at the same loci. Which second-parent profile is compatible at all three loci?",
+                    "options": [
+                        "5/6, 7/8, 3/9",
+                        "4/6, 9/10, 2/4",
+                        "6/8, 4/9, 3/7",
+                        "3/5, 4/9, 3/6"
+                    ],
+                    "answer": 2,
+                    "explanation": "The known parent can account for 5, 7 and 2. The other parent must carry 6, 9 and 3 respectively. Matching at these loci shows compatibility, not proof of identity."
+                },
+                {
+                    "prompt": "In a textbook lac operon model, cell X has a normal repressor and no lactose. Cell Y has a repressor unable to bind the operator and no lactose. Why can Y show more lac transcription than X?",
+                    "options": [
+                        "Only Y can make lactose because the operator has become a coding gene.",
+                        "Only X retains repression because its repressor can occupy the operator.",
+                        "X retains repression because its ribosomes are unable to read any mRNA.",
+                        "Y cannot transcribe lac genes because the repressor must bind before transcription starts."
+                    ],
+                    "answer": 1,
+                    "explanation": "Neither cell has the inducer. Removing the repressor’s ability to bind the operator breaks negative regulation in Y, whereas X can still block transcription."
+                },
+                {
+                    "prompt": "Cells from two tissues of the same plant show identical coding DNA for one gene, but leaf cells contain abundant transcript while root cells contain little. What is the strongest conclusion?",
+                    "options": [
+                        "The root cells have lost the gene because the RNA signal is small.",
+                        "Leaf cells must have inherited another genetic code.",
+                        "The result proves the protein is completely absent in roots.",
+                        "The tissues differ in RNA abundance, which may reflect transcription or RNA turnover."
+                    ],
+                    "answer": 3,
+                    "explanation": "Equal coding sequence does not require equal expression. The RNA observation supports a difference in RNA abundance, but cannot independently establish how much protein each tissue contains."
+                }
+            ]
+        }
     },
     {
         "title": "Evolution",
-        "note_id": null,
+        "note_id": 184,
         "questions": [
             {
                 "prompt": "A population is in Hardy–Weinberg equilibrium for two alleles at one locus, and 36% of individuals are homozygous for the recessive allele. What heterozygote frequency is expected?",
@@ -297,7 +1358,215 @@
                 "answer": 1,
                 "explanation": "A sudden reduction in population size can leave a chance sample of the original alleles. This form of genetic drift is called a bottleneck effect."
             }
-        ]
+        ],
+        "section": "Genetics and Evolution",
+        "topics": "Origins of life, evidence, evolutionary mechanisms and human evolution",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "What do fossils provide direct evidence of?",
+                    "options": [
+                        "Organisms that lived in the past",
+                        "The exact allele frequencies of all modern species",
+                        "The future adaptations of a living population",
+                        "The mating behaviour of every extinct animal"
+                    ],
+                    "answer": 0,
+                    "explanation": "Fossils preserve traces or remains of past organisms. Their features and geological context can help reconstruct patterns of evolutionary change."
+                },
+                {
+                    "prompt": "What is gene flow?",
+                    "options": [
+                        "The loss of alleles solely because a population is small",
+                        "The formation of new alleles by changes in DNA sequence",
+                        "The copying of RNA into a polypeptide",
+                        "The transfer of alleles between populations through movement and reproduction"
+                    ],
+                    "answer": 3,
+                    "explanation": "Gene flow occurs when individuals or their gametes contribute alleles to another population. Simply moving without reproducing need not change the recipient gene pool."
+                },
+                {
+                    "prompt": "What does adaptive radiation involve?",
+                    "options": [
+                        "Unrelated species converging on one common trait",
+                        "A single individual acquiring several heritable traits during its lifetime",
+                        "One ancestral lineage diversifying into forms suited to different ecological roles",
+                        "A population losing every allele except one by chance"
+                    ],
+                    "answer": 2,
+                    "explanation": "When descendants of one lineage occupy different ecological niches, their adaptations can diverge. This yields several related forms from a common ancestor."
+                },
+                {
+                    "prompt": "Which two processes generate or reshuffle the heritable variation considered in the modern synthesis?",
+                    "options": [
+                        "Training and habituation",
+                        "Mutation and recombination",
+                        "Competitive exclusion and digestion",
+                        "Metamorphosis and respiration"
+                    ],
+                    "answer": 1,
+                    "explanation": "Mutation can create new alleles. Recombination reshuffles existing alleles into new combinations that selection can act on."
+                },
+                {
+                    "prompt": "Which observation can be used as molecular evidence of common ancestry?",
+                    "options": [
+                        "Equal body mass on a single day",
+                        "Living at the same altitude",
+                        "Sharing a common predator",
+                        "Similarity in corresponding DNA sequences"
+                    ],
+                    "answer": 3,
+                    "explanation": "Inherited DNA sequences can retain similarities after lineages split. Comparing corresponding regions adds evidence that is independent of appearance or habitat."
+                },
+                {
+                    "prompt": "Which type of selection favours intermediate values of a heritable trait over both extremes?",
+                    "options": [
+                        "Directional selection",
+                        "Disruptive selection",
+                        "Stabilising selection",
+                        "Genetic drift"
+                    ],
+                    "answer": 2,
+                    "explanation": "Stabilising selection removes extremes more often than intermediate forms, tending to reduce variation around the favoured value."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "On two distant islands, unrelated plant groups have thick, water-storing stems. Their closest relatives have thinner stems. Which explanation best fits the pattern?",
+                    "options": [
+                        "The modern island species both evolved from whichever island was discovered first.",
+                        "The water-storing structures prove the two groups are each other’s closest relatives.",
+                        "Similar dry conditions independently favoured similar adaptations.",
+                        "The plants developed the trait only when they noticed water becoming scarce."
+                    ],
+                    "answer": 2,
+                    "explanation": "Similar pressures can lead unrelated lineages to evolve similar functions. This is convergent evolution, and similarity alone need not indicate close ancestry."
+                },
+                {
+                    "prompt": "An established island population acquires an allele absent from all sampled island ancestors only after fertile mainland individuals arrive and reproduce. Which process best accounts for its appearance in the island gene pool?",
+                    "options": [
+                        "Stabilising selection",
+                        "Gene flow",
+                        "Genetic drift with no migration",
+                        "Adaptive radiation"
+                    ],
+                    "answer": 1,
+                    "explanation": "The key evidence is that reproducing migrants carried the allele between populations. Selection or drift may affect its later frequency, but the observed transfer is gene flow."
+                },
+                {
+                    "prompt": "A model population is in Hardy–Weinberg equilibrium at a locus with alleles A and a. If the frequency of A is 0.8, what fraction of individuals is expected to be Aa?",
+                    "options": [
+                        "0.16",
+                        "0.20",
+                        "0.64",
+                        "0.32"
+                    ],
+                    "answer": 3,
+                    "explanation": "The a frequency is 1 − 0.8 = 0.2. The expected heterozygote frequency is 2pq = 2 × 0.8 × 0.2 = 0.32."
+                },
+                {
+                    "prompt": "A study inspired by the Miller–Urey work detected organic molecules after simulating part of a proposed early-Earth environment. Which statement follows?",
+                    "options": [
+                        "Organic building blocks can form from simpler substances under the conditions modelled.",
+                        "The study produced a living cell able to reproduce.",
+                        "The study proved the exact atmospheric composition of early Earth.",
+                        "All molecules produced must also have existed on Earth at that time."
+                    ],
+                    "answer": 0,
+                    "explanation": "The model demonstrates one plausible route to organic building blocks. It does not show that life emerged in the experiment or settle which conditions actually prevailed."
+                },
+                {
+                    "prompt": "Fossils attributed to two early hominin species occur in deposits of overlapping ages. What does that undermine?",
+                    "options": [
+                        "The idea that different hominin species can share a common ancestor",
+                        "The claim that every hominin species immediately replaced the previous one in a single line",
+                        "The possibility that one species developed traits at different times",
+                        "The inference that fossil layers have a geological age"
+                    ],
+                    "answer": 1,
+                    "explanation": "Overlapping ages allow lineages to have coexisted. Human evolution is therefore better represented by branching lineages than by a single mandatory succession."
+                },
+                {
+                    "prompt": "Beetles can inherit light or dark colour. After a habitat darkens, dark beetles leave more surviving offspring than light beetles over several generations. Which pattern is predicted?",
+                    "options": [
+                        "The light allele must vanish after the first generation.",
+                        "Light adults will change the inherited colour they passed to earlier offspring.",
+                        "The dark-colour allele can become more common by directional selection.",
+                        "The ratio must return to the original value once the dark allele becomes common."
+                    ],
+                    "answer": 2,
+                    "explanation": "Consistent reproductive advantage for one heritable variant changes the direction of selection. An increasing dark allele frequency does not require immediate loss of the light allele."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "In a diploid population of 100 animals, 49 are AA, 42 are Aa and 9 are aa. Ten immigrants, all aa, join before random breeding. What is the expected frequency of aa among their offspring under Hardy–Weinberg assumptions?",
+                    "options": [
+                        "9.0%",
+                        "Approximately 13.2%",
+                        "17.3%",
+                        "36.4%"
+                    ],
+                    "answer": 1,
+                    "explanation": "The original group carries 42 + 2 × 9 = 60 a copies. Immigrants add 20, giving q = 80/220 ≈ 0.364. Random mating gives q² ≈ 0.132. The observed 19/110 before mating is not the offspring expectation."
+                },
+                {
+                    "prompt": "A population consists of 50 small-beaked, 100 medium-beaked and 50 large-beaked adults. Average surviving offspring per adult are 3, 1 and 3 respectively. Which calculation supports disruptive selection?",
+                    "options": [
+                        "The two extremes produce 300 of 400 surviving offspring despite being only half the adults.",
+                        "The intermediate form produces twice as many offspring per adult as either extreme.",
+                        "The large extreme alone produces 300 of 400 offspring.",
+                        "The three groups contribute equally because each has the same per-adult success."
+                    ],
+                    "answer": 0,
+                    "explanation": "Each extreme contributes 50 × 3 = 150, while the intermediate group contributes 100 × 1 = 100. Both extremes have higher reproductive success per adult than the intermediate population."
+                },
+                {
+                    "prompt": "Four populations begin at the same allele frequency. After a storm, each of two isolated groups contains only six survivors; their allele frequencies shift in opposite directions. Two much larger groups barely change. Which interpretation is best?",
+                    "options": [
+                        "Directional selection must have acted in the same direction in all groups.",
+                        "All groups gained the same alleles through migration.",
+                        "A chance bottleneck caused stronger drift in the small groups.",
+                        "Disruptive selection changed the allele frequencies because small groups cannot inherit alleles."
+                    ],
+                    "answer": 2,
+                    "explanation": "A large difference in the direction of change across similarly affected small groups fits random sampling in bottlenecks. Drift has a stronger effect when few individuals contribute to the next generation."
+                },
+                {
+                    "prompt": "Winged groups X and Y share a flight adaptation, but X and the wingless group Z have far fewer differences across corresponding DNA regions. Which evolutionary explanation best fits both observations?",
+                    "options": [
+                        "X and Y must be closest relatives because any shared adaptation outweighs multiple DNA regions.",
+                        "Related species must have identical external features, so one observation must be discarded.",
+                        "Z must be a direct ancestor of X because it has no wings.",
+                        "X and Z are closer relatives, while wings may have evolved separately in X and Y."
+                    ],
+                    "answer": 3,
+                    "explanation": "Multiple corresponding DNA regions can indicate the closer relationship between X and Z. The similar function in X and Y can be explained by convergence rather than a close common origin for the two wings."
+                },
+                {
+                    "prompt": "Five island birds descend from an ancestral colonist and now use five different food niches. A separate mainland bird has a beak similar to one island species, but DNA places it outside the island group. What explains the two patterns together?",
+                    "options": [
+                        "Adaptive radiation within the islands and convergence between the similar island and mainland beaks",
+                        "Convergence among all island birds and migration as the only possible cause of the similar mainland beak",
+                        "Stabilising selection among island birds and identical recent ancestry between the two similar beaks",
+                        "One unchanged ancestral niche on the islands and a separate adaptive radiation within the single mainland species"
+                    ],
+                    "answer": 0,
+                    "explanation": "The island group shares ancestry and diversified across different resources. Similar beaks can arise independently in unrelated lineages that use similar food."
+                },
+                {
+                    "prompt": "A population starts with frequencies AA = 0.36, Aa = 0.48 and aa = 0.16. A new condition causes none of the aa individuals to reproduce, while both other genotypes have equal reproductive success. What is the approximate frequency of a in the breeding group?",
+                    "options": [
+                        "0.240",
+                        "0.286",
+                        "0.400",
+                        "0.160"
+                    ],
+                    "answer": 1,
+                    "explanation": "After excluding aa, the breeding group contains 0.84 of the original population. Each heterozygote contributes one a copy, so q = 0.48/(2 × 0.84) ≈ 0.286. A recessive allele can persist in heterozygotes even if recessive homozygotes do not reproduce."
+                }
+            ]
+        }
     },
     {
         "title": "Human Health and Diseases",
@@ -347,7 +1616,219 @@
                 "answer": 1,
                 "explanation": "Malignant cells can invade nearby tissue and can spread elsewhere in the body. Benign tumours remain localised."
             }
-        ]
+        ],
+        "section": "Biology and Human Welfare",
+        "topics": "Pathogens and prevention, immunity and vaccines, HIV, cancer and substance use",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which organism causes malaria?",
+                    "options": [
+                        "A fungus of the genus Trichophyton",
+                        "A bacterium of the genus Salmonella",
+                        "A virus of the genus Enterovirus",
+                        "A protozoan of the genus Plasmodium"
+                    ],
+                    "answer": 3,
+                    "explanation": "Malaria is caused by Plasmodium parasites. An infected female Anopheles mosquito can transmit the parasite; the mosquito is the vector, not the pathogen."
+                },
+                {
+                    "prompt": "Which type of organism causes ringworm?",
+                    "options": [
+                        "A roundworm",
+                        "A bacterium",
+                        "A fungus",
+                        "A protozoan"
+                    ],
+                    "answer": 2,
+                    "explanation": "Ringworm is a fungal infection of keratin-containing tissues such as the skin. The name refers to the shape of some lesions, not to a parasitic worm."
+                },
+                {
+                    "prompt": "What is an antigen in the context of adaptive immunity?",
+                    "options": [
+                        "A hormone that causes all antibodies to disappear",
+                        "A molecular feature specifically recognised by antibodies or immune-cell receptors",
+                        "A cell that produces every class of antibody",
+                        "A blood vessel that carries immune cells"
+                    ],
+                    "answer": 1,
+                    "explanation": "Adaptive immune recognition is specific to molecular features called antigens. An antigen can come from a pathogen, but the entire organism is not required for recognition."
+                },
+                {
+                    "prompt": "Which cells produce most of the antibodies released during an adaptive immune response?",
+                    "options": [
+                        "Plasma cells derived from B lymphocytes",
+                        "Red blood cells",
+                        "Platelets",
+                        "Skin cells"
+                    ],
+                    "answer": 0,
+                    "explanation": "Activated B lymphocytes can differentiate into plasma cells. These cells secrete antibodies with specificity for the recognised antigen."
+                },
+                {
+                    "prompt": "Which immune cells are principally depleted during untreated HIV infection?",
+                    "options": [
+                        "Red blood cells",
+                        "Platelets",
+                        "CD4 helper T cells",
+                        "Antibody-secreting plasma cells only"
+                    ],
+                    "answer": 2,
+                    "explanation": "HIV targets cells including CD4 helper T cells. Their depletion weakens coordination of immune responses and raises susceptibility to opportunistic infections."
+                },
+                {
+                    "prompt": "In textbook discussions of substance use, what does tolerance mean?",
+                    "options": [
+                        "The initial effect always grows stronger with each exposure.",
+                        "Any substance is harmless if exposure happens only once.",
+                        "The person necessarily develops protective antibodies to the substance.",
+                        "The same amount produces a weaker effect after repeated use."
+                    ],
+                    "answer": 3,
+                    "explanation": "Tolerance describes a diminished effect after repeated exposure. It differs from withdrawal, which refers to symptoms that can occur when use is reduced or stopped."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A school poster groups dengue and chikungunya under vector-borne viral illnesses. What makes this grouping scientifically useful?",
+                    "options": [
+                        "Both illnesses are caused by viruses that can be transmitted by Aedes mosquitoes.",
+                        "Both are different names for infection by the same parasite.",
+                        "All mosquito-borne diseases have the same virus.",
+                        "Both primarily spread because drinking water contains parasitic worm eggs."
+                    ],
+                    "answer": 0,
+                    "explanation": "Dengue and chikungunya are distinct viral diseases, but they share an important type of mosquito vector. Malaria illustrates why mosquito transmission alone does not identify the pathogen type."
+                },
+                {
+                    "prompt": "A biology class compares diseases associated with contaminated food or water. Which pair belongs in that group?",
+                    "options": [
+                        "Dengue and chikungunya",
+                        "Malaria and lymphatic filariasis",
+                        "Typhoid and amoebiasis",
+                        "Ringworm and dengue"
+                    ],
+                    "answer": 2,
+                    "explanation": "Typhoid-causing bacteria and the parasite that causes amoebiasis can spread through faecally contaminated food or water. This shared route does not imply the two pathogens belong to the same group."
+                },
+                {
+                    "prompt": "A diagram shows a pathogen meeting mucus and beating cilia at the surface of the airways before any antigen-specific response. What defence is represented?",
+                    "options": [
+                        "A secondary antibody response",
+                        "A memory response from vaccinated B cells",
+                        "An example of passive immunity from a donor",
+                        "An innate physical and mechanical barrier"
+                    ],
+                    "answer": 3,
+                    "explanation": "Mucus can trap foreign particles while cilia help move them away. This first-line protection is present before antigen-specific immune memory develops."
+                },
+                {
+                    "prompt": "A chart compares two exposures to the same harmless antigen. Antibody levels begin to rise on day 7 after the first exposure and on day 2 after the second. What best explains the difference?",
+                    "options": [
+                        "Red blood cells began making antigen-specific antibodies.",
+                        "Memory cells formed after the first exposure allow a faster later response.",
+                        "The first exposure permanently removed all cells responding to the antigen.",
+                        "The second response is faster because adaptive immunity cannot recognise the same antigen twice."
+                    ],
+                    "answer": 1,
+                    "explanation": "The first adaptive response generates memory cells. On re-exposure they respond quickly, so the rise in specific antibodies begins earlier."
+                },
+                {
+                    "prompt": "Cells taken from a breast tumour are later found growing in a distant bone. Which process does the observation illustrate?",
+                    "options": [
+                        "Contact inhibition",
+                        "Passive immunity",
+                        "Vaccination",
+                        "Metastasis"
+                    ],
+                    "answer": 3,
+                    "explanation": "Metastasis occurs when cells from a malignant tumour spread and grow elsewhere. A local increase in tumour size alone would not demonstrate spread to a distant site."
+                },
+                {
+                    "prompt": "A prevention lesson compares lymphatic filariasis and ascariasis. What distinction supports teaching separate routes of transmission?",
+                    "options": [
+                        "Mosquitoes can transmit filarial parasites, whereas Ascaris can spread through ingestion of eggs.",
+                        "Both spread exclusively through the same mosquito species.",
+                        "Filarial parasites spread only through casual contact, whereas Ascaris always requires a mosquito vector.",
+                        "Ascariasis and filariasis are two names for the same infection."
+                    ],
+                    "answer": 0,
+                    "explanation": "Both conditions involve parasitic worms, but the routes differ. Filariasis involves a mosquito vector, while Ascaris eggs can be ingested from contaminated material."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Two classroom models simulate protection against the same antigen. Model A shows antibodies immediately, then a steady fall and no response on re-exposure. Model B rises slowly at first, then shows a much faster rise after re-exposure. Which explanation fits both patterns?",
+                    "options": [
+                        "A shows vaccination with strong memory, while B shows passive transfer.",
+                        "Both show passive immunity because antibody levels rise in both models.",
+                        "A shows passive transfer, while B shows an active response with immune memory.",
+                        "Both show innate immunity because all antibody responses precede antigen exposure."
+                    ],
+                    "answer": 2,
+                    "explanation": "An immediate, declining supply is consistent with transferred antibodies, which do not by themselves generate memory. The delayed initial rise and faster recall in B fit an active adaptive response."
+                },
+                {
+                    "prompt": "Which intervention addresses a plausible route shared by both locations with high case rates, and which extra evidence would strengthen the conclusion?",
+                    "options": [
+                        "Focus on mosquito exposure because both zero-case locations mentioned clean water.",
+                        "Exclude food and water as possible causes because the groups were observed in different places.",
+                        "Conclude that proximity to any pond is the cause without studying shared exposures.",
+                        "Check the shared water supply and test whether illness rates fall after contamination is corrected."
+                    ],
+                    "answer": 3,
+                    "explanation": "The high-rate groups share one water source despite their different locations. Inspecting that source and comparing rates over time adds evidence, although the class data alone cannot prove causation.",
+                    "passage": "Fictional school dataset: 12 of 60 students in Room A and 18 of 90 in Room B had a gastrointestinal illness. Both used the same drinking-water tank. In Rooms C and D, which used a different supply, 0 of 150 students were reported ill. Only Room B is near a pond."
+                },
+                {
+                    "prompt": "Which interpretation best connects the observations in this hypothetical immune-system record?",
+                    "options": [
+                        "Loss of helper T cells can weaken coordination of adaptive immunity and help explain the increase in opportunistic infections.",
+                        "Stable red-cell counts show that antigen-specific immune responses must be normal.",
+                        "Increasing opportunistic infections show that red blood cells have become antibody-producing cells.",
+                        "The CD4 decline shows that a person cannot have an opportunistic infection unless all immune cells are lost."
+                    ],
+                    "answer": 0,
+                    "explanation": "CD4 helper T cells coordinate parts of adaptive immunity. A decline can therefore leave a person more susceptible to other infections even when an unrelated measure such as red-cell count does not change.",
+                    "passage": "In a fictional untreated HIV observation, CD4 helper T cells fall over time, red blood cells remain stable, and opportunistic infections become more frequent."
+                },
+                {
+                    "prompt": "Which conclusion uses both experimental observations without assuming more than the evidence supports?",
+                    "options": [
+                        "Cell group X has lost growth restraint and has already spread.",
+                        "Cell group Y has lost normal growth restraint, but the data do not show it can spread to a distant tissue.",
+                        "The evidence proves that group Y metastasised because some cells grew beyond a single layer.",
+                        "Both groups must grow identically because both began at the same density."
+                    ],
+                    "answer": 1,
+                    "explanation": "Continuing to divide after crowding is consistent with reduced contact inhibition. Metastasis would require additional evidence of cells spreading to and establishing growth in a different location.",
+                    "passage": "In a classroom model, groups X and Y start at equal density. Once cells make contact, X forms a single sheet and stops dividing, whereas Y continues dividing into stacked layers. No distant tissue is observed."
+                },
+                {
+                    "prompt": "A lesson describes two fictional mosquito-borne diseases. What can the final numbers support?",
+                    "options": [
+                        "An intervention that limits contact with the shared vector can affect both diseases even though their pathogens differ.",
+                        "The contribution of the vectors is identical in every location because both diseases declined.",
+                        "The two diseases must be the same infection because both counts fell.",
+                        "The intervention changed the pathogen of disease B into the pathogen of disease A."
+                    ],
+                    "answer": 0,
+                    "explanation": "The cases of both diseases fall while both remain associated with the same vector. A pathway upstream of the distinct pathogens can affect exposure to both, though the before-and-after figures alone cannot rule out other causes.",
+                    "passage": "The same mosquito species transmits two different viruses. After a fictional town reduces its mosquito breeding sites, recorded cases change from 100 to 40 for disease A and from 60 to 30 for disease B."
+                },
+                {
+                    "prompt": "A case discussion reports that a fictional teenager needs increasing amounts of a substance to feel the previous effect and becomes unwell when its use suddenly stops. Which distinction explains both observations?",
+                    "options": [
+                        "Both observations indicate adaptive immunity against an infectious disease.",
+                        "Needing a larger amount is withdrawal, and symptoms after stopping are tolerance.",
+                        "A weaker effect at the previous amount indicates tolerance, and symptoms on stopping are consistent with withdrawal.",
+                        "The need for a larger amount shows that repeated exposure made the substance harmless."
+                    ],
+                    "answer": 2,
+                    "explanation": "The first observation reflects a changed response during continued exposure. The second describes symptoms after reducing or stopping exposure; the two concepts can occur together."
+                }
+            ]
+        }
     },
     {
         "title": "Microbes in Human Welfare",
@@ -397,7 +1878,215 @@
                 "answer": 0,
                 "explanation": "When susceptible bacteria are killed or inhibited, resistant bacteria are more likely to survive. Avoiding unnecessary use reduces this selection pressure."
             }
-        ]
+        ],
+        "section": "Biology and Human Welfare",
+        "topics": "Food fermentation, useful microbial products, sewage treatment and sustainable agriculture",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which gas makes bread dough rise during yeast fermentation?",
+                    "options": [
+                        "Carbon dioxide",
+                        "Oxygen",
+                        "Nitrogen",
+                        "Hydrogen sulfide"
+                    ],
+                    "answer": 0,
+                    "explanation": "Yeast metabolism releases carbon dioxide. Gas bubbles expand within the dough, increasing its volume."
+                },
+                {
+                    "prompt": "What is a floc in secondary sewage treatment?",
+                    "options": [
+                        "A layer of floating plastics",
+                        "A mineral precipitate formed without organisms",
+                        "A pure culture used to make curd",
+                        "A clump of bacteria associated with fungal filaments"
+                    ],
+                    "answer": 3,
+                    "explanation": "Microbial flocs aggregate bacterial cells and fungal filaments. The aggregates feed on organic matter and can settle out of treated water."
+                },
+                {
+                    "prompt": "Which group is chiefly responsible for methane generation in a biogas digester?",
+                    "options": [
+                        "Nitrifying bacteria",
+                        "Lactic acid bacteria",
+                        "Methanogens",
+                        "Yeasts used in baking"
+                    ],
+                    "answer": 2,
+                    "explanation": "Methanogens are archaea that make methane in oxygen-poor environments such as anaerobic digesters."
+                },
+                {
+                    "prompt": "Which microbial product was first obtained from a Penicillium mould?",
+                    "options": [
+                        "Ethanol",
+                        "Penicillin",
+                        "Biogas",
+                        "Citric acid from Aspergillus niger"
+                    ],
+                    "answer": 1,
+                    "explanation": "Penicillin is an antibiotic first discovered through the activity of a Penicillium mould. The other options are different products of microbial metabolism."
+                },
+                {
+                    "prompt": "What is the agricultural role of an organism used as a biofertiliser?",
+                    "options": [
+                        "It acts as a chemical fertiliser made in a factory.",
+                        "It improves the supply or uptake of plant nutrients.",
+                        "It removes all soil organisms competing with crops.",
+                        "It makes plant roots independent of water."
+                    ],
+                    "answer": 1,
+                    "explanation": "Biofertilisers use organisms or associations that improve plant nutrition, for example through nitrogen fixation or enhanced nutrient uptake."
+                },
+                {
+                    "prompt": "Which sugar is converted to lactic acid by bacteria during curd formation?",
+                    "options": [
+                        "Lactose",
+                        "Cellulose",
+                        "Starch",
+                        "Sucrose"
+                    ],
+                    "answer": 0,
+                    "explanation": "Lactic acid bacteria act on milk sugar, which is mainly lactose. The acid formed lowers the pH and promotes coagulation of milk proteins."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A wetland receives treated water with less biodegradable organic matter than before. What change in its incoming water is most likely, all else being equal?",
+                    "options": [
+                        "Higher biochemical oxygen demand",
+                        "Lower biochemical oxygen demand",
+                        "Higher oxygen demand with no change in organic matter",
+                        "No change in oxygen demand because BOD measures only salts"
+                    ],
+                    "answer": 1,
+                    "explanation": "Less biodegradable organic matter leaves microbes with less substrate to decompose, so they consume less oxygen in the BOD measurement."
+                },
+                {
+                    "prompt": "A legume grown in soil low in available nitrogen forms nodules with compatible bacteria. Which benefit best explains its improved growth?",
+                    "options": [
+                        "Biological fixation supplies nitrogen in forms the association can use.",
+                        "The nodules directly convert oxygen to phosphate.",
+                        "Nodule bacteria remove all nitrogen from plant tissues.",
+                        "The association replaces the root’s need for mineral uptake completely."
+                    ],
+                    "answer": 0,
+                    "explanation": "Nitrogen-fixing bacteria convert molecular nitrogen into forms that can enter plant nutrition, reducing dependence on nitrogen already available in the soil."
+                },
+                {
+                    "prompt": "A crop has poor phosphorus uptake. Which living association most directly helps with that problem?",
+                    "options": [
+                        "Methanogens in a closed digester",
+                        "Baker’s yeast on the leaves",
+                        "Lactic acid bacteria in milk",
+                        "Mycorrhizal fungi associated with the roots"
+                    ],
+                    "answer": 3,
+                    "explanation": "The fungal partner in a mycorrhiza extends the area from which roots can acquire nutrients, including poorly mobile phosphorus."
+                },
+                {
+                    "prompt": "Why does a wastewater plant settle and remove flocs after aeration?",
+                    "options": [
+                        "The settling step restores all the original dissolved organic matter.",
+                        "The flocs are screens designed to block stones before water reaches the plant.",
+                        "Much of the suspended microbial biomass can then be separated from the treated water.",
+                        "Settlement makes the bacteria produce oxygen for the incoming sewage."
+                    ],
+                    "answer": 2,
+                    "explanation": "Aeration promotes microbial decomposition of organic matter. The microbes aggregate into flocs that can settle, allowing clearer water to be separated."
+                },
+                {
+                    "prompt": "A farmer uses a naturally occurring organism that attacks a crop pest. Which practice does this illustrate?",
+                    "options": [
+                        "Biomagnification",
+                        "Nitrogen fixation",
+                        "Biological control",
+                        "Primary sewage treatment"
+                    ],
+                    "answer": 2,
+                    "explanation": "Biological control uses organisms to reduce pests or their effects. The intended benefit here is pest management."
+                },
+                {
+                    "prompt": "Why does ending fermentation earlier usually leave a food sample less sour, if everything else is the same?",
+                    "options": [
+                        "The microbes have had more time to decompose every acid.",
+                        "The microbes have had less time to produce organic acids.",
+                        "The original food has always become more acidic before any fermentation.",
+                        "Early fermentation converts acids into milk protein directly."
+                    ],
+                    "answer": 1,
+                    "explanation": "Organic acids accumulate during many food fermentations. A shorter period leaves less time for that accumulation."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Two effluents go through different treatment systems. System A changes BOD from 200 to 50 units. System B changes BOD from 500 to 100 units. Which comparison is correct?",
+                    "options": [
+                        "A has both the lower final BOD and the larger percentage reduction.",
+                        "B has both the lower final BOD and the larger percentage reduction.",
+                        "A has the lower final BOD, but B removes a larger percentage.",
+                        "B has the lower final BOD, but A removes a larger percentage."
+                    ],
+                    "answer": 2,
+                    "explanation": "A removes 150 ÷ 200 = 75% and finishes at 50. B removes 400 ÷ 500 = 80% and finishes at 100. Final BOD and percentage removal answer different questions."
+                },
+                {
+                    "prompt": "Two equal-volume incoming flows have BODs of 100 and 300 units. Assume their oxygen demands add and there is no treatment between mixing and measurement. Treatment then reduces the mixed BOD by 75%. What is the outlet BOD?",
+                    "options": [
+                        "25 units",
+                        "50 units",
+                        "75 units",
+                        "150 units"
+                    ],
+                    "answer": 1,
+                    "explanation": "Equal volumes give the average inlet BOD, (100 + 300) ÷ 2 = 200. After a 75% reduction, 25% remains, so the outlet is 50 units."
+                },
+                {
+                    "prompt": "A matched classroom dataset compares identical plants grown with and without mycorrhizae. In low-phosphorus soil, their average masses are 16 g and 8 g. In phosphorus-rich soil, they are 20 g and 19 g. Which conclusion best fits?",
+                    "options": [
+                        "The benefit is greatest where phosphorus is limiting.",
+                        "The fungus has the greatest growth benefit in phosphorus-rich soil.",
+                        "The fungus has no association with growth in either soil.",
+                        "The fungus makes both groups grow equally in low-phosphorus soil."
+                    ],
+                    "answer": 0,
+                    "explanation": "The fungal effect is 8 g under low phosphorus and only 1 g when phosphorus is plentiful. The pattern supports a stronger benefit when the nutrient is scarce."
+                },
+                {
+                    "prompt": "In a sewage-plant case study, large solids are removed normally, but outlet BOD stays unusually high after a loss of aeration. Which explanation best links the observations?",
+                    "options": [
+                        "Screens failed to trap dissolved oxygen, which the BOD test counts as organic matter.",
+                        "More methane automatically reduced BOD in the aerated tank.",
+                        "The storm changed dissolved organic matter into permanent oxygen reserves.",
+                        "Physical removal continued, while reduced activity of aerobic microbes left more biodegradable matter behind."
+                    ],
+                    "answer": 3,
+                    "explanation": "Removing large solids is a physical step. Effective aeration supports microorganisms that decompose much of the remaining biodegradable load."
+                },
+                {
+                    "prompt": "Two yeast-containing foods produce the same amount of carbon dioxide, but one dough rises more. What is the strongest inference?",
+                    "options": [
+                        "The larger dough necessarily contained twice as many yeast cells.",
+                        "Carbon dioxide cannot contribute to dough rising.",
+                        "The larger dough must have been more acidic than the smaller dough.",
+                        "Rise also depends on how well the dough matrix traps gas."
+                    ],
+                    "answer": 3,
+                    "explanation": "Total gas production is held constant. Different expansion can result from differences in the amount of gas retained by the dough."
+                },
+                {
+                    "prompt": "A comparison finds fewer pests in fields using biological control. Those fields also grew a different crop variety. What follow-up best separates the two effects?",
+                    "options": [
+                        "Compare only the two fields with the largest difference in yield.",
+                        "Measure rainfall only after removing all untreated plots.",
+                        "Compare each variety both with and without the biological control under comparable conditions.",
+                        "Assume that using any biological control creates identical pest counts."
+                    ],
+                    "answer": 2,
+                    "explanation": "Testing both varieties under both conditions distinguishes an effect of the crop variety from an effect of the biological control, and can reveal whether they interact."
+                }
+            ]
+        }
     },
     {
         "title": "Biotechnology - Principles and Processes",
@@ -447,7 +2136,215 @@
                 "answer": 1,
                 "explanation": "DNA stores information in the order of nucleotides. Proteins have a different chemical structure and are made of amino acids."
             }
-        ]
+        ],
+        "section": "Biotechnology and its Applications",
+        "topics": "Recombinant DNA, vectors, gene expression and interpreting molecular evidence",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "What is a vector in the context of recombinant DNA?",
+                    "options": [
+                        "A ribosome that assembles a polypeptide",
+                        "A lipid that stores energy",
+                        "A codon that signals the end of translation",
+                        "A DNA carrier used to carry an introduced DNA segment"
+                    ],
+                    "answer": 3,
+                    "explanation": "A vector is a DNA carrier. It can hold a DNA segment being studied and carry it in the context of a host system."
+                },
+                {
+                    "prompt": "Which class of enzyme joins DNA fragments by forming bonds in the DNA backbone?",
+                    "options": [
+                        "RNA polymerase",
+                        "A ribosomal peptidyl transferase",
+                        "DNA ligase",
+                        "A digestive protease"
+                    ],
+                    "answer": 2,
+                    "explanation": "DNA ligase joins DNA ends by forming phosphodiester bonds. The other choices act on RNA or proteins, or assemble proteins."
+                },
+                {
+                    "prompt": "What distinguishes a plasmid from the main bacterial chromosome in the textbook model?",
+                    "options": [
+                        "It is a small messenger RNA made only during translation.",
+                        "It is a separate DNA molecule that can replicate independently.",
+                        "It is a protein that coats the chromosome.",
+                        "It is the part of the cell wall nearest the chromosome."
+                    ],
+                    "answer": 1,
+                    "explanation": "Plasmids are separate DNA molecules. They carry their own replication information and can be maintained independently of the main chromosome."
+                },
+                {
+                    "prompt": "Why is the term recombinant DNA used for a DNA molecule containing linked segments from different sources?",
+                    "options": [
+                        "Segments that were originally separate are joined in one molecule.",
+                        "Its bases have all been replaced by amino acids.",
+                        "The molecule consists only of messenger RNA.",
+                        "Both source molecules necessarily had identical base sequences."
+                    ],
+                    "answer": 0,
+                    "explanation": "Recombinant DNA refers to the joining of DNA segments from different sources. DNA remains a nucleic acid after joining."
+                },
+                {
+                    "prompt": "Which concept explains why an introduced DNA segment might give rise to a new protein?",
+                    "options": [
+                        "Gene expression links information in DNA with the production of RNA and, for coding genes, protein.",
+                        "DNA is itself converted into amino acids one base at a time.",
+                        "Ribosomes copy proteins back into the bacterial chromosome.",
+                        "Only lipids determine amino acid sequences."
+                    ],
+                    "answer": 0,
+                    "explanation": "A coding DNA sequence supplies the information for an RNA transcript, which may then be translated into a protein."
+                },
+                {
+                    "prompt": "What general property allows gel electrophoresis to separate DNA fragments of different lengths?",
+                    "options": [
+                        "DNA turns into protein as it passes through the gel.",
+                        "DNA loses all of its charge when smaller fragments are present.",
+                        "All DNA fragments always stop in the same position.",
+                        "DNA fragments of different lengths move through the gel at different rates."
+                    ],
+                    "answer": 3,
+                    "explanation": "DNA is charged. In the textbook comparison, smaller fragments move more readily through the gel, producing bands at different positions."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A statement says an introduced coding sequence is present in a cell. Which direct observation would add evidence that the corresponding protein product is present?",
+                    "options": [
+                        "A reliable test detects that specific protein above its background level.",
+                        "A second test confirms only the same DNA sequence.",
+                        "The cell is measured and found to be larger than a dust particle.",
+                        "The sample contains DNA unrelated to the sequence."
+                    ],
+                    "answer": 0,
+                    "explanation": "Detecting the coding sequence establishes the presence of DNA. Evidence specific to the protein addresses a separate question about the product of expression."
+                },
+                {
+                    "prompt": "Two diagrams differ only in that one DNA carrier lacks the part responsible for making copies of the carrier. Which outcome does this difference most directly affect?",
+                    "options": [
+                        "The type of sugar found in DNA",
+                        "The definition of a codon on a transcript",
+                        "Whether all DNA is made from nucleotides",
+                        "Maintenance of the carrier as cells divide"
+                    ],
+                    "answer": 3,
+                    "explanation": "If a carrier cannot be copied, its DNA cannot reliably be passed on as cells divide. The chemistry of DNA itself is unchanged."
+                },
+                {
+                    "prompt": "An illustration shows one plasmid with an extra DNA segment and another containing only the original vector DNA. Which is recombinant in this comparison?",
+                    "options": [
+                        "Both plasmids, because every plasmid is automatically recombinant",
+                        "Only the original plasmid with no added segment",
+                        "The plasmid carrying the extra DNA segment",
+                        "Neither plasmid, because recombinant molecules must be proteins"
+                    ],
+                    "answer": 2,
+                    "explanation": "The illustration’s recombinant molecule unites the vector with an additional segment. An original vector diagram by itself shows no such joining."
+                },
+                {
+                    "prompt": "A band for sample A lies farther from the starting point than the band for sample B on the same DNA gel. In the ordinary textbook model, what does this suggest?",
+                    "options": [
+                        "The DNA fragment in A is longer than the one in B.",
+                        "The DNA fragment in A is shorter than the one in B.",
+                        "The bands must be proteins rather than DNA.",
+                        "Their lengths must always be equal because both are DNA."
+                    ],
+                    "answer": 1,
+                    "explanation": "On the same gel, smaller DNA fragments usually travel farther from the common start. Relative position can therefore support a relative size comparison."
+                },
+                {
+                    "prompt": "A restriction enzyme activity is shown in two cartoons. It recognises a particular pattern in one DNA drawing and ignores a different pattern in the other. What principle is illustrated?",
+                    "options": [
+                        "Restriction enzymes use DNA length alone to decide where to act.",
+                        "Recognition depends on a specific sequence pattern.",
+                        "All enzymes act at every bond in a DNA molecule.",
+                        "The enzyme distinguishes DNA from RNA solely by the colour in the cartoon."
+                    ],
+                    "answer": 1,
+                    "explanation": "A restriction enzyme’s specificity depends on a recognised sequence pattern. The drawing’s colours or overall scale do not supply that specificity."
+                },
+                {
+                    "prompt": "In a textbook diagram, a reporter is positive for a carrier feature shared by both an empty and a recombinant carrier. What can that reporter establish by itself?",
+                    "options": [
+                        "Evidence that the shared carrier feature is present",
+                        "Proof that the extra DNA segment is present",
+                        "Proof that the introduced protein has been made",
+                        "The base order of every DNA molecule in the sample"
+                    ],
+                    "answer": 0,
+                    "explanation": "A shared feature gives a positive signal in either case. To distinguish the cases, evidence must depend on the introduced DNA or the resulting product."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "A report lists three observations. Sample A has the introduced DNA, its RNA and the matching protein. B has the DNA and RNA but no detectable protein. C has the DNA only. In which sample does the evidence first stop supporting the DNA-to-RNA step?",
+                    "options": [
+                        "Sample A",
+                        "Sample C",
+                        "Sample B",
+                        "All three samples"
+                    ],
+                    "answer": 1,
+                    "explanation": "A and B both contain the RNA, supporting transcription. In C only the DNA was detected, so the report does not supply evidence of the RNA step in that sample."
+                },
+                {
+                    "prompt": "A series of bands for known DNA sizes gives distances of 12 mm for 600 units, 20 mm for 400 units and 29 mm for 200 units. A sample shows a band at 24 mm. What does this evidence establish?",
+                    "options": [
+                        "Its size is between 200 and 400 units, but the pattern alone does not identify its sequence.",
+                        "Its size is above 600 units and the full sequence is known.",
+                        "Its size is exactly 400 units because all intermediate bands are ignored.",
+                        "Both the exact size and the full sequence follow from one distance."
+                    ],
+                    "answer": 0,
+                    "explanation": "The band lies between the 400-unit and 200-unit markers. Migration estimates length against known markers, not the order of bases."
+                },
+                {
+                    "prompt": "Samples A, B and C each test positive for a carrier. A and B also test positive for the added DNA. A alone has a matching protein signal above background. Which summary is best supported?",
+                    "options": [
+                        "A and B necessarily contain equal amounts of matching protein.",
+                        "C is the only verified example of a carrier containing the added DNA.",
+                        "Carrier detection alone establishes protein production in all three samples.",
+                        "A is supported at the DNA and protein levels, B only at the DNA level, and C only for the carrier."
+                    ],
+                    "answer": 3,
+                    "explanation": "Each positive signal answers a different question. The carrier, the added DNA and a matching protein must be assessed separately."
+                },
+                {
+                    "prompt": "A report presents twice the amount of a target protein in group A as in group B. Group A also had twice as many cells, and the measures used are comparable. What is the strongest inference about average output per cell?",
+                    "options": [
+                        "Group A necessarily makes twice as much protein per cell.",
+                        "Group B necessarily makes twice as much protein per cell.",
+                        "The measurements are consistent with the same average output per cell.",
+                        "Both groups must make exactly the same total protein."
+                    ],
+                    "answer": 2,
+                    "explanation": "Dividing total measured protein by the number of cells cancels the twofold difference. A higher total is not necessarily higher output per cell."
+                },
+                {
+                    "prompt": "After repeated cell divisions, a diagram shows that a carrier-positive group falls from 80 out of 100 cells to 40 out of 100. Separately, protein signal per carrier-positive cell is the same at both points. What best explains a lower total protein signal?",
+                    "options": [
+                        "Every carrier-positive cell now makes half as much protein.",
+                        "The original group contained no carrier-positive cells.",
+                        "Fewer cells carry the DNA, while average output among carrier-positive cells stays the same.",
+                        "The protein signal is independent of how many cells produce it."
+                    ],
+                    "answer": 2,
+                    "explanation": "The carrier-positive count halves while output per positive cell is constant. The reduction in producers explains the lower total without requiring a change in output per producer."
+                },
+                {
+                    "prompt": "Two papers each report one DNA band of the same apparent size from different samples. One paper also verifies the order of bases across the region it claims to identify. Which claim is stronger?",
+                    "options": [
+                        "The first paper has stronger evidence because a single size measurement always identifies a DNA sequence.",
+                        "The second paper has stronger evidence for the region’s identity because matching band size alone is not sequence identity.",
+                        "Both papers demonstrate that every base in each sample’s genome is identical.",
+                        "Neither size nor sequence data can contribute any evidence about DNA identity."
+                    ],
+                    "answer": 1,
+                    "explanation": "Different DNA segments can have the same length. Checking the order of bases directly provides information that a length comparison cannot."
+                }
+            ]
+        }
     },
     {
         "title": "Biotechnology and its Applications",
@@ -497,11 +2394,219 @@
                 "answer": 1,
                 "explanation": "Stem cells can make more stem cells through self-renewal. Depending on the kind of stem cell, they can also develop into one or more specialized cell types."
             }
-        ]
+        ],
+        "section": "Biotechnology and its Applications",
+        "topics": "Health applications, stem cells, Bt crops, biosafety and biopiracy",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which widely used human hormone is made commercially with the aid of biotechnology?",
+                    "options": [
+                        "Starch",
+                        "Cellulose",
+                        "Insulin",
+                        "Cholesterol"
+                    ],
+                    "answer": 2,
+                    "explanation": "Recombinant human insulin is a textbook example of using biotechnology to produce a therapeutic protein. The other choices are not the peptide hormone insulin."
+                },
+                {
+                    "prompt": "What feature makes stem cells useful in studies of how tissues form?",
+                    "options": [
+                        "They cannot divide under any circumstances.",
+                        "They can renew themselves and differentiate into specialised cells.",
+                        "They all perform exactly the same function as mature nerve cells.",
+                        "They consist of DNA without a cell membrane."
+                    ],
+                    "answer": 1,
+                    "explanation": "Stem cells combine self-renewal with the ability to generate more specialised cell types. The range of possible cell types depends on the stem cell."
+                },
+                {
+                    "prompt": "What is the intended agricultural use of the Bt trait covered in the syllabus?",
+                    "options": [
+                        "Protection against particular insect pests",
+                        "Protection against all possible crop diseases",
+                        "Providing an unlimited water supply",
+                        "Making every soil nutrient unnecessary"
+                    ],
+                    "answer": 0,
+                    "explanation": "The textbook trait targets certain insect pests. Its effect depends on the pest and does not replace water, mineral nutrients or all other crop protection."
+                },
+                {
+                    "prompt": "Which term describes unfair commercial appropriation of traditional biological knowledge without appropriate consent or sharing of benefits?",
+                    "options": [
+                        "DNA replication",
+                        "Primary productivity",
+                        "Hybrid vigour",
+                        "Biopiracy"
+                    ],
+                    "answer": 3,
+                    "explanation": "Biopiracy concerns improper use of biological resources or related knowledge, including cases where the communities concerned are excluded from consent or benefit sharing."
+                },
+                {
+                    "prompt": "What does a biosafety assessment of a biotechnology product aim to evaluate?",
+                    "options": [
+                        "Only the retail price of the finished product",
+                        "Only the popularity of the product name",
+                        "Whether the producer has already made a profit",
+                        "Potential effects on people, other organisms and the environment"
+                    ],
+                    "answer": 3,
+                    "explanation": "Biosafety assessment considers potential risks and the strength of evidence about them across relevant conditions."
+                },
+                {
+                    "prompt": "What is the basic goal of gene therapy for a genetic disorder?",
+                    "options": [
+                        "To replace every gene in a person’s body",
+                        "To turn a protein into a chromosome",
+                        "To address a genetic cause in the relevant cells",
+                        "To prevent all inherited traits from being passed on"
+                    ],
+                    "answer": 2,
+                    "explanation": "Gene therapy aims to address a disease-related genetic function. Its scope depends on the condition, the tissue and the approach used."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A crop trait reduces damage from one caterpillar species, but a different pest still damages the crop. What does this show?",
+                    "options": [
+                        "The first caterpillar result must be false.",
+                        "All insect species must respond identically to the trait.",
+                        "The trait necessarily increases crop damage from every other pest.",
+                        "The trait’s protection is specific and should be assessed pest by pest."
+                    ],
+                    "answer": 3,
+                    "explanation": "A trait can affect one target insect while having little or no effect on another. The result cannot be extended to all pests."
+                },
+                {
+                    "prompt": "A team compares two stem-cell-derived cultures. One has markers typical of muscle cells and the other has markers typical of nerve cells. What process best accounts for the difference?",
+                    "options": [
+                        "Loss of all cellular identity",
+                        "Accumulation of only extracellular starch",
+                        "Differentiation into specialised cell types",
+                        "Conversion of each cell into a separate species"
+                    ],
+                    "answer": 2,
+                    "explanation": "Different patterns of specialised markers support differentiation. The two cultures represent distinct cellular identities."
+                },
+                {
+                    "prompt": "Why can a purified protein vaccine illustrate biotechnology even if the finished vaccine contains no live production organism?",
+                    "options": [
+                        "A product counts as biotechnology only if every production cell remains inside it.",
+                        "Biotechnology can be used to make a component that is then purified for use.",
+                        "Protein-based vaccines work only by supplying whole live organisms.",
+                        "The lack of live production cells means no biological process was involved."
+                    ],
+                    "answer": 1,
+                    "explanation": "The method of producing a vaccine component can involve biotechnology. The finished preparation need not contain the production organism."
+                },
+                {
+                    "prompt": "Why are transgenic animals used in some studies of how particular genes affect development?",
+                    "options": [
+                        "Researchers can compare characteristics associated with a defined genetic difference.",
+                        "Their results automatically describe every human patient.",
+                        "They cancel the need for controls or welfare safeguards.",
+                        "Genes cannot otherwise affect the development of an animal."
+                    ],
+                    "answer": 0,
+                    "explanation": "Comparisons can help reveal how a genetic difference relates to a trait. The relevance of any model depends on the study and proper controls."
+                },
+                {
+                    "prompt": "A student argues that buying the same plant from several suppliers settles every question about the use of a community’s traditional remedy. What important consideration remains?",
+                    "options": [
+                        "Consent and fair sharing of benefits linked to the traditional knowledge",
+                        "The number of leaves shown in a product advertisement",
+                        "Whether the product description includes a logo",
+                        "The colour of the suppliers’ packaging"
+                    ],
+                    "answer": 0,
+                    "explanation": "Access to a physical plant and use of knowledge about it are distinct. A responsible process also considers the community’s rights and role."
+                },
+                {
+                    "prompt": "A therapy aims to restore a missing protein in a particular tissue. What measure most directly relates to its intended biological effect?",
+                    "options": [
+                        "Whether unrelated tissues get larger",
+                        "Whether the product label lists a higher price",
+                        "Whether all other genes in the body disappear",
+                        "Whether the relevant tissue gains enough of the protein’s function"
+                    ],
+                    "answer": 3,
+                    "explanation": "The aim is to restore a particular function where it is needed. Changes unrelated to that function are not direct evidence of the intended effect."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "A classroom field study reports target-pest damage of 18% in conventional plots and 6% in Bt plots. A non-target insect is seen in 24 of 30 conventional plots and 24 of 30 Bt plots. Which conclusion fits both observations?",
+                    "options": [
+                        "The trial shows lower target damage and the same observed non-target presence, within these conditions.",
+                        "The trial proves the crop is safe for every non-target species worldwide.",
+                        "The non-target data show the insect disappeared from both plot types.",
+                        "The target data show that damage was three times higher in the Bt plots."
+                    ],
+                    "answer": 0,
+                    "explanation": "Target damage was 12 percentage points lower, while the measured non-target presence was identical in the two groups. One study cannot settle outcomes for all species or conditions."
+                },
+                {
+                    "prompt": "An intervention raises a missing enzyme’s activity from 10% to 55% of a reference value in the target tissue. Another tissue stays at 10%. A function that depends on the target tissue also improves. Which conclusion is best supported?",
+                    "options": [
+                        "The intervention fully restored the enzyme in every tissue.",
+                        "The target tissue improved without any detectable change in enzyme activity.",
+                        "The observations prove the effect continues for life.",
+                        "There is evidence of partial restoration in the target tissue, with no measured gain in the other tissue."
+                    ],
+                    "answer": 3,
+                    "explanation": "The target measure rose and the linked function improved, but 55% is below the reference value. The other tissue did not change in this report."
+                },
+                {
+                    "prompt": "A stem-cell study reports that 80 of 100 cells show a marker of the intended type, but a suitable function test succeeds in only 45 of the 100. Which interpretation is strongest?",
+                    "options": [
+                        "Every marker-positive cell must be functional solely because of the marker.",
+                        "No cells are specialised because fewer than half passed the function test.",
+                        "Marker expression and functional performance are different measures, and the 80% cannot be treated as 80% functional.",
+                        "The two percentages should be added to obtain 125% successful cells."
+                    ],
+                    "answer": 2,
+                    "explanation": "A marker indicates identity-related evidence, whereas a validated function test assesses performance. The measurements do not justify treating the two outcomes as equivalent."
+                },
+                {
+                    "prompt": "Across two matched field trials, a crop trait reduces target damage at both sites. Yield rises only at the site with severe pest pressure. Which explanation is most consistent with the pattern?",
+                    "options": [
+                        "Because damage falls at both sites, yield must rise by the same amount at both sites.",
+                        "Reducing pest damage can improve yield where damage is a major constraint, while yield may be limited by other factors elsewhere.",
+                        "The yield result proves the trait had no effect on pest damage anywhere.",
+                        "The presence of the trait removes every other limit on crop yield."
+                    ],
+                    "answer": 1,
+                    "explanation": "The data separate pest damage from yield. A successful change in one factor may have a smaller yield effect where that factor was not strongly limiting."
+                },
+                {
+                    "prompt": "A company's coating uses a plant preparation described by a local community, plus a new storage process the company developed. Which evaluation best distinguishes prior knowledge from the company's contribution?",
+                    "options": [
+                        "Treat every part of the preparation as new solely because the packaging is new.",
+                        "Document the community’s prior knowledge, assess the claimed contribution separately and consider consent and benefit sharing.",
+                        "Reject the existence of traditional knowledge because it was shared orally.",
+                        "Assume a storage innovation automatically transfers ownership of the underlying knowledge."
+                    ],
+                    "answer": 1,
+                    "explanation": "The known preparation and a claimed new process are separate contributions. Assessment should distinguish them and account for the community’s role."
+                },
+                {
+                    "prompt": "A study reports the same seed germination percentage for a biotechnology crop and a comparator in one environment, but no measurements of other organisms or locations. What is the appropriate biosafety conclusion?",
+                    "options": [
+                        "The result supports similarity for germination in that setting and leaves other environmental effects unanswered.",
+                        "Equal germination proves that every organism in the environment responds identically to both crops.",
+                        "The result already shows how both crops behave in all climates.",
+                        "Germination proves the absence of all long-term effects on ecosystems."
+                    ],
+                    "answer": 0,
+                    "explanation": "An observation supports claims about the endpoints and conditions actually measured. Broader biosafety conclusions need relevant additional evidence."
+                }
+            ]
+        }
     },
     {
         "title": "Organisms and Populations",
-        "note_id": null,
+        "note_id": 185,
         "questions": [
             {
                 "prompt": "A lichen partner supplies sugars through photosynthesis while the fungus provides shelter and helps retain moisture. Which interaction is illustrated?",
@@ -547,11 +2652,220 @@
                 "answer": 2,
                 "explanation": "A broad base in the age pyramid means many individuals are approaching reproductive age. That distribution is typical of an expanding population under similar demographic conditions."
             }
-        ]
+        ],
+        "section": "Ecology and Environment",
+        "topics": "Population growth, age structure, and interactions between species",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "What does a population’s birth rate measure?",
+                    "options": [
+                        "The total number of individuals born since the population first formed",
+                        "The number of individuals arriving from other areas per unit time",
+                        "The number of births per individual per unit time",
+                        "The fraction of individuals in the reproductive age group"
+                    ],
+                    "answer": 2,
+                    "explanation": "Birth rate relates new births to population size and a specified time period, so it can be compared between populations of different sizes."
+                },
+                {
+                    "prompt": "What does a population’s age distribution describe?",
+                    "options": [
+                        "The proportions of individuals in different age groups",
+                        "The ages at which only the oldest individuals died",
+                        "The number of species at each trophic level",
+                        "The seasonal pattern of migration into an area"
+                    ],
+                    "answer": 0,
+                    "explanation": "An age distribution describes how many individuals are in groups such as pre-reproductive, reproductive and post-reproductive age classes."
+                },
+                {
+                    "prompt": "Why does a population’s logistic growth slow near its carrying capacity?",
+                    "options": [
+                        "Individuals stop competing as resources become scarce.",
+                        "Carrying capacity is the maximum birth rate rather than a population size.",
+                        "The number of organisms added per unit time must keep increasing.",
+                        "Limited resources reduce the net increase in population size."
+                    ],
+                    "answer": 3,
+                    "explanation": "As the population approaches the size that available resources can support, the remaining room for population growth decreases."
+                },
+                {
+                    "prompt": "Which interaction occurs when a flea feeds on a dog and the dog is harmed?",
+                    "options": [
+                        "Mutualism",
+                        "Parasitism",
+                        "Competition",
+                        "Predation"
+                    ],
+                    "answer": 1,
+                    "explanation": "The flea benefits by gaining food while the host is harmed. The flea typically uses the living host as a food source without directly killing it."
+                },
+                {
+                    "prompt": "Which ecological interaction occurs when both species benefit from their association?",
+                    "options": [
+                        "Predation",
+                        "Competition",
+                        "Mutualism",
+                        "Parasitism"
+                    ],
+                    "answer": 2,
+                    "explanation": "Mutualism is a positive interaction for both partners. For example, a pollinator can obtain food while helping the plant reproduce."
+                },
+                {
+                    "prompt": "Which interaction occurs when two species reduce each other’s success by using the same limited food supply?",
+                    "options": [
+                        "Competition",
+                        "Parasitism",
+                        "Mutualism",
+                        "Predation"
+                    ],
+                    "answer": 0,
+                    "explanation": "Competition occurs when shared, limiting resources reduce the success of each species relative to its success when the other is absent."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "A pond starts the month with 80 fish. During the month there are 14 births and 6 deaths. No fish enter or leave. How many fish are present at month end?",
+                    "options": [
+                        "94",
+                        "88",
+                        "86",
+                        "72"
+                    ],
+                    "answer": 1,
+                    "explanation": "In a closed population, the net change is births minus deaths. The final population is 80 + 14 − 6 = 88."
+                },
+                {
+                    "prompt": "A woodland population contains 250 individuals at the start of a year and records 25 deaths. Using starting size as the denominator, what is the death rate?",
+                    "options": [
+                        "0.01 deaths per individual per year",
+                        "0.25 deaths per individual per year",
+                        "10 deaths per individual per year",
+                        "0.10 deaths per individual per year"
+                    ],
+                    "answer": 3,
+                    "explanation": "The death rate is 25 ÷ 250 = 0.10 deaths per individual per year. This is equivalent to 10 deaths per 100 individuals in that year."
+                },
+                {
+                    "prompt": "Which age profile gives a population the greatest potential to expand if survival and reproduction are otherwise comparable?",
+                    "options": [
+                        "60% pre-reproductive, 25% reproductive, 15% post-reproductive",
+                        "20% pre-reproductive, 30% reproductive, 50% post-reproductive",
+                        "15% pre-reproductive, 50% reproductive, 35% post-reproductive",
+                        "25% pre-reproductive, 25% reproductive, 50% post-reproductive"
+                    ],
+                    "answer": 0,
+                    "explanation": "A wide base of young individuals means many can enter the reproductive group in the years ahead. This predicts growth potential rather than guaranteed growth."
+                },
+                {
+                    "prompt": "When a native fish is kept alone in comparable ponds, it eats a wider range of prey and gains more weight. Its diet narrows after a second fish species that eats the same prey is present. Which explanation fits best?",
+                    "options": [
+                        "The second fish is a parasite living inside the native fish.",
+                        "Both species gain greater access to the same prey together.",
+                        "The two fish compete for shared prey.",
+                        "The native fish is competing with the prey for food."
+                    ],
+                    "answer": 2,
+                    "explanation": "The second fish uses part of the same food supply. The first fish performs better without it, supporting an effect of competition."
+                },
+                {
+                    "prompt": "Removing a grasshopper-eating bird from a small enclosed site is followed by an increase in grasshoppers. Across otherwise comparable sites, what does this pattern suggest?",
+                    "options": [
+                        "The bird had been pollinating the grasshoppers’ food plants.",
+                        "Predation by the bird was helping limit grasshopper abundance.",
+                        "Grasshoppers had been parasitising the bird.",
+                        "The grasshoppers depended on the bird for reproduction."
+                    ],
+                    "answer": 1,
+                    "explanation": "Removing a predator can reduce prey mortality. The increase is consistent with top-down control of prey abundance."
+                },
+                {
+                    "prompt": "Each newly divided population contains 50 organisms. Population P reaches 100 and then 200 at equal time intervals while resources are abundant. Which model best describes this phase?",
+                    "options": [
+                        "Logistic growth near carrying capacity",
+                        "A declining population",
+                        "A stable population at carrying capacity",
+                        "Exponential growth"
+                    ],
+                    "answer": 3,
+                    "explanation": "Equal time intervals produce equal proportional increases: both intervals represent doubling. That pattern is consistent with exponential growth."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Two closed colonies each produce some young. Colony P begins with 60 individuals, with 24 births and 15 deaths. Colony Q begins with 150 individuals, with 39 births and 21 deaths. Which has the greater proportional increase relative to its starting size?",
+                    "options": [
+                        "Q, because a gain of 18 is proportionally larger than a gain of 9.",
+                        "P, because its birth rate is lower than Q’s birth rate.",
+                        "The proportional increase is the same because both colonies grow.",
+                        "P, because it increases by 15% while Q increases by 12%."
+                    ],
+                    "answer": 3,
+                    "explanation": "P gains 24 − 15 = 9, giving 9 ÷ 60 = 15%. Q gains 39 − 21 = 18, giving 18 ÷ 150 = 12%. Absolute and proportional growth can rank populations differently."
+                },
+                {
+                    "prompt": "A population follows the logistic model. Its carrying capacity is 1,000 and its intrinsic growth rate is 0.40 per year. Which pair of annual growth rates does dN/dt = rN(1 − N/K) predict at N = 250 and N = 750?",
+                    "options": [
+                        "100 and 300 individuals per year",
+                        "25 and 225 individuals per year",
+                        "75 and 75 individuals per year",
+                        "75 and 225 individuals per year"
+                    ],
+                    "answer": 2,
+                    "explanation": "At N = 250, the rate is 0.40 × 250 × 0.75 = 75. At N = 750, it is 0.40 × 750 × 0.25 = 75. A larger population closer to capacity has less remaining opportunity for growth per individual."
+                },
+                {
+                    "prompt": "Two protected sites report the following deer counts. Which comparison is best supported if adult survival and fertility are similar?",
+                    "options": [
+                        "Site B has greater future growth potential because it has the same number of reproductive animals and more old animals.",
+                        "Site A has greater potential for future growth because more of its animals will soon enter the reproductive class.",
+                        "Both sites must have identical future growth because their current total sizes match.",
+                        "Site A must be declining now because few of its animals are old."
+                    ],
+                    "answer": 1,
+                    "explanation": "Site A has 72 young animals compared with 24 at Site B, despite equal totals and equal numbers of reproductive animals. Age composition helps project recruitment even when current sizes match.",
+                    "passage": "Pre-reproductive | Reproductive | Post-reproductive\nSite A: 72 | 36 | 12\nSite B: 24 | 36 | 60"
+                },
+                {
+                    "prompt": "A study measures mean seed set per plant with and without pollinating moths, and moth offspring with and without access to the flower’s nectar. Which combined result would support classifying the relationship as mutualism?",
+                    "options": [
+                        "Seed set is higher with moth access, and moth offspring are more numerous with nectar access.",
+                        "Seed set is lower with moth access, and moth offspring are more numerous with nectar access.",
+                        "Seed set is higher with moth access, and moth offspring are fewer with nectar access.",
+                        "Seed set and moth offspring are unchanged by either type of access."
+                    ],
+                    "answer": 0,
+                    "explanation": "Each partner must receive a measurable benefit. The right result points to improved plant reproduction and improved moth reproduction in the association."
+                },
+                {
+                    "prompt": "A population grows from 400 to 436 individuals over a year. Records show 48 births, 32 deaths and 27 immigrants. Which conclusion follows from these figures?",
+                    "options": [
+                        "Twenty individuals emigrated, and net migration accounted for all 36 additional individuals.",
+                        "Eleven individuals emigrated, and net migration accounted for 11 of the 36 additional individuals.",
+                        "Seven individuals emigrated, and net migration accounted for 20 of the 36 additional individuals.",
+                        "No individuals emigrated, because births exceeded deaths."
+                    ],
+                    "answer": 2,
+                    "explanation": "Births minus deaths give a natural increase of 16. The total gain of 36 therefore includes net migration of 20. With 27 immigrants, 7 must have emigrated."
+                },
+                {
+                    "prompt": "A biologist wants to determine whether competition from Species B is limiting Species A in a chain of interconnected rock pools. Which result gives the strongest evidence?",
+                    "options": [
+                        "The pools with the most A are larger and also have the least B.",
+                        "In several randomly chosen pools where B is excluded, A survives better than in comparable sham-treated pools where B remains.",
+                        "A and B both decline in the same replaced pools after a heat wave.",
+                        "In a single pool where B is absent, A is present."
+                    ],
+                    "answer": 1,
+                    "explanation": "A controlled comparison changes access by B while keeping the handling comparable. Repetition makes it less likely that an unrelated feature of one pool explains better survival of A."
+                }
+            ]
+        }
     },
     {
         "title": "Ecosystem",
-        "note_id": null,
+        "note_id": 185,
         "questions": [
             {
                 "prompt": "In an ecosystem, gross primary productivity is 1,000 kJ m⁻² yr⁻¹ and producers use 400 kJ m⁻² yr⁻¹ in respiration. What is net primary productivity?",
@@ -597,11 +2911,222 @@
                 "answer": 0,
                 "explanation": "Standing biomass measures how much living material is present at one time. Rapid phytoplankton growth can support a larger standing biomass of consumers while energy still decreases up the food chain."
             }
-        ]
+        ],
+        "section": "Ecology and Environment",
+        "topics": "Ecosystem components, productivity, decomposition, and trophic pyramids",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Which organism is a primary producer in a pond food chain?",
+                    "options": [
+                        "A zooplankton that grazes on algae",
+                        "A fish that eats zooplankton",
+                        "A bacterium that decomposes dead fish",
+                        "A photosynthetic green alga"
+                    ],
+                    "answer": 3,
+                    "explanation": "A primary producer builds organic matter from inorganic raw materials using an energy source. Green algae use light energy in photosynthesis."
+                },
+                {
+                    "prompt": "What does gross primary productivity (GPP) measure?",
+                    "options": [
+                        "The mass of standing vegetation at one moment",
+                        "The rate at which producers fix energy in organic matter before respiratory losses",
+                        "The rate at which consumers digest all food",
+                        "The rate of primary productivity remaining after producer respiration"
+                    ],
+                    "answer": 1,
+                    "explanation": "GPP includes all organic matter formed by primary producers before subtracting their respiratory expenditure."
+                },
+                {
+                    "prompt": "Which example is an abiotic component of a freshwater ecosystem?",
+                    "options": [
+                        "The amount of light reaching the water",
+                        "The algae near the surface",
+                        "The bacteria in sediment",
+                        "The insect larvae along the bank"
+                    ],
+                    "answer": 0,
+                    "explanation": "Abiotic components are non-living physical or chemical factors. Light influences how much photosynthesis producers can carry out."
+                },
+                {
+                    "prompt": "What is detritus in an ecosystem?",
+                    "options": [
+                        "The inorganic minerals absorbed by a living root",
+                        "The combined body mass of living producers",
+                        "Dead organic material and organic waste",
+                        "An organism that feeds directly on producers"
+                    ],
+                    "answer": 2,
+                    "explanation": "Detritus includes material such as dead leaves, animal remains and waste. It provides the initial food source for a detritus food chain."
+                },
+                {
+                    "prompt": "What does an ecological pyramid of biomass compare?",
+                    "options": [
+                        "The total number of species in different habitats",
+                        "The amount of oxygen used by each individual organism",
+                        "The number of organisms at each trophic level",
+                        "The standing mass of living organisms at successive trophic levels"
+                    ],
+                    "answer": 3,
+                    "explanation": "A biomass pyramid represents the standing biomass at a given time. A pyramid of numbers counts organisms instead."
+                },
+                {
+                    "prompt": "Which organisms occupy the second trophic level in a simple grazing food chain?",
+                    "options": [
+                        "Producers that fix energy",
+                        "Herbivores that feed on producers",
+                        "Carnivores that eat herbivores",
+                        "Decomposers that feed on many levels"
+                    ],
+                    "answer": 1,
+                    "explanation": "Producers form the first trophic level. Primary consumers feed on them and form the second trophic level."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "In a grassland, plants store 2,400 kJ m⁻² yr⁻¹ through photosynthesis before respiratory losses and use 900 kJ m⁻² yr⁻¹ in respiration. What is net primary productivity?",
+                    "options": [
+                        "3,300 kJ m⁻² yr⁻¹",
+                        "2,400 kJ m⁻² yr⁻¹",
+                        "1,500 kJ m⁻² yr⁻¹",
+                        "900 kJ m⁻² yr⁻¹"
+                    ],
+                    "answer": 2,
+                    "explanation": "Net primary productivity is gross primary productivity minus producer respiration: 2,400 − 900 = 1,500 kJ m⁻² yr⁻¹."
+                },
+                {
+                    "prompt": "Earthworms break large dead leaves into small pieces. Which process is the immediate result?",
+                    "options": [
+                        "Fragmentation of detritus",
+                        "Mineralisation of organic nutrients",
+                        "Fixation of energy by producers",
+                        "Leaching of soluble nutrients"
+                    ],
+                    "answer": 0,
+                    "explanation": "Fragmentation physically reduces the size of detritus. It increases the surface area available for microbial action."
+                },
+                {
+                    "prompt": "A litter sample containing many resistant compounds decomposes more slowly than a sample rich in water-soluble substances under the same temperature and moisture. Which factor explains the difference?",
+                    "options": [
+                        "The number of predators in the litter",
+                        "Chemical composition of the litter",
+                        "The area from which the leaves fell",
+                        "The amount of energy transferred to herbivores"
+                    ],
+                    "answer": 1,
+                    "explanation": "Some compounds are more difficult for decomposers to break down than readily available substrates. With other conditions held equal, litter composition can explain the different rates."
+                },
+                {
+                    "prompt": "In a pond, algae provide 5,000 kJ of net production. How much would become herbivore production if the transfer efficiency were exactly 10%?",
+                    "options": [
+                        "50 kJ",
+                        "4,500 kJ",
+                        "5,000 kJ",
+                        "500 kJ"
+                    ],
+                    "answer": 3,
+                    "explanation": "Ten per cent of 5,000 kJ is 500 kJ. The efficiency is applied to the production of the preceding trophic level."
+                },
+                {
+                    "prompt": "One large tree supports hundreds of plant-eating insects. Which pyramid may have a base narrower than its next trophic level based on this information?",
+                    "options": [
+                        "Pyramid of energy",
+                        "Pyramid of biomass",
+                        "Pyramid of numbers",
+                        "All three necessarily have narrower bases"
+                    ],
+                    "answer": 2,
+                    "explanation": "One tree is fewer individuals than hundreds of insects. Counts alone tell us neither how much those organisms weigh nor how much energy their levels store in new production."
+                },
+                {
+                    "prompt": "A woodland food chain begins with fallen leaves rather than living leaves. Which pathway correctly continues it?",
+                    "options": [
+                        "Fallen leaves → earthworm → bird",
+                        "Fallen leaves → bird → earthworm",
+                        "Earthworm → fallen leaves → bird",
+                        "Bird → earthworm → fallen leaves"
+                    ],
+                    "answer": 0,
+                    "explanation": "The detritus is eaten by an earthworm. The bird receives energy by feeding on the earthworm, so the arrows point toward each consumer."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Which habitat offers the higher annual net primary productivity, and by how much?",
+                    "options": [
+                        "Habitat B, by 240 kJ m⁻² yr⁻¹",
+                        "Habitat A, by 300 kJ m⁻² yr⁻¹",
+                        "Habitat B, by 540 kJ m⁻² yr⁻¹",
+                        "Both habitats have the same value."
+                    ],
+                    "answer": 0,
+                    "explanation": "Subtract producer respiration from GPP at each site. Habitat A stores 2,400 − 1,200 = 1,200. Habitat B stores 2,100 − 660 = 1,440. The difference is 240 kJ m⁻² yr⁻¹.",
+                    "passage": "All rates in kJ m⁻² yr⁻¹.\nHabitat A: GPP 2,400; producer respiration 1,200.\nHabitat B: GPP 2,100; producer respiration 660."
+                },
+                {
+                    "prompt": "Which transfer is more efficient in the grazing food chain, and what is the overall transfer from producers to secondary consumers?",
+                    "options": [
+                        "Producers to herbivores is more efficient, and the overall transfer is 16%.",
+                        "Herbivores to secondary consumers is more efficient, and the overall transfer is 12.5%.",
+                        "Both transfers are equally efficient, and the overall transfer is 1.6%.",
+                        "Producers to herbivores is more efficient, and the overall transfer is 1.6%."
+                    ],
+                    "answer": 3,
+                    "explanation": "Producer-to-herbivore efficiency is 640 ÷ 5,000 = 12.8%. Herbivore-to-secondary-consumer efficiency is 80 ÷ 640 = 12.5%, so producer-to-herbivore is slightly higher. Overall efficiency is 80 ÷ 5,000 = 1.6%.",
+                    "passage": "Annual new production in kJ m⁻² yr⁻¹: producers 5,000; herbivores 640; secondary consumers 80."
+                },
+                {
+                    "prompt": "At one sampling date, a lake has 4 g m⁻² of algal biomass and 9 g m⁻² of algal grazers. Over a year, algae produce 400 g m⁻² and grazers produce 35 g m⁻². Which interpretation fits both measurements?",
+                    "options": [
+                        "Grazers must generate more biomass per year than algae, because their standing biomass is greater.",
+                        "The standing biomass measurements prove that no energy is lost between trophic levels.",
+                        "Algae replace their biomass rapidly, allowing the grazers to maintain a greater standing biomass despite lower annual production.",
+                        "The higher annual algal production makes the inverted standing-biomass result impossible."
+                    ],
+                    "answer": 2,
+                    "explanation": "A biomass measurement is a snapshot. Rapid algal production and consumption can support a larger standing mass of longer-lived grazers while still yielding lower production at the grazer level."
+                },
+                {
+                    "prompt": "The same mass of leaves was placed in each bag. Which conclusion about temperature and aeration is best supported?",
+                    "options": [
+                        "Warm conditions reduced mass loss regardless of aeration.",
+                        "At either temperature, aerated bags lost more mass, and the warm aerated bags had the greatest mass loss.",
+                        "Aeration affected mass loss only in cool conditions.",
+                        "The pattern shows that temperature was the same in all bags."
+                    ],
+                    "answer": 1,
+                    "explanation": "At the warm temperature, aeration corresponds to 58% versus 31% loss. At the cool temperature it corresponds to 36% versus 19%. The warm aerated treatment shows the greatest loss overall.",
+                    "passage": "Mass lost after four weeks: warm aerated 58%; warm oxygen-limited 31%; cool aerated 36%; cool oxygen-limited 19%."
+                },
+                {
+                    "prompt": "A student surveys a tree with 300 caterpillars and 12 birds along one observed feeding pathway. The student also measures declining annual energy at the three levels. Which pair of pyramid shapes matches the evidence?",
+                    "options": [
+                        "Numbers and energy both widen from producer to herbivores.",
+                        "Numbers narrow at each step, while the energy base is narrower than the next level.",
+                        "Both pyramids have an equal width at the first two levels.",
+                        "Numbers widen from producer to herbivores, while energy narrows at each step."
+                    ],
+                    "answer": 3,
+                    "explanation": "The first two counts are 1 and 300, so the numerical pyramid widens at the second level. Energy declines at each trophic transfer, consistent with an upright energy pyramid."
+                },
+                {
+                    "prompt": "A pile of leaves first contains smaller recognisable leaf fragments, then accumulates dark humus, and later shows an increase in inorganic nutrient ions. Which interpretation accounts for the sequence?",
+                    "options": [
+                        "Mineralisation first made the leaf fragments, and photosynthesis then converted humus into nutrient ions.",
+                        "Fragmentation removed all organic matter, making the dark humus a form of primary production.",
+                        "Fragmentation increased surface area, humification built a more resistant organic pool, and mineralisation released inorganic nutrients.",
+                        "Humification released only inorganic nutrients, while mineralisation built the dark organic pool."
+                    ],
+                    "answer": 2,
+                    "explanation": "Physical breakdown produces fragments first. Humification forms a resistant organic material, while microbial mineralisation subsequently releases inorganic nutrients."
+                }
+            ]
+        }
     },
     {
         "title": "Biodiversity and its Conservation",
-        "note_id": null,
+        "note_id": 185,
         "questions": [
             {
                 "prompt": "Which action is an example of in situ conservation?",
@@ -647,6 +3172,216 @@
                 "answer": 3,
                 "explanation": "The Ramsar Convention focuses on wetlands and their wise use. Designated Ramsar sites are wetlands of international importance."
             }
-        ]
+        ],
+        "section": "Ecology and Environment",
+        "topics": "Biodiversity patterns, causes of loss, and conservation strategies",
+        "levels": {
+            "easy": [
+                {
+                    "prompt": "Differences in drought tolerance among varieties of the same rice species illustrate which level of biodiversity?",
+                    "options": [
+                        "Genetic diversity",
+                        "Species diversity",
+                        "Ecosystem diversity",
+                        "Trophic diversity"
+                    ],
+                    "answer": 0,
+                    "explanation": "Variation among varieties within one species is genetic diversity. Species diversity compares species, while ecosystem diversity compares ecosystems."
+                },
+                {
+                    "prompt": "What does species richness measure in a defined area?",
+                    "options": [
+                        "The number of individuals belonging to the most common species",
+                        "How evenly individuals are distributed among species",
+                        "The number of different species present",
+                        "The number of different habitats regardless of the species present"
+                    ],
+                    "answer": 2,
+                    "explanation": "Species richness is a count of species. Species evenness is a separate measure of how equally individuals are distributed among those species."
+                },
+                {
+                    "prompt": "Which example is a form of ex situ conservation?",
+                    "options": [
+                        "Protecting the plant’s wild populations in a national park",
+                        "Storing seed from a threatened plant in a seed bank",
+                        "Safeguarding a sacred grove where the plant already grows",
+                        "Protecting the plant’s native wetland from disturbance"
+                    ],
+                    "answer": 1,
+                    "explanation": "Ex situ conservation protects biological material outside its natural setting. A seed bank stores material that could support future recovery."
+                },
+                {
+                    "prompt": "What information does a Red Data Book primarily provide?",
+                    "options": [
+                        "A list of all medicinal compounds made by plants",
+                        "A food web for every national park",
+                        "A map of rainfall in biosphere reserves",
+                        "Information about threatened organisms and their conservation status"
+                    ],
+                    "answer": 3,
+                    "explanation": "A Red Data Book documents species whose survival is of concern. Their status helps identify priorities for study and protection."
+                },
+                {
+                    "prompt": "What is an endemic species?",
+                    "options": [
+                        "A species naturally restricted to a particular geographic area",
+                        "An introduced species that spreads rapidly in a new habitat",
+                        "A species with a naturally worldwide distribution",
+                        "A species that has already become extinct everywhere"
+                    ],
+                    "answer": 0,
+                    "explanation": "An endemic species is native to a specific place and occurs naturally nowhere outside its defined range."
+                },
+                {
+                    "prompt": "Which term describes a forest patch preserved through long-standing cultural or spiritual protection?",
+                    "options": [
+                        "Seed bank",
+                        "Captive breeding colony",
+                        "Sacred grove",
+                        "Laboratory collection"
+                    ],
+                    "answer": 2,
+                    "explanation": "Sacred groves are conserved in place through cultural practices. Their protection can preserve both habitat and local species."
+                }
+            ],
+            "medium": [
+                {
+                    "prompt": "Volunteers survey matched areas using the same method. A tropical forest plot contains 62 bird species while a temperate plot contains 29. Which established biodiversity pattern does this result illustrate?",
+                    "options": [
+                        "Lower genetic variation in every tropical species",
+                        "Greater species richness near the poles",
+                        "Identical richness when sampling areas are equal",
+                        "Higher species richness at lower latitudes"
+                    ],
+                    "answer": 3,
+                    "explanation": "The comparison is consistent with the general latitudinal gradient in species richness. One pair of surveys illustrates the pattern without establishing its causes."
+                },
+                {
+                    "prompt": "A non-native shrub spreads across a hillside and shades small native flowering plants. Which cause of biodiversity loss does this example illustrate?",
+                    "options": [
+                        "Harvesting beyond sustainable levels",
+                        "Invasion by an alien species",
+                        "Co-extinction after loss of a host",
+                        "Loss of variation caused by captive breeding"
+                    ],
+                    "answer": 1,
+                    "explanation": "An alien species has established and spread, suppressing native species through competition. This makes it an invasive threat in the example."
+                },
+                {
+                    "prompt": "A local moth species uses one native plant species as its only larval food. That plant disappears completely from the area. Which risk is most directly raised for the moth?",
+                    "options": [
+                        "Improved survival because the host is no longer available",
+                        "Replacement of every moth species by the host plant",
+                        "Local co-extinction linked to the loss of its host plant",
+                        "Immediate global extinction regardless of where else the moth lives"
+                    ],
+                    "answer": 2,
+                    "explanation": "An obligate dependency can lead to co-extinction where the host is lost. A local host loss does not by itself establish global extinction."
+                },
+                {
+                    "prompt": "A district wants recognition for a wetland of international importance while keeping the ecosystem functioning. Which listed designation is specifically relevant?",
+                    "options": [
+                        "Ramsar site",
+                        "Sacred grove",
+                        "Seed bank",
+                        "Biodiversity hotspot"
+                    ],
+                    "answer": 0,
+                    "explanation": "The Ramsar Convention concerns the conservation and wise use of wetlands. A Ramsar site is a wetland designated as internationally important under the convention."
+                },
+                {
+                    "prompt": "A region has many endemic plants, but almost all of its original natural vegetation remains intact. Which statement about biodiversity hotspot status is best supported by these details?",
+                    "options": [
+                        "Endemism alone makes any region a hotspot.",
+                        "Hotspot status depends only on the amount of annual rainfall.",
+                        "High endemism means that the region must already have lost most of its vegetation.",
+                        "High endemism alone is insufficient because substantial habitat loss is also a criterion."
+                    ],
+                    "answer": 3,
+                    "explanation": "A biodiversity hotspot combines exceptional plant endemism with severe loss of original natural vegetation. Healthy habitat does not become a hotspot on the basis of endemism alone."
+                },
+                {
+                    "prompt": "Fishing records show that a native species is removed faster than it can reproduce for many seasons. Which cause of decline is most directly supported?",
+                    "options": [
+                        "Co-extinction",
+                        "Overexploitation",
+                        "Alien species invasion",
+                        "Loss of genetic diversity from captive breeding"
+                    ],
+                    "answer": 1,
+                    "explanation": "Harvest faster than a population can replenish itself depletes its numbers. The evidence directly points to overexploitation."
+                }
+            ],
+            "hard": [
+                {
+                    "prompt": "Four regions are being screened for biodiversity hotspot designation. Use the stated criteria of at least 1,500 endemic vascular plant species and at least 70% loss of original natural vegetation. Which region meets both?",
+                    "options": [
+                        "Region A",
+                        "Region B",
+                        "Region C",
+                        "Region D"
+                    ],
+                    "answer": 1,
+                    "explanation": "Region B clears both thresholds. A has too little habitat loss, while C and D fall below the endemism threshold even though their vegetation loss is high.",
+                    "passage": "Region A: 1,900 endemic species, 55% habitat loss.\nRegion B: 1,650 endemic species, 74% habitat loss.\nRegion C: 1,430 endemic species, 78% habitat loss.\nRegion D: 1,200 endemic species, 91% habitat loss."
+                },
+                {
+                    "prompt": "Within a data set, species richness follows S = CAᶻ, with the same C and z across four comparable sites. If z = 0.5 and a 16 km² site supports 20 species, what does the model predict for a 64 km² site?",
+                    "options": [
+                        "40 species",
+                        "80 species",
+                        "25 species",
+                        "160 species"
+                    ],
+                    "answer": 0,
+                    "explanation": "The area is multiplied by 64 ÷ 16 = 4. With z = 0.5, richness is multiplied by the square root of 4, which is 2. The predicted richness is therefore 40."
+                },
+                {
+                    "prompt": "A community can initially protect two equal-cost areas. It wants to protect the largest number of distinct plant species, counting a species once even if it appears in both areas. Which pair should it choose?",
+                    "options": [
+                        "Sites A and B",
+                        "Sites B and C",
+                        "All pairs protect the same number of species.",
+                        "Sites A and C"
+                    ],
+                    "answer": 3,
+                    "explanation": "A and C together contain 9 species with no overlap. A and B contain 6 distinct species, and B and C contain 8 because both contain Species 6. Selecting complementary areas can protect more species.",
+                    "passage": "Species recorded at each site:\nA: 1, 2, 3, 4, 5\nB: 1, 2, 3, 4, 6\nC: 6, 7, 8, 9"
+                },
+                {
+                    "prompt": "A marsh endemic has two surviving breeding groups separated by a new road. A fruit it depends on is threatened by drying on both sides. Which plan most directly addresses both threats while conserving the species in its natural habitat?",
+                    "options": [
+                        "Move all remaining individuals into one zoo and leave marsh drainage unchanged.",
+                        "Bank seeds from an unrelated forest tree and protect the road verges.",
+                        "Restore water conditions and fruiting plants on both sides, and reconnect the groups with a suitable crossing.",
+                        "Protect only the larger group and fence off the marsh from the smaller group."
+                    ],
+                    "answer": 2,
+                    "explanation": "Restoring suitable habitat addresses the food supply. Reconnection addresses the new barrier and can allow dispersal between the breeding groups. Both actions are in situ."
+                },
+                {
+                    "prompt": "A fragmented forest lost 12 of its 18 endemic bird species over a decade. A nearby connected forest of similar area and starting composition lost 3 of its 18 endemic species. Which inference about the data is most defensible?",
+                    "options": [
+                        "The relative losses were about 67% and 17%, supporting a link between fragmentation and loss while leaving other causes possible.",
+                        "Both forests lost the same proportion because they began with the same number of endemic species.",
+                        "The fragmented forest lost about 17% and the connected forest about 67%, suggesting connectivity increases losses.",
+                        "The contrast proves that fragmentation alone caused every loss in the fragmented forest."
+                    ],
+                    "answer": 0,
+                    "explanation": "Divide the losses by the starting richness: 12 ÷ 18 ≈ 67%, and 3 ÷ 18 ≈ 17%. The comparison supports an association, but an observational comparison cannot exclude every other influence."
+                },
+                {
+                    "prompt": "In a reserve, pollinating insect species differ in which temperatures they tolerate. A restoration project can grow either a single native plant species or several native species supporting different pollinators. Area, maintenance and starting pollinator counts would be equal. Which case best supports planting several species?",
+                    "options": [
+                        "A diverse mix guarantees that every pollinator population stays constant through all heat waves.",
+                        "A single plant would increase pollination stability because all pollinator species then respond identically.",
+                        "Pollination cannot be affected by pollinator diversity if starting insect counts are equal.",
+                        "During heat waves, heat-tolerant pollinators supported by some plants can maintain pollination when other pollinators decline."
+                    ],
+                    "answer": 3,
+                    "explanation": "Different species need not fail under the same conditions. When some decline, others may continue the ecological function, making pollination more resilient without guaranteeing that every species will persist."
+                }
+            ]
+        }
     }
 ]

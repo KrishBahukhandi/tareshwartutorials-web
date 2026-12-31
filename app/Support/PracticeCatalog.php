@@ -24,13 +24,19 @@ class PracticeCatalog
 
     public const FULL_SYLLABUS = 'full-syllabus';
 
+    public const DIFFICULTIES = [
+        'easy' => ['label' => 'Easy', 'description' => 'Recall the chapter’s core ideas.', 'next' => 'medium'],
+        'medium' => ['label' => 'Medium', 'description' => 'Apply concepts to new examples.', 'next' => 'hard'],
+        'hard' => ['label' => 'Hard', 'description' => 'Interpret data and connect ideas.', 'next' => null],
+    ];
+
     private const ACCOUNTANCY_OPTIONS = [
         'financial-statements' => 'Financial Statement Analysis',
         'computerised-accounting' => 'Computerised Accounting',
     ];
 
     /**
-     * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string, passage?: string}>}>
+     * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string, passage?: string}>, topics?: string|null, difficulty?: 'easy'|'medium'|'hard', chapter_slug?: string, next_assignment?: string|null}>
      */
     public static function assignments(string $subject): array
     {
@@ -48,13 +54,26 @@ class PracticeCatalog
 
             foreach ($chapters as $chapter) {
                 $track = $chapter['track'] ?? '';
-                $assignments[$chapter['slug'] ?? Str::slug($chapter['title'])] = [
+                $slug = $chapter['slug'] ?? Str::slug($chapter['title']);
+                $baseAssignment = [
                     'title' => $chapter['title'],
                     'note_id' => $chapter['note_id'],
                     'mode' => 'chapter',
                     'section' => $subject === 'accountancy' ? ($options[$track] ?? 'Part A') : ($chapter['section'] ?? null),
                     'questions' => $chapter['questions'],
+                    'topics' => $chapter['topics'] ?? null,
                 ];
+                $assignments[$slug] = $baseAssignment;
+                foreach ($chapter['levels'] ?? [] as $difficulty => $questions) {
+                    $next = self::DIFFICULTIES[$difficulty]['next'];
+                    $assignments[$slug.'-'.$difficulty] = [
+                        ...$baseAssignment,
+                        'questions' => $questions,
+                        'difficulty' => $difficulty,
+                        'chapter_slug' => $slug,
+                        'next_assignment' => $next ? $slug.'-'.$next : null,
+                    ];
+                }
                 $questionsByTrack[$track] ??= [];
                 array_push($questionsByTrack[$track], ...array_slice($chapter['questions'], 0, 2));
             }

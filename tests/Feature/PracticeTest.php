@@ -17,13 +17,13 @@ function enablePracticeMail(): void
 }
 
 test('class twelve practice lists chapter tests and full syllabus assignments', function (string $subject, int $chapters) {
-    $assignments = PracticeCatalog::assignments($subject);
+    $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
     expect($assignments)->toHaveCount($chapters + 1)
         ->and($assignments[PracticeCatalog::FULL_SYLLABUS]['questions'])->toHaveCount($chapters * 2);
 
     $base = route('practice.index', ['class' => 12, 'subject' => $subject]);
     $this->get($base)->assertOk()->assertCookieMissing(config('session.cookie'))
-        ->assertSee('Chapter-wise')->assertSee('4 questions')
+        ->assertSee('Chapter-wise')->assertSee($subject === 'biology' ? 'Six questions in each free assignment' : '4 questions')
         ->assertDontSee('Full-syllabus practice test');
     $this->get($base.'&mode=full')->assertOk()->assertSee('Full-syllabus practice test')
         ->assertSee(($chapters * 2).' questions')
@@ -41,7 +41,7 @@ test('a free full-syllabus test grades a selection from every chapter', function
     $list = route('practice.index', ['class' => 12, 'subject' => $subject]);
     $this->get(route('notes.index', ['class' => 12, 'subject' => $subjectName]))->assertOk()->assertSee($list);
 
-    $assignments = PracticeCatalog::assignments($subject);
+    $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
     $full = $assignments[PracticeCatalog::FULL_SYLLABUS];
     unset($assignments[PracticeCatalog::FULL_SYLLABUS]);
     $expected = [];
@@ -69,6 +69,68 @@ test('a free full-syllabus test grades a selection from every chapter', function
     ['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14],
     ['political-science', 15], ['geography', 17], ['english', 25], ['hindi', 30],
 ]);
+
+test('Biology chapter practice offers three six-question assignments per prescribed chapter', function () {
+    $assignments = PracticeCatalog::assignments('biology');
+    $chapterTests = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter' && ! isset($test['difficulty']));
+    $levels = array_keys(PracticeCatalog::DIFFICULTIES);
+    $chooser = $this->get(route('practice.index'))->assertOk()
+        ->assertSee('Class 12 Biology practice')->assertSee('Biology chapter assignments')
+        ->assertSee('Genetics and Evolution')->assertSee('Ecology and Environment')
+        ->assertDontSee('Environmental Issues');
+
+    expect($chapterTests)->toHaveCount(13)->and($assignments)->toHaveCount(53);
+    $prompts = [];
+    foreach ($chapterTests as $chapterSlug => $chapter) {
+        foreach ($levels as $level) {
+            $assignment = $chapterSlug.'-'.$level;
+            $startUrl = route('practice.tests.show', ['biology', $assignment]);
+            $chooser->assertSee($startUrl);
+            $this->get($startUrl)->assertOk()->assertSee($chapter['title'])
+                ->assertSee(ucfirst($level).' assignment')->assertDontSee('Result email');
+
+            expect($assignments[$assignment]['questions'])->toHaveCount(6);
+            foreach ($assignments[$assignment]['questions'] as $question) {
+                expect(array_unique($question['options']))->toHaveCount(4)
+                    ->and($question['options'])->toHaveKey($question['answer'])
+                    ->and($question['explanation'])->not->toBeEmpty();
+                $prompts[] = $question['prompt'];
+            }
+        }
+    }
+    expect(array_unique($prompts))->toHaveCount(234);
+
+    $this->get(route('practice.tests.show', ['biology', 'ecosystem-expert']))->assertNotFound();
+});
+
+test('each Biology difficulty uses its own questions and offers the next level after grading', function (string $level, ?string $nextLevel) {
+    Mail::fake();
+    $chapter = 'principles-of-inheritance-and-variation';
+    $assignment = $chapter.'-'.$level;
+    $questions = PracticeCatalog::assignments('biology')[$assignment]['questions'];
+    $this->post(route('practice.tests.start', ['biology', $assignment]), ['delivery' => 'screen'])
+        ->assertRedirect()->assertSessionHas('practice.attempt.test.questions', $questions);
+    $attempt = session('practice.attempt.id');
+    $resultUrl = route('practice.attempt.show', $attempt);
+    $quiz = $this->get($resultUrl)->assertOk()->assertSee(ucfirst($level))->assertSee('6 questions')
+        ->assertSee($questions[0]['prompt'])->assertDontSee($questions[0]['explanation']);
+    if (isset($questions[0]['passage'])) {
+        $quiz->assertSee($questions[0]['passage']);
+    }
+
+    $answers = array_column($questions, 'answer');
+    $answers[0] = ($answers[0] + 1) % 4;
+    $this->post(route('practice.attempt.submit', $attempt), ['answers' => $answers])->assertRedirect($resultUrl);
+    $result = $this->get($resultUrl)->assertOk()->assertSee('5 of 6')->assertSee($questions[0]['explanation'])
+        ->assertSee(route('notes.show', 184));
+    if ($nextLevel) {
+        $result->assertSee('Try '.ucfirst($nextLevel).' next')
+            ->assertSee(route('practice.tests.show', ['biology', $chapter.'-'.$nextLevel]));
+    } else {
+        $result->assertDontSee('Try Hard next')->assertDontSee('Try Medium next');
+    }
+    Mail::assertNothingSent();
+})->with([['easy', 'medium'], ['medium', 'hard'], ['hard', null]]);
 
 test('reading quizzes show the passage during the test and in the answer review', function (string $subject, string $assignment, string $language, string $summary, int $noteId) {
     $questions = PracticeCatalog::assignments($subject)[$assignment]['questions'];

@@ -106,6 +106,13 @@ jobs:
           for subject, count in full_tests:
               with urlopen(f"{practice}?class=12&subject={subject}&mode=full", timeout=10) as response:
                   assert f"{count} questions".encode() in response.read(), subject
+          with urlopen(practice, timeout=10) as response:
+              biology = response.read()
+          assert b"Class 12 Biology practice" in biology
+          biology_assignments = re.findall(rb'href="[^"]+/practice/tests/biology/[^"]+-(?:easy|medium|hard)"', biology)
+          assert len(set(biology_assignments)) == 39
+          with urlopen(f"{practice}/tests/biology/ecosystem-hard", timeout=10) as response:
+              assert b"Hard assignment" in response.read()
           with urlopen(f"{practice}?class=12&subject=accountancy&mode=full", timeout=10) as response:
               full_accountancy = response.read()
               for content in (b"Financial Statement Analysis", b"Computerised Accounting", b"24 questions", b"22 questions"):

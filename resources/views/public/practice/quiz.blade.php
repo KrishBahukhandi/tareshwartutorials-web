@@ -10,7 +10,11 @@
         $language = $attempt['subject'] === 'hindi' ? 'hi' : 'en';
     @endphp
     <div class="page-heading max-w-[900px]">
-        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · {{ count($attempt['test']['questions']) }} questions</p>
+        <p class="metadata">
+            Class 12 {{ $attempt['subjectName'] }} ·
+            @if(isset($attempt['test']['difficulty'])){{ ucfirst($attempt['test']['difficulty']) }} · @endif
+            {{ count($attempt['test']['questions']) }} questions
+        </p>
         <h1 lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</h1>
     </div>
     <form method="post" action="{{ route('practice.attempt.submit', $attempt['id']) }}" data-practice-attempt="{{ $attempt['id'] }}" class="mb-14 grid max-w-[1040px] gap-5 lg:grid-cols-[minmax(0,1fr)_260px]">

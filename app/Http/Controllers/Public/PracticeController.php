@@ -23,12 +23,15 @@ class PracticeController extends Controller
     public function index(Request $request): View
     {
         $classLevel = $request->query('class', '12');
-        $subject = $request->query('subject', 'history');
+        $subject = $request->query('subject', 'biology');
         $mode = $request->query('mode', 'chapter');
 
         abort_unless($classLevel === '12' && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
 
-        $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => $test['mode'] === $mode);
+        $assignments = array_filter(
+            PracticeCatalog::assignments($subject),
+            fn (array $test): bool => $test['mode'] === $mode && ! isset($test['difficulty']),
+        );
 
         return view('public.practice.index', [
             'subjects' => PracticeCatalog::SUBJECTS,

@@ -10,7 +10,7 @@
         $language = $attempt['subject'] === 'hindi' ? 'hi' : 'en';
     @endphp
     <div class="page-heading max-w-[900px]" data-practice-completed="{{ $attempt['id'] }}">
-        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · <span lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</span></p>
+        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · <span lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</span>@if(isset($attempt['test']['difficulty'])) · {{ ucfirst($attempt['test']['difficulty']) }}@endif</p>
         <h1>Your practice result</h1>
     </div>
     <section aria-label="Score summary" class="mb-10 max-w-[900px] rounded-3xl bg-(--hero) p-5 sm:p-7">
@@ -25,11 +25,17 @@
             <p class="mt-4" role="status">Email delivery wasn’t confirmed. Your score and answer review are available here.</p>
         @endif
         <div class="mt-5 flex flex-wrap gap-3">
+            @if(isset($attempt['test']['next_assignment']))
+                <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['test']['next_assignment']]) }}">Try {{ ucfirst(\App\Support\PracticeCatalog::DIFFICULTIES[$attempt['test']['difficulty']]['next']) }} next <x-icon name="arrow"/></a>
+            @endif
             @isset($attempt['assignment'])
-                <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
+                <a class="button @if(isset($attempt['test']['next_assignment'])) secondary @endif" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
             @endisset
-            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject']]) }}">Choose another test <x-icon name="arrow"/></a>
+            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject']]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
         </div>
+        @if(isset($attempt['test']['difficulty'], $attempt['test']['note_id']))
+            <a class="text-link mt-4" href="{{ route('notes.show', $attempt['test']['note_id']) }}">Review the study notes <x-icon name="arrow"/></a>
+        @endif
     </section>
 
     <section class="mb-14 max-w-[900px]" aria-labelledby="answer-review" data-practice-result>

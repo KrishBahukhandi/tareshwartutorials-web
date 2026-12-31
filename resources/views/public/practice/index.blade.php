@@ -5,11 +5,23 @@
 @section('canonical', route('practice.index'))
 
 @section('content')
+    @php
+        $isBiologyChapters = $subject === 'biology' && $mode === 'chapter';
+    @endphp
     <div class="mt-8 max-w-[1040px] rounded-3xl bg-(--hero) px-5 py-8 sm:px-9 sm:py-10">
-        <h1>Class 12 practice tests</h1>
-        <p class="mt-3 max-w-[590px]">Choose a chapter or practise the full syllabus. Check your score and review the explanations after each test.</p>
+        @if($isBiologyChapters)
+            <h1>Class 12 Biology practice</h1>
+            <p class="mt-3 max-w-[590px]">Choose a chapter and difficulty. Get an instant score and an explanation for every answer.</p>
+        @else
+            <h1>Class 12 practice tests</h1>
+            <p class="mt-3 max-w-[590px]">Choose a chapter or practise the full syllabus. Check your score and review the explanations after each test.</p>
+        @endif
     </div>
 
+    @if($isBiologyChapters)
+        <details class="mt-4 max-w-[1040px]">
+            <summary class="cursor-pointer rounded-lg border border-(--line) bg-(--surface) px-4 py-3 font-semibold">Other subjects and full-syllabus tests</summary>
+    @endif
     <form action="{{ route('practice.index') }}" method="get" class="mt-5 grid max-w-[1040px] items-end gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:grid-cols-2 sm:p-6 lg:grid-cols-[minmax(95px,0.7fr)_minmax(130px,1fr)_minmax(256px,1.6fr)_auto]" aria-label="Filter practice tests">
         <label for="practice-class" class="grid gap-2 font-semibold">
             Class
@@ -38,29 +50,36 @@
         </fieldset>
         <button class="button justify-center" type="submit">Show tests <x-icon name="arrow"/></button>
     </form>
+    @if($isBiologyChapters)
+        </details>
+    @endif
 
-    <section class="home-section" aria-labelledby="practice-assignments">
-        <h2 id="practice-assignments">{{ $subjects[$subject] }} {{ $mode === 'full' ? Str::plural('full-syllabus test', count($assignments)) : 'chapter tests' }}</h2>
-        @if($subject === 'accountancy')
-            <p class="muted mt-2">Part A is common. Choose the Part B option you study at school.</p>
-        @endif
-        <div class="mt-5 grid max-w-[1040px] gap-3 sm:grid-cols-2">
-            @foreach($assignments as $assignment => $test)
-                <a href="{{ route('practice.tests.show', [$subject, $assignment]) }}" class="subject-card">
-                    <x-note-icon :subject="$subjects[$subject]"/>
-                    <span class="grow">
-                        <strong lang="{{ $subject === 'hindi' && $mode === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</strong>
-                        <span class="metadata">
-                            @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
-                            <span>{{ count($test['questions']) }} questions</span>
+    @if($isBiologyChapters)
+        <x-biology-assignments :chapters="$assignments"/>
+    @else
+        <section class="home-section" aria-labelledby="practice-assignments">
+            <h2 id="practice-assignments">{{ $subjects[$subject] }} {{ $mode === 'full' ? Str::plural('full-syllabus test', count($assignments)) : 'chapter tests' }}</h2>
+            @if($subject === 'accountancy')
+                <p class="muted mt-2">Part A is common. Choose the Part B option you study at school.</p>
+            @endif
+            <div class="mt-5 grid max-w-[1040px] gap-3 sm:grid-cols-2">
+                @foreach($assignments as $assignment => $test)
+                    <a href="{{ route('practice.tests.show', [$subject, $assignment]) }}" class="subject-card">
+                        <x-note-icon :subject="$subjects[$subject]"/>
+                        <span class="grow">
+                            <strong lang="{{ $subject === 'hindi' && $mode === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</strong>
+                            <span class="metadata">
+                                @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
+                                <span>{{ count($test['questions']) }} questions</span>
+                            </span>
                         </span>
-                    </span>
-                    <x-icon name="arrow"/>
-                </a>
-            @endforeach
-        </div>
-        @if($subject === 'history')
-            <a class="text-link mt-6" href="{{ route('practice.history.part-three') }}">Download the free History Part III written practice pack <x-icon name="arrow"/></a>
-        @endif
-    </section>
+                        <x-icon name="arrow"/>
+                    </a>
+                @endforeach
+            </div>
+            @if($subject === 'history')
+                <a class="text-link mt-6" href="{{ route('practice.history.part-three') }}">Download the free History Part III written practice pack <x-icon name="arrow"/></a>
+            @endif
+        </section>
+    @endif
 @endsection
