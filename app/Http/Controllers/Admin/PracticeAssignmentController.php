@@ -39,6 +39,10 @@ class PracticeAssignmentController extends Controller
             throw $error->redirectTo(route('practice-admin.assignments.index'));
         }
 
+        if ($request->validated('source') === 'manual') {
+            return redirect()->away(route('practice-admin.assignments.questions.create', $id))->with('draft_created', true);
+        }
+
         return redirect()->away(route('practice-admin.assignments.show', $id))->with('draft_created', true);
     }
 

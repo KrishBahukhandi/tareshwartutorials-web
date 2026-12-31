@@ -37,6 +37,9 @@
         </div>
     </nav>
     <main class="wrap py-6 sm:py-10">
+        @isset($preview)
+            @include('admin.practice.preview')
+        @endisset
         @yield('content')
     </main>
 </body>

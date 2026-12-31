@@ -47,30 +47,41 @@ class PracticeAssignmentAdmin
             ->join('classes as c', 'c.id', '=', 's.class_id')
             ->leftJoin('chapters as ch', 'ch.id', '=', 'a.chapter_id')
             ->join('assignment_versions as v', 'v.assignment_id', '=', 'a.id')
-            ->where('a.status', 'draft')->where('v.version', 1)
-            ->select(['a.id', 'a.title', 'a.difficulty', 's.name as subject', 'c.name as school_class',
+            ->where('a.status', 'draft')->where('v.version', 1)->whereNull('v.published_at')
+            ->select(['a.id', 'a.title', 'a.difficulty', 'a.subject_id', 'a.chapter_id', 's.slug as subject_slug', 's.name as subject', 'c.name as school_class',
                 'ch.number', 'ch.title as chapter', 'v.id as version_id']);
     }
 
-    /** @return array<string, mixed> */
-    public function detail(int $id): array
+    public function draft(int $id): object
     {
-        $draft = $this->drafts()->where('a.id', $id)->first() ?? abort(404);
+        return $this->drafts()->where('a.id', $id)->first() ?? abort(404);
+    }
+
+    /** @return array<string, mixed> */
+    public function detail(int $id, ?int $questionId = null): array
+    {
+        $draft = $this->draft($id);
         $questions = $this->db->table('assignment_questions as aq')
             ->join('questions as q', 'q.id', '=', 'aq.question_id')
             ->join('chapters as ch', 'ch.id', '=', 'q.chapter_id')
             ->where('aq.assignment_version_id', $draft->version_id)
+            ->when($questionId !== null, fn (Builder $query) => $query->where('q.id', $questionId))
             ->orderBy('aq.position')->get(['q.*', 'aq.position', 'ch.number', 'ch.title as chapter']);
+        abort_if($questionId !== null && $questions->isEmpty(), 404);
         $options = $this->db->table('question_options')->whereIn('question_id', $questions->pluck('id'))
             ->orderBy('label')->get(['question_id', 'label', 'content'])->groupBy('question_id');
+
+        foreach ($questions as $question) {
+            $question->revision = hash('sha256', serialize([$question, $options[$question->id]->all()]));
+        }
 
         return compact('draft', 'questions', 'options');
     }
 
-    /** @param array{class_id:int|string, subject_id:int|string, scope:string, chapter_id?:int|string|null, difficulty:string, title:string, csv:UploadedFile} $input */
+    /** @param array{class_id:int|string, subject_id:int|string, scope:string, chapter_id?:int|string|null, difficulty:string, title:string, source?:string, csv?:UploadedFile} $input */
     public function create(array $input, int $admin): int
     {
-        $rows = $this->csv->read($input['csv'], $input['scope']);
+        $rows = ($input['source'] ?? 'csv') === 'manual' ? [] : $this->csv->read($input['csv'], $input['scope']);
 
         return $this->db->transaction(function () use ($input, $admin, $rows): int {
             if ($this->db->getDriverName() === 'pgsql') {
@@ -81,6 +92,9 @@ class PracticeAssignmentAdmin
                 throw ValidationException::withMessages(['subject_id' => 'Select a subject in this class.']);
             }
             $chapters = $this->db->table('chapters')->where('subject_id', $subject)->pluck('id', 'number');
+            if ($chapters->isEmpty()) {
+                throw ValidationException::withMessages(['subject_id' => 'Add a chapter to this subject in Manage catalog first.']);
+            }
             $chapter = $input['scope'] === 'chapter' ? (int) $input['chapter_id'] : null;
             if ($chapter && ! $chapters->contains($chapter)) {
                 throw ValidationException::withMessages(['chapter_id' => 'Select a chapter in this subject.']);
@@ -110,10 +124,12 @@ class PracticeAssignmentAdmin
                     'reasoning' => $row['reasoning'], 'correct_option' => $row['correct_option'], ...$timestamps,
                 ];
             }
-            $this->storeQuestions($version, $questions, $rows);
-            $this->db->table('imports')->insert([
-                'admin_id' => $admin, 'assignment_id' => $id, 'status' => 'completed', 'row_count' => count($rows), ...$timestamps,
-            ]);
+            if ($rows) {
+                $this->storeQuestions($version, $questions, $rows);
+                $this->db->table('imports')->insert([
+                    'admin_id' => $admin, 'assignment_id' => $id, 'status' => 'completed', 'row_count' => count($rows), ...$timestamps,
+                ]);
+            }
             $this->db->table('activity_logs')->insert(['admin_id' => $admin, 'action' => "assignment.draft.created:{$id}"]);
 
             return $id;

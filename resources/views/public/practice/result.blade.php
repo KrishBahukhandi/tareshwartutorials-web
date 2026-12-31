@@ -1,6 +1,6 @@
-@extends('layouts.public')
+@extends(isset($preview) ? 'admin.practice.layout' : 'layouts.public')
 
-@section('title', 'Your Class 12 practice result')
+@section('title', isset($preview) ? 'Preview result' : 'Your Class 12 practice result')
 @push('head')
     <meta name="robots" content="noindex">
 @endpush
@@ -10,7 +10,7 @@
         $language = $attempt['subject'] === 'hindi' ? 'hi' : 'en';
     @endphp
     <div class="page-heading max-w-[900px]" data-practice-completed="{{ $attempt['id'] }}">
-        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · <span lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</span>@if(isset($attempt['test']['difficulty'])) · {{ ucfirst($attempt['test']['difficulty']) }}@endif</p>
+        <p class="metadata">{{ $attempt['className'] ?? 'Class 12' }} {{ $attempt['subjectName'] }} · <span lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</span>@if(isset($attempt['test']['difficulty'])) · {{ ucfirst($attempt['test']['difficulty']) }}@endif</p>
         <h1>Your practice result</h1>
     </div>
     <section aria-label="Score summary" class="mb-10 max-w-[900px] rounded-3xl bg-(--hero) p-5 sm:p-7">
@@ -25,13 +25,18 @@
             <p class="mt-4" role="status">Email delivery wasn’t confirmed. Your score and answer review are available here.</p>
         @endif
         <div class="mt-5 flex flex-wrap gap-3">
-            @if(isset($attempt['test']['next_assignment']))
-                <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['test']['next_assignment']]) }}">Try {{ ucfirst(\App\Support\PracticeCatalog::DIFFICULTIES[$attempt['test']['difficulty']]['next']) }} next <x-icon name="arrow"/></a>
-            @endif
-            @isset($attempt['assignment'])
-                <a class="button @if(isset($attempt['test']['next_assignment'])) secondary @endif" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
+            @isset($preview)
+                <a class="button" href="{{ route('practice-admin.assignments.preview', $preview->id, false) }}">Try again</a>
+                <a class="button secondary" href="{{ route('practice-admin.assignments.show', $preview->id, false) }}">Return to draft</a>
+            @else
+                @if(isset($attempt['test']['next_assignment']))
+                    <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['test']['next_assignment']]) }}">Try {{ ucfirst(\App\Support\PracticeCatalog::DIFFICULTIES[$attempt['test']['difficulty']]['next']) }} next <x-icon name="arrow"/></a>
+                @endif
+                @isset($attempt['assignment'])
+                    <a class="button @if(isset($attempt['test']['next_assignment'])) secondary @endif" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
+                @endisset
+                <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject'], 'mode' => isset($attempt['test']['chapter_count']) ? 'full' : null]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
             @endisset
-            <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject'], 'mode' => isset($attempt['test']['chapter_count']) ? 'full' : null]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
         </div>
         @if(isset($attempt['test']['difficulty'], $attempt['test']['note_id']))
             <a class="text-link mt-4" href="{{ route('notes.show', $attempt['test']['note_id']) }}">Review the study notes <x-icon name="arrow"/></a>
@@ -44,9 +49,13 @@
             <ul class="mt-3 divide-y divide-(--line)">
                 @foreach($attempt['chapterScores'] as $slug => $chapterScore)
                     <li class="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3 py-2">
-                        <a class="text-link min-w-0 text-sm" href="{{ route('practice.tests.show', [$attempt['subject'], $slug.'-'.$attempt['test']['difficulty']]) }}">
-                            <span class="sr-only">Practise </span>{{ $chapterScore['title'] }}
-                        </a>
+                        @isset($preview)
+                            <span class="text-sm">{{ $chapterScore['title'] }}</span>
+                        @else
+                            <a class="text-link min-w-0 text-sm" href="{{ route('practice.tests.show', [$attempt['subject'], $slug.'-'.$attempt['test']['difficulty']]) }}">
+                                <span class="sr-only">Practise </span>{{ $chapterScore['title'] }}
+                            </a>
+                        @endisset
                         <span class="font-semibold">{{ $chapterScore['score'] }} of {{ $chapterScore['total'] }}</span>
                     </li>
                 @endforeach
@@ -79,7 +88,10 @@
                     @unless($correct)
                         <p class="mt-1"><strong>Correct answer.</strong> <span lang="{{ $language }}">{{ $question['options'][$question['answer']] }}</span></p>
                     @endunless
-                    <p class="muted mt-2" lang="{{ $language }}">{{ $question['explanation'] }}</p>
+                    @isset($question['solution'])
+                        <p class="mt-2 whitespace-pre-line" lang="{{ $language }}"><strong>Solution.</strong> {{ $question['solution'] }}</p>
+                    @endisset
+                    <p class="muted mt-2 whitespace-pre-line" lang="{{ $language }}">{{ $question['explanation'] }}</p>
                 </li>
             @endforeach
         </ol>

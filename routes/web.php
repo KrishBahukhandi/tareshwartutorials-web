@@ -3,6 +3,8 @@
 use App\Http\Controllers\Admin\PracticeAssignmentController;
 use App\Http\Controllers\Admin\PracticeCatalogController;
 use App\Http\Controllers\Admin\PracticeDashboardController;
+use App\Http\Controllers\Admin\PracticePreviewController;
+use App\Http\Controllers\Admin\PracticeQuestionController;
 use App\Http\Controllers\Admin\ResourceController as AdminResourceController;
 use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
@@ -30,6 +32,19 @@ Route::domain(config('practice.admin_host'))->name('practice-admin.')
             Route::get('/template/{scope}.csv', 'template')->whereIn('scope', ['chapter', 'full'])->name('template');
             Route::post('/', 'store')->name('store');
             Route::get('/{assignment}', 'show')->whereNumber('assignment')->name('show');
+        });
+
+        Route::prefix('assignments/{assignment}')->whereNumber(['assignment', 'question'])->name('assignments.')->group(function () {
+            Route::get('/preview', [PracticePreviewController::class, 'show'])->name('preview');
+            Route::post('/preview', [PracticePreviewController::class, 'grade'])->name('grade');
+
+            Route::prefix('questions')->name('questions.')->controller(PracticeQuestionController::class)->group(function () {
+                Route::get('/create', 'form')->name('create');
+                Route::post('/', 'save')->name('store');
+                Route::get('/{question}/edit', 'form')->name('edit');
+                Route::patch('/{question}', 'save')->name('update');
+                Route::delete('/{question}', 'destroy')->name('destroy');
+            });
         });
 
         $catalogPaths = [

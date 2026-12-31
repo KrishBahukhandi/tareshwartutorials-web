@@ -29,7 +29,8 @@ class StorePracticeAssignmentRequest extends FormRequest
             'scope' => ['required', 'in:chapter,full'],
             'chapter_id' => ['required_if:scope,chapter', 'prohibited_if:scope,full', 'nullable', 'integer', 'min:1'],
             'difficulty' => ['required', Rule::in(array_keys(PracticeCatalog::DIFFICULTIES))],
-            'csv' => ['bail', 'required', 'file', 'max:'.PracticeAssignmentCsv::MAX_KB, 'extensions:csv', 'mimetypes:text/plain,text/csv,application/csv,text/x-csv'],
+            'source' => ['sometimes', 'required', 'in:csv,manual'],
+            'csv' => ['bail', 'exclude_if:source,manual', 'required', 'file', 'max:'.PracticeAssignmentCsv::MAX_KB, 'extensions:csv', 'mimetypes:text/plain,text/csv,application/csv,text/x-csv'],
         ];
     }
 

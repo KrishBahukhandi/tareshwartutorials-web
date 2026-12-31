@@ -15,6 +15,12 @@ function filterOptions(select, options, parent) {
 function refresh() {
     filterOptions(subject, subjects, fields.class_id.value);
     filterOptions(chapter, chapters, subject.value);
+    const manual = fields.source.value === 'manual';
+    fields.csv.disabled = manual;
+    form.querySelector('[data-button-label]').textContent = manual ? 'Create draft and add question' : 'Save draft';
+    for (const panel of form.querySelectorAll('[data-source]')) {
+        panel.hidden = panel.dataset.source !== fields.source.value;
+    }
     const full = fields.scope.value === 'full';
     chapter.disabled = full;
     chapter.closest('label').hidden = full;
@@ -24,7 +30,7 @@ function refresh() {
 }
 
 form.addEventListener('change', event => {
-    if (['class_id', 'subject_id', 'scope'].includes(event.target.name)) {
+    if (['class_id', 'subject_id', 'scope', 'source'].includes(event.target.name)) {
         refresh();
     }
 });

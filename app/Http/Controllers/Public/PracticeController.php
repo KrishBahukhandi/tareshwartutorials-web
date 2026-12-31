@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\StartPracticeRequest;
 use App\Mail\PracticeResult;
 use App\Support\PracticeCatalog;
+use App\Support\PracticeScore;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
@@ -108,36 +109,17 @@ class PracticeController extends Controller
             'answers.size' => 'Choose an answer for each question.',
             'answers.list' => 'Choose an answer for each question.',
         ]);
-        $answers = array_map('intval', $validated['answers']);
-        $score = 0;
-        $chapterScores = [];
-        foreach ($questions as $index => $question) {
-            $mark = (int) ($question['answer'] === $answers[$index]);
-            $score += $mark;
-            if (isset($question['chapter'])) {
-                $chapter = $question['chapter'];
-                $slug = $chapter['slug'];
-                $chapterScores[$slug] ??= ['title' => $chapter['title'], 'score' => 0, 'total' => 0];
-                $chapterScores[$slug]['score'] += $mark;
-                $chapterScores[$slug]['total']++;
-            }
-        }
-
+        $result = PracticeScore::grade($questions, $validated['answers']);
         $contact = $state['contact'];
         unset($state['contact']);
-        $state['answers'] = $answers;
-        $state['score'] = $score;
-        $state['total'] = $total;
+        $state = [...$state, ...$result];
         $state['emailStatus'] = $contact === null ? 'off' : 'unconfirmed';
-        if ($chapterScores !== []) {
-            $state['chapterScores'] = $chapterScores;
-        }
 
         $request->session()->put('practice.attempt', $state);
         $request->session()->save();
 
         if ($contact !== null) {
-            $status = $this->sendResult($contact, $state['subjectName'], $state['test']['title'], $score, $total);
+            $status = $this->sendResult($contact, $state['subjectName'], $state['test']['title'], $result['score'], $total);
             $request->session()->put('practice.attempt.emailStatus', $status);
         }
 
