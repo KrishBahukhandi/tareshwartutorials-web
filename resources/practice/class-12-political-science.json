@@ -1,0 +1,767 @@
+[
+    {
+        "title": "The End of Bipolarity",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Why was the Cold War international system described as bipolar?",
+                "options": [
+                    "Power was organised around two rival blocs led by the United States and the Soviet Union.",
+                    "Each nation was led by two political parties.",
+                    "Exactly two countries belonged to the United Nations.",
+                    "Global trade was managed by two institutions."
+                ],
+                "answer": 0,
+                "explanation": "Bipolarity refers to two dominant centres of power, which structured many alliances during the Cold War."
+            },
+            {
+                "prompt": "What immediate structural change followed the dissolution of the Soviet Union in 1991?",
+                "options": [
+                    "All Soviet republics joined the European Union.",
+                    "The Warsaw Pact expanded across Asia.",
+                    "The United States withdrew from world affairs.",
+                    "Several former Soviet republics became independent states."
+                ],
+                "answer": 3,
+                "explanation": "The USSR broke up into sovereign states. This ended the Soviet Union as one of the two Cold War poles."
+            },
+            {
+                "prompt": "In the post-Soviet context, what did ‘shock therapy’ refer to?",
+                "options": [
+                    "A plan to restore central economic planning throughout Europe",
+                    "A proposal to close all overseas diplomatic missions",
+                    "A rapid transition from state-directed economies toward market economies",
+                    "A collective military training exercise"
+                ],
+                "answer": 2,
+                "explanation": "Shock therapy involved rapid changes such as liberalising prices and privatising state enterprises. Outcomes differed across countries."
+            },
+            {
+                "prompt": "Which former Soviet republic shown in a Central Asia map exercise lies south of Russia and has a Caspian Sea coast?",
+                "options": [
+                    "Belarus",
+                    "Kazakhstan",
+                    "Estonia",
+                    "Armenia"
+                ],
+                "answer": 1,
+                "explanation": "Kazakhstan shares a long border with Russia and has a western coast on the Caspian Sea."
+            }
+        ]
+    },
+    {
+        "title": "Contemporary Centres of Power",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What makes the European Union an example of regional integration?",
+                "options": [
+                    "All member states have identical languages and laws in every field.",
+                    "Member states share institutions and cooperate over areas such as their internal market.",
+                    "Membership is open only to Asian states.",
+                    "It functions solely as a temporary military coalition."
+                ],
+                "answer": 1,
+                "explanation": "EU states work through common institutions and rules in selected areas while retaining national governments."
+            },
+            {
+                "prompt": "Which approach is associated with the ‘ASEAN Way’?",
+                "options": [
+                    "Consultation, consensus and respect for members’ sovereignty",
+                    "Binding decisions imposed by an external power",
+                    "A uniform domestic law for all countries",
+                    "Withdrawal from regional diplomacy"
+                ],
+                "answer": 0,
+                "explanation": "ASEAN typically emphasises consultation and consensus, alongside respect for member states’ sovereignty."
+            },
+            {
+                "prompt": "Why did China’s economic reforms beginning in 1978 mark a change?",
+                "options": [
+                    "They ended all international trade with China.",
+                    "They abolished every form of state ownership immediately.",
+                    "They made China a member of the European Union.",
+                    "They expanded the role of markets and opened parts of the economy to foreign investment."
+                ],
+                "answer": 3,
+                "explanation": "The reforms gradually introduced market mechanisms and opened selected areas to foreign economic activity."
+            },
+            {
+                "prompt": "Which quality can help Japan or South Korea influence world affairs even apart from the size of their territory?",
+                "options": [
+                    "Their control of the UN General Assembly’s votes",
+                    "Their membership in a single world government",
+                    "Their technology, industrial capacity and links to global trade",
+                    "Their ability to set interest rates for all Asian countries."
+                ],
+                "answer": 2,
+                "explanation": "Economic and technological strength can translate into international influence."
+            }
+        ]
+    },
+    {
+        "title": "Contemporary South Asia",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What is a main purpose of the South Asian Association for Regional Cooperation (SAARC)?",
+                "options": [
+                    "To replace all South Asian national constitutions",
+                    "To operate as a global trade court",
+                    "To promote cooperation among South Asian countries",
+                    "To create military command over all member countries"
+                ],
+                "answer": 2,
+                "explanation": "SAARC is a regional organisation established to promote cooperation and development among its members."
+            },
+            {
+                "prompt": "Which country in the region transitioned from monarchy to a republic in 2008?",
+                "options": [
+                    "Bhutan",
+                    "Nepal",
+                    "Maldives",
+                    "Sri Lanka"
+                ],
+                "answer": 1,
+                "explanation": "Nepal’s Constituent Assembly abolished the monarchy and declared the country a republic in 2008."
+            },
+            {
+                "prompt": "What political issue was central to discussions of the ethnic conflict in Sri Lanka?",
+                "options": [
+                    "Claims about political equality and autonomy for the Tamil minority",
+                    "Whether Sri Lanka should join the European Union",
+                    "A trade dispute over shared borders with Nepal",
+                    "A proposal to abolish the United Nations"
+                ],
+                "answer": 0,
+                "explanation": "Debates concerned language, political representation, discrimination and demands for Tamil autonomy."
+            },
+            {
+                "prompt": "Which country was established as an independent state in 1971 after the conflict in what had been East Pakistan?",
+                "options": [
+                    "Bhutan",
+                    "Nepal",
+                    "Sri Lanka",
+                    "Bangladesh"
+                ],
+                "answer": 3,
+                "explanation": "East Pakistan became independent Bangladesh in 1971."
+            }
+        ]
+    },
+    {
+        "title": "International Organizations",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which feature distinguishes the UN General Assembly from the UN Security Council?",
+                "options": [
+                    "Every member state has a permanent seat on the Security Council.",
+                    "Only the five permanent members can speak in the General Assembly.",
+                    "General Assembly members each have a veto.",
+                    "Every UN member state has a seat and a vote in the General Assembly."
+                ],
+                "answer": 3,
+                "explanation": "The General Assembly contains all UN member states. The Security Council has restricted membership."
+            },
+            {
+                "prompt": "What does the veto of a permanent UN Security Council member do on a substantive draft resolution?",
+                "options": [
+                    "It automatically expels every state that supported the resolution.",
+                    "It transfers the vote to the International Court of Justice.",
+                    "It can prevent the resolution from being adopted.",
+                    "It makes the resolution binding without a vote."
+                ],
+                "answer": 2,
+                "explanation": "A negative vote by a permanent member can block adoption of a substantive resolution."
+            },
+            {
+                "prompt": "What is a common argument for reforming the composition of the UN Security Council?",
+                "options": [
+                    "Its current rules already give every UN member a permanent seat.",
+                    "Its permanent membership should better reflect present-day global representation.",
+                    "Global institutions should handle no security issues.",
+                    "The General Assembly should have fewer member states."
+                ],
+                "answer": 1,
+                "explanation": "Reform proposals often seek greater representation for regions and countries that lack permanent seats."
+            },
+            {
+                "prompt": "Which UN organ settles legal disputes between states that accept its jurisdiction?",
+                "options": [
+                    "International Court of Justice",
+                    "UN Secretariat",
+                    "UN General Assembly",
+                    "UN Economic and Social Council"
+                ],
+                "answer": 0,
+                "explanation": "The ICJ is the principal judicial organ of the United Nations and can decide disputes when it has jurisdiction."
+            }
+        ]
+    },
+    {
+        "title": "Security in the Contemporary World",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which concern is a traditional security issue in the sense of protection from external military threats?",
+                "options": [
+                    "A neighbouring state threatening armed invasion",
+                    "A sudden rise in malnutrition",
+                    "Limited access to clean drinking water",
+                    "Disruption of education after flooding"
+                ],
+                "answer": 0,
+                "explanation": "Traditional external security focuses on threats to a state's territory and sovereignty, especially military threats."
+            },
+            {
+                "prompt": "Which example best illustrates the idea of human security?",
+                "options": [
+                    "Counting only the number of armed forces a state has",
+                    "Treating all forms of vulnerability as military threats",
+                    "Measuring security solely by the length of borders",
+                    "Protecting displaced families from hunger, disease and violence"
+                ],
+                "answer": 3,
+                "explanation": "Human security takes the safety and welfare of people as the starting point."
+            },
+            {
+                "prompt": "Why is monitoring a rapidly spreading disease often treated as a cooperative security issue?",
+                "options": [
+                    "Each government can completely control pathogens in all other countries.",
+                    "Trade agreements replace all public-health institutions.",
+                    "Health risks can cross borders and benefit from shared information and coordinated response.",
+                    "Disease surveillance is relevant only to border armies."
+                ],
+                "answer": 2,
+                "explanation": "Cross-border problems can require cooperation through transparent information sharing and coordinated public action."
+            },
+            {
+                "prompt": "What is the basic security purpose of a balance-of-power policy?",
+                "options": [
+                    "To make all states adopt the same currency",
+                    "To prevent one state from becoming strong enough to dominate others unchecked",
+                    "To establish one universal domestic court",
+                    "To make all international borders unnecessary"
+                ],
+                "answer": 1,
+                "explanation": "The policy seeks to counter concentrations of power through alliances, diplomatic action or stronger capabilities."
+            }
+        ]
+    },
+    {
+        "title": "Environment and Natural Resources",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which example is treated as a global common rather than a resource located within one country’s territory?",
+                "options": [
+                    "A privately owned field",
+                    "The high seas beyond national jurisdictions",
+                    "A reservoir entirely within one municipality",
+                    "A mine on one country's territory"
+                ],
+                "answer": 1,
+                "explanation": "Global commons lie beyond individual national jurisdictions. Their management benefits from international cooperation."
+            },
+            {
+                "prompt": "What does the principle of common but differentiated responsibilities recognise?",
+                "options": [
+                    "All countries share environmental responsibilities, while their historical contributions and capacities differ.",
+                    "Only countries that industrialised recently have any environmental responsibilities.",
+                    "Every country must make the same contribution in every treaty.",
+                    "Environmental priorities should be set by one country alone."
+                ],
+                "answer": 0,
+                "explanation": "The principle recognises a shared task and differences in responsibility and capacity."
+            },
+            {
+                "prompt": "Why do some indigenous communities seek a voice in decisions about forests and other natural resources?",
+                "options": [
+                    "Environmental decisions affect only state budgets.",
+                    "Communities living near forests never use their resources.",
+                    "Land rights have no relevance to conservation.",
+                    "Their livelihoods, cultural practices and relationships with the land may depend on them."
+                ],
+                "answer": 3,
+                "explanation": "Communities can have direct economic, social and cultural stakes in how resources are managed."
+            },
+            {
+                "prompt": "A river crosses three countries, and pollution upstream affects downstream communities. What response directly addresses the shared problem?",
+                "options": [
+                    "Measuring water quality in only the last country",
+                    "Moving monitoring stations away from polluted tributaries",
+                    "Agreeing on monitoring standards and sharing information across the basin",
+                    "Treating each part of the river as ecologically unrelated"
+                ],
+                "answer": 2,
+                "explanation": "A cross-border basin links upstream and downstream effects. Agreement and shared data help countries coordinate."
+            }
+        ]
+    },
+    {
+        "title": "Globalisation",
+        "section": "Contemporary World Politics",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which example best shows the economic dimension of globalisation?",
+                "options": [
+                    "A classroom moves its desks into a new arrangement.",
+                    "A town holds a local election without overseas involvement.",
+                    "A product is designed in one country, assembled in another and sold in many markets.",
+                    "A village changes the date of a community meeting."
+                ],
+                "answer": 2,
+                "explanation": "Cross-border production and sales link firms, workers and consumers across national economies."
+            },
+            {
+                "prompt": "What does cultural heterogenisation mean in debates about globalisation?",
+                "options": [
+                    "Every community replaces its language with the same language.",
+                    "Global influences mix with local practices to produce different cultural forms.",
+                    "Cultural forms cease to travel between countries.",
+                    "All local traditions disappear as soon as new goods arrive."
+                ],
+                "answer": 1,
+                "explanation": "Heterogenisation focuses on adaptation and diversity. Local groups can reinterpret influences in their own ways."
+            },
+            {
+                "prompt": "Which change made it easier to coordinate production and exchange messages over long distances quickly?",
+                "options": [
+                    "The growth of digital communication networks",
+                    "A decline in the ability to transfer information",
+                    "The replacement of all electronic messages by paper mail",
+                    "The end of international connections between cities"
+                ],
+                "answer": 0,
+                "explanation": "Modern communication technology lowers the time and cost of transmitting information across borders."
+            },
+            {
+                "prompt": "Why can globalisation have uneven effects within a country?",
+                "options": [
+                    "Every worker and firm starts with identical resources.",
+                    "Economic change always affects every group equally.",
+                    "The effects are determined only by the names of trade agreements.",
+                    "Groups vary in the skills, resources and market access that help them benefit."
+                ],
+                "answer": 3,
+                "explanation": "Access to investment, skills and markets shapes which groups can seize opportunities and which face adjustment costs."
+            }
+        ]
+    },
+    {
+        "title": "Challenges of Nation-Building",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which challenge accompanied the Partition of British India in 1947?",
+                "options": [
+                    "Large-scale displacement and the need to resettle refugees",
+                    "Forming the European Union",
+                    "Creating the Soviet Union",
+                    "Transferring the capital of independent India to Colombo"
+                ],
+                "answer": 0,
+                "explanation": "Partition caused vast population movements and required relief and rehabilitation on a large scale."
+            },
+            {
+                "prompt": "What was a main basis for reorganising many Indian states in 1956?",
+                "options": [
+                    "A uniform size for all states",
+                    "Membership of political parties",
+                    "The age of each state capital",
+                    "Language"
+                ],
+                "answer": 3,
+                "explanation": "The reorganisation redrew many state boundaries along linguistic lines while retaining a federal union."
+            },
+            {
+                "prompt": "What task was addressed through instruments of accession during the integration of princely states?",
+                "options": [
+                    "Conducting direct elections to the United Nations",
+                    "Settling the boundary between China and Japan",
+                    "Bringing princely states into the Indian Union",
+                    "Preparing India’s first agricultural budget"
+                ],
+                "answer": 2,
+                "explanation": "Accession provided a legal route for princely states to join the new Dominion and subsequently the Union."
+            },
+            {
+                "prompt": "Why was acknowledging linguistic identities through states compatible with nation-building?",
+                "options": [
+                    "It removed all ties between states and the Union.",
+                    "It provided a constitutional way to recognise diversity within a common federal system.",
+                    "It made administrative boundaries permanent regardless of circumstances.",
+                    "It required people to abandon regional languages."
+                ],
+                "answer": 1,
+                "explanation": "Federal arrangements can accommodate identities locally while maintaining shared national institutions."
+            }
+        ]
+    },
+    {
+        "title": "Era of One-Party Dominance",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What distinguishes India’s early period of Congress dominance from a one-party system?",
+                "options": [
+                    "Opposition candidates were prohibited by law.",
+                    "Opposition parties could contest regular, competitive elections.",
+                    "Voters chose only among Congress nominees.",
+                    "The Constitution reserved all seats for one party."
+                ],
+                "answer": 1,
+                "explanation": "Congress won many elections in a system that still allowed other parties to organise and contest."
+            },
+            {
+                "prompt": "What principle allowed adult citizens across social and economic groups to vote in India’s first general election in 1951–52?",
+                "options": [
+                    "Universal adult franchise",
+                    "A property qualification",
+                    "Hereditary voting rights",
+                    "Separate voting rights for taxpayers only"
+                ],
+                "answer": 0,
+                "explanation": "Universal adult franchise gives eligible adult citizens the vote without wealth, literacy or social-status qualifications."
+            },
+            {
+                "prompt": "Which state elected a Communist-led government in 1957?",
+                "options": [
+                    "Punjab",
+                    "Gujarat",
+                    "Rajasthan",
+                    "Kerala"
+                ],
+                "answer": 3,
+                "explanation": "Kerala elected a Communist-led government in 1957, an important example of competitive state politics in the early decades."
+            },
+            {
+                "prompt": "What helped Congress act as a broad electoral coalition in the early decades?",
+                "options": [
+                    "It excluded every organisation that opposed colonial rule.",
+                    "It relied on one regional community alone.",
+                    "It included leaders and supporters from different social groups and ideological positions.",
+                    "It contested elections only in a single province."
+                ],
+                "answer": 2,
+                "explanation": "Congress drew together varied constituencies and currents developed during the national movement."
+            }
+        ]
+    },
+    {
+        "title": "Politics of Planned Development",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What does ‘mixed economy’ describe in the context of India’s post-independence development strategy?",
+                "options": [
+                    "A system where the state owns every shop and farm",
+                    "An economy with no public institutions",
+                    "The coexistence of public-sector and private-sector activity",
+                    "Complete dependence on overseas production"
+                ],
+                "answer": 2,
+                "explanation": "The state invested and planned in selected areas while private enterprise and markets also operated."
+            },
+            {
+                "prompt": "Which sector did the Second Five-Year Plan give a strong emphasis to?",
+                "options": [
+                    "International tourism only",
+                    "Heavy industry and capital goods",
+                    "Small retail trade only",
+                    "Auctioning all public enterprises"
+                ],
+                "answer": 1,
+                "explanation": "The Second Plan prioritised building heavy industrial capacity and the capital-goods base."
+            },
+            {
+                "prompt": "Which priority was prominent in India’s First Five-Year Plan?",
+                "options": [
+                    "Agriculture and irrigation",
+                    "Space tourism",
+                    "A nationwide shift away from food production",
+                    "Eliminating investment in rural infrastructure"
+                ],
+                "answer": 0,
+                "explanation": "The First Plan placed substantial emphasis on agriculture, irrigation and addressing food and rehabilitation needs."
+            },
+            {
+                "prompt": "Why could supporters of planning favour public investment in basic infrastructure?",
+                "options": [
+                    "Public investment always requires rejecting all private activity.",
+                    "Infrastructure can be built only after the need for it disappears.",
+                    "Planning gives every investment a guaranteed profit.",
+                    "Large, long-term projects might benefit the whole economy even if private investors could not quickly recover their costs."
+                ],
+                "answer": 3,
+                "explanation": "Long payback periods and broad public benefits can justify coordinated public investment."
+            }
+        ]
+    },
+    {
+        "title": "India’s External Relations",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "What did India’s policy of non-alignment during the Cold War principally seek?",
+                "options": [
+                    "Withdrawal from all diplomatic relations",
+                    "Automatic support for one superpower’s decisions",
+                    "An obligation to remain neutral on every international issue",
+                    "Freedom to decide foreign-policy positions without joining a rival military bloc"
+                ],
+                "answer": 3,
+                "explanation": "Non-alignment aimed to preserve independent foreign-policy judgement while remaining active in international affairs."
+            },
+            {
+                "prompt": "What idea was central to the Panchsheel principles associated with the 1954 India–China agreement?",
+                "options": [
+                    "Mandatory membership in a common military alliance",
+                    "Abolition of all international borders",
+                    "Peaceful coexistence and mutual respect for sovereignty",
+                    "Interference in each other’s domestic affairs"
+                ],
+                "answer": 2,
+                "explanation": "Panchsheel emphasised principles such as sovereignty, non-aggression, non-interference and peaceful coexistence."
+            },
+            {
+                "prompt": "Which event was a major outcome of the 1971 war in South Asia?",
+                "options": [
+                    "Nepal became a republic.",
+                    "Bangladesh became independent.",
+                    "China joined ASEAN.",
+                    "Sri Lanka joined the European Union."
+                ],
+                "answer": 1,
+                "explanation": "The conflict culminated in the independence of Bangladesh, formerly East Pakistan."
+            },
+            {
+                "prompt": "What does strategic autonomy mean in a foreign-policy decision?",
+                "options": [
+                    "Making choices based on one’s own interests and judgement while cooperating where appropriate",
+                    "Rejecting all international partnerships in advance",
+                    "Following another state’s instructions in every case",
+                    "Giving a foreign organisation authority over all domestic laws"
+                ],
+                "answer": 0,
+                "explanation": "Strategic autonomy preserves the ability to decide independently while leaving room for cooperation."
+            }
+        ]
+    },
+    {
+        "title": "Challenges to and Restoration of the Congress System",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Why did the 1967 elections mark a turning point in Indian politics?",
+                "options": [
+                    "Congress lost power in several states and non-Congress governments became more common.",
+                    "India elected its first Lok Sabha in 1967.",
+                    "A constitutional ban ended opposition parties.",
+                    "Political competition disappeared in the states."
+                ],
+                "answer": 0,
+                "explanation": "The election weakened Congress dominance in several state assemblies and led to more coalition and opposition-led governments."
+            },
+            {
+                "prompt": "Which event most clearly showed internal divisions within Congress in 1969?",
+                "options": [
+                    "All opposition parties merged into Congress.",
+                    "The first general election was postponed.",
+                    "All state governments were abolished.",
+                    "The party split into rival groups."
+                ],
+                "answer": 3,
+                "explanation": "A conflict involving Indira Gandhi and organisational leaders produced a formal Congress split in 1969."
+            },
+            {
+                "prompt": "What kind of appeal did the ‘Garibi Hatao’ slogan make in the 1971 Lok Sabha election?",
+                "options": [
+                    "A call to withdraw from state elections",
+                    "A promise to abolish universal voting",
+                    "A direct appeal centred on eliminating poverty",
+                    "An appeal to end all public spending"
+                ],
+                "answer": 2,
+                "explanation": "The slogan means ‘remove poverty’ and put poverty alleviation at the centre of the campaign appeal."
+            },
+            {
+                "prompt": "What is a coalition government in a state assembly?",
+                "options": [
+                    "A ministry appointed without an assembly",
+                    "A ministry formed with the cooperation of more than one political party",
+                    "A government that holds no elections",
+                    "A legislature consisting of one elected member"
+                ],
+                "answer": 1,
+                "explanation": "A coalition relies on multiple parties that come together to form or sustain the government."
+            }
+        ]
+    },
+    {
+        "title": "The Crisis of Democratic Order",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "In which year was the Emergency that lasted until 1977 proclaimed on the then-available ground of internal disturbance?",
+                "options": [
+                    "1962",
+                    "1975",
+                    "1967",
+                    "1984"
+                ],
+                "answer": 1,
+                "explanation": "The Emergency at the centre of this chapter was proclaimed in June 1975 and ended in 1977."
+            },
+            {
+                "prompt": "Which change during the 1975–77 Emergency illustrates a restriction on free public debate?",
+                "options": [
+                    "Pre-publication censorship of the press",
+                    "Expansion of competitive state elections in every state",
+                    "Removal of restrictions on political meetings",
+                    "A requirement that all policy debates be broadcast live"
+                ],
+                "answer": 0,
+                "explanation": "Press censorship restricted which news and criticism could be published."
+            },
+            {
+                "prompt": "What did the 1977 Lok Sabha election demonstrate?",
+                "options": [
+                    "The election could produce no change of government.",
+                    "Voting after a national crisis permanently became compulsory.",
+                    "Every constituency elected candidates from the same party.",
+                    "Voters could remove the incumbent government through an election after the Emergency."
+                ],
+                "answer": 3,
+                "explanation": "The election brought the Janata Party to power and showed the electorate could hold the previous government accountable."
+            },
+            {
+                "prompt": "Why are independent courts and a free press valuable during a crisis?",
+                "options": [
+                    "They guarantee that governments can never make hard decisions.",
+                    "They take the place of the elected legislature.",
+                    "They provide scrutiny and help test whether government measures are lawful and justified.",
+                    "They make emergency powers permanent."
+                ],
+                "answer": 2,
+                "explanation": "Independent institutions can scrutinise the use of extraordinary powers and protect democratic accountability."
+            }
+        ]
+    },
+    {
+        "title": "Regional Aspirations",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which northeastern state is associated with the 1986 accord that ended a long insurgency and was followed by statehood in 1987?",
+                "options": [
+                    "Assam",
+                    "Tripura",
+                    "Mizoram",
+                    "Sikkim"
+                ],
+                "answer": 2,
+                "explanation": "The 1986 Mizoram Accord was followed by Mizoram becoming a state in 1987."
+            },
+            {
+                "prompt": "Which principle best explains how federal arrangements can respond to regional aspirations?",
+                "options": [
+                    "Requiring every region to give up its language and local institutions",
+                    "Recognising regional needs and identity within a common constitutional framework",
+                    "Assuming every demand is identical across regions",
+                    "Banning all negotiation between the Union and states"
+                ],
+                "answer": 1,
+                "explanation": "Federal arrangements can accommodate regional identity or policy needs while keeping shared institutions."
+            },
+            {
+                "prompt": "Which state is associated with the 1985 Rajiv Gandhi–Harchand Singh Longowal Accord?",
+                "options": [
+                    "Punjab",
+                    "Kerala",
+                    "Bihar",
+                    "Odisha"
+                ],
+                "answer": 0,
+                "explanation": "The accord addressed issues arising from conflict and political demands in Punjab."
+            },
+            {
+                "prompt": "What feature of a negotiated settlement can help reduce long-running regional conflict?",
+                "options": [
+                    "It makes the existence of grievances irrelevant.",
+                    "It removes all channels for political participation.",
+                    "It replaces agreed terms with unilateral announcements.",
+                    "It creates commitments and institutions through which parties can address grievances peacefully."
+                ],
+                "answer": 3,
+                "explanation": "Agreed commitments and channels for participation make peaceful handling of disputes more plausible."
+            }
+        ]
+    },
+    {
+        "title": "Recent Developments in Indian Politics",
+        "section": "Politics in India Since Independence",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which trend became increasingly important at the Union level after the 1989 Lok Sabha election?",
+                "options": [
+                    "A permanent ban on regional parties",
+                    "An end to parliamentary elections",
+                    "A rule that all ministries must have judges as ministers",
+                    "Coalition and alliance politics involving multiple parties"
+                ],
+                "answer": 3,
+                "explanation": "The period after 1989 saw several governments formed or sustained through cooperation among parties."
+            },
+            {
+                "prompt": "What was a major policy issue associated with implementing the Mandal Commission recommendations in 1990?",
+                "options": [
+                    "Introducing language-based state boundaries for the first time",
+                    "Removing the right to vote in state elections",
+                    "Reservations for Other Backward Classes in central government employment",
+                    "Ending reservations in all educational institutions"
+                ],
+                "answer": 2,
+                "explanation": "The decision concerned reservations in central government jobs for Other Backward Classes and prompted wider debate over representation."
+            },
+            {
+                "prompt": "How can a regional party influence a coalition government at the Union level?",
+                "options": [
+                    "It can automatically veto every law passed by Parliament.",
+                    "It can negotiate policy priorities in exchange for participation or support.",
+                    "It can dissolve Parliament by winning a state election.",
+                    "It takes over the roles of every national party."
+                ],
+                "answer": 1,
+                "explanation": "Parties whose seats are needed for a majority may bargain over policy, ministries or the terms of support."
+            },
+            {
+                "prompt": "What does an electoral alliance often involve when two parties want to avoid splitting support in the same constituency?",
+                "options": [
+                    "Coordinating seat-sharing and backing an agreed candidate",
+                    "Insisting that all alliance parties run against each other in every seat",
+                    "Abolishing voter registration in contested seats",
+                    "Replacing elections with selection by a court"
+                ],
+                "answer": 0,
+                "explanation": "Seat-sharing lets alliance partners coordinate candidacies, while each party can retain its identity."
+            }
+        ]
+    }
+]

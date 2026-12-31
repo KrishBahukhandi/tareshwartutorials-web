@@ -28,7 +28,10 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
     $this->get($base.'&mode=full')->assertOk()->assertSee('Full-syllabus practice test')
         ->assertSee(($chapters * 2).' questions')
         ->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]));
-})->with([['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14]]);
+})->with([
+    ['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13],
+    ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17],
+]);
 
 test('a free full-syllabus test grades a selection from every chapter', function (string $subject, int $chapters) {
     Mail::fake();
@@ -61,7 +64,19 @@ test('a free full-syllabus test grades a selection from every chapter', function
     $this->get(route('practice.attempt.show', $attempt))->assertOk()
         ->assertSee("{$questionCount} of {$questionCount}")->assertSee('Answer review');
     Mail::assertNothingSent();
-})->with([['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14]]);
+})->with([['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17]]);
+
+test('geography keeps identically named chapters from its two books separate', function () {
+    $assignments = PracticeCatalog::assignments('geography');
+    $world = $assignments['international-trade-world'];
+    $india = $assignments['international-trade-india'];
+    expect($world['questions'])->not->toBe($india['questions']);
+
+    $this->get(route('practice.tests.show', ['geography', 'international-trade-world']))->assertOk()
+        ->assertSee('International Trade (World)')->assertSee('Fundamentals of Human Geography');
+    $this->get(route('practice.tests.show', ['geography', 'international-trade-india']))->assertOk()
+        ->assertSee('International Trade (India)')->assertSee('India: People and Economy');
+});
 
 test('accountancy keeps the Part B syllabus options separate for full tests', function () {
     $assignments = PracticeCatalog::assignments('accountancy');

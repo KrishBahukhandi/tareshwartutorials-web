@@ -16,6 +16,8 @@ class PracticeCatalog
         'accountancy' => 'Accountancy',
         'business-studies' => 'Business Studies',
         'economics' => 'Economics',
+        'political-science' => 'Political Science',
+        'geography' => 'Geography',
     ];
 
     public const FULL_SYLLABUS = 'full-syllabus';
@@ -48,7 +50,7 @@ class PracticeCatalog
                     'title' => $chapter['title'],
                     'note_id' => $chapter['note_id'],
                     'mode' => 'chapter',
-                    'section' => $subject === 'accountancy' ? ($options[$track] ?? 'Part A') : null,
+                    'section' => $subject === 'accountancy' ? ($options[$track] ?? 'Part A') : ($chapter['section'] ?? null),
                     'questions' => $chapter['questions'],
                 ];
                 $questionsByTrack[$track] ??= [];

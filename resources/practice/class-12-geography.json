@@ -1,0 +1,869 @@
+[
+    {
+        "title": "Human Geography: Nature and Scope",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which question best illustrates human geography?",
+                "options": [
+                    "How have irrigation and market access shaped settlement patterns in a dry region?",
+                    "How hot is Earth’s liquid outer core?",
+                    "What causes a lunar eclipse?",
+                    "Which chemical formula describes quartz?"
+                ],
+                "answer": 0,
+                "explanation": "Human geography studies people, their activities and their relationships with places and environments."
+            },
+            {
+                "prompt": "A community facing a dry climate uses drip irrigation to grow a wider range of crops. Which perspective is most directly illustrated?",
+                "options": [
+                    "Environmental determinism",
+                    "Continental drift",
+                    "Demographic transition",
+                    "Possibilism"
+                ],
+                "answer": 3,
+                "explanation": "Possibilism recognises environmental constraints and human choices that can broaden the possibilities within them."
+            },
+            {
+                "prompt": "A geographer studies migration patterns across several continents using the same questions and methods. Which approach is this?",
+                "options": [
+                    "Regional geography",
+                    "Stratigraphy",
+                    "Systematic geography",
+                    "Climatology"
+                ],
+                "answer": 2,
+                "explanation": "The systematic approach compares a single theme across areas. A regional study combines several themes to understand a particular place."
+            },
+            {
+                "prompt": "Which example illustrates the humanisation of nature?",
+                "options": [
+                    "A river changing course after a flood without human intervention",
+                    "Building terraces that reshape a slope for farming",
+                    "Sea waves eroding an uninhabited cliff",
+                    "A glacier advancing during a colder period"
+                ],
+                "answer": 1,
+                "explanation": "Built terraces show human activity changing the natural landscape."
+            }
+        ]
+    },
+    {
+        "title": "The World Population: Distribution, Density and Growth",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A country has 15 million residents and 300,000 km² of land. What is its arithmetic population density?",
+                "options": [
+                    "5 people per km²",
+                    "50 people per km²",
+                    "45 people per km²",
+                    "500 people per km²"
+                ],
+                "answer": 1,
+                "explanation": "Divide population by land area. 15,000,000 ÷ 300,000 = 50."
+            },
+            {
+                "prompt": "During demographic transition, death rates fall while birth rates remain high for a time. What happens to natural increase?",
+                "options": [
+                    "It becomes relatively high.",
+                    "It becomes negative immediately.",
+                    "It becomes zero.",
+                    "It becomes independent of birth and death rates."
+                ],
+                "answer": 0,
+                "explanation": "Natural increase is births minus deaths. A widening gap between a high birth rate and a falling death rate produces rapid increase."
+            },
+            {
+                "prompt": "Which group of conditions generally favours dense settlement?",
+                "options": [
+                    "Steep ice-covered slopes with little transport",
+                    "An isolated desert with little available water",
+                    "A high plateau with severe cold and shallow soils",
+                    "Reliable water, fertile plains and accessible transport"
+                ],
+                "answer": 3,
+                "explanation": "Flat fertile land, water and transport can support livelihoods and attract settlement."
+            },
+            {
+                "prompt": "Which change can increase a country’s population even when births equal deaths?",
+                "options": [
+                    "Emigration exceeding immigration",
+                    "Equal immigration and emigration",
+                    "Immigration exceeding emigration",
+                    "Population ageing with zero net migration"
+                ],
+                "answer": 2,
+                "explanation": "Births and deaths cancel in this example. Positive net migration adds residents."
+            }
+        ]
+    },
+    {
+        "title": "Human Development",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which three broad dimensions does the Human Development Index combine?",
+                "options": [
+                    "Military spending, exchange rates and rainfall",
+                    "Territory, population and urban density",
+                    "Health, education and standard of living",
+                    "Industrial exports, language diversity and coastline"
+                ],
+                "answer": 2,
+                "explanation": "HDI combines a long and healthy life, knowledge and a decent standard of living."
+            },
+            {
+                "prompt": "Country A has a higher income per person but lower schooling and shorter life expectancy than Country B. What conclusion is justified?",
+                "options": [
+                    "Country A must have a higher HDI.",
+                    "Income alone cannot determine which country has higher human development.",
+                    "Schooling does not contribute to human development.",
+                    "Country B must have the higher income after adjustment."
+                ],
+                "answer": 1,
+                "explanation": "Income is one component. Schooling and life expectancy also affect a multidimensional comparison."
+            },
+            {
+                "prompt": "Which action most directly reflects the equity pillar of human development?",
+                "options": [
+                    "Reducing barriers that prevent disadvantaged children from attending school",
+                    "Allowing only the highest earners to use public education",
+                    "Concentrating all new clinics in wealthy districts",
+                    "Reducing rural transport to clinics"
+                ],
+                "answer": 0,
+                "explanation": "Equity concerns fair access to opportunities and services."
+            },
+            {
+                "prompt": "Which statement distinguishes economic growth from human development?",
+                "options": [
+                    "Both concepts measure only a rise in population.",
+                    "Human development measures only the value of exports.",
+                    "Economic growth automatically gives every household the same outcomes.",
+                    "Economic growth measures a rise in output while human development examines improvements in people’s choices and capabilities."
+                ],
+                "answer": 3,
+                "explanation": "Higher output can create resources, but choices and opportunities also depend on health, education and access."
+            }
+        ]
+    },
+    {
+        "title": "Primary Activities",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which area is a classic example of extensive commercial grain cultivation?",
+                "options": [
+                    "The equatorial Amazon rainforest",
+                    "The high Himalayan icefields",
+                    "The Sahara interior",
+                    "The North American Prairies"
+                ],
+                "answer": 3,
+                "explanation": "The Prairies have large, mechanised farms that grow grain for sale."
+            },
+            {
+                "prompt": "A large estate in a humid tropical region grows tea for processing and sale. Which type of agriculture does it illustrate?",
+                "options": [
+                    "Nomadic herding",
+                    "Extensive commercial grain farming",
+                    "Plantation agriculture",
+                    "Mediterranean agriculture"
+                ],
+                "answer": 2,
+                "explanation": "Plantations typically produce a specialised crop for processing and commercial markets."
+            },
+            {
+                "prompt": "Why is commercial dairying often located near large urban markets or well-connected refrigerated routes?",
+                "options": [
+                    "Milk gains value only after long storage at room temperature.",
+                    "Fresh milk is perishable and needs fast, reliable delivery.",
+                    "Dairy products cannot be sold in cities.",
+                    "Urban markets eliminate the need to feed livestock."
+                ],
+                "answer": 1,
+                "explanation": "Perishability makes good access to consumers and cold-chain transport valuable."
+            },
+            {
+                "prompt": "A farming household earns income from growing crops and raising livestock on the same farm. Which type of agriculture is this?",
+                "options": [
+                    "Mixed farming",
+                    "Commercial grain farming only",
+                    "Market gardening only",
+                    "Pastoral nomadism"
+                ],
+                "answer": 0,
+                "explanation": "Mixed farming integrates crop production with livestock, often using outputs from one activity as inputs to the other."
+            }
+        ]
+    },
+    {
+        "title": "Secondary Activities",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which activity belongs to the secondary sector?",
+                "options": [
+                    "Turning timber into furniture",
+                    "Harvesting timber from a forest",
+                    "Delivering furniture to customers",
+                    "Financing a furniture store"
+                ],
+                "answer": 0,
+                "explanation": "Manufacturing transforms raw materials into products, making it secondary."
+            },
+            {
+                "prompt": "A sugar mill locates near fields where it sources freshly harvested cane. What explains its location most directly?",
+                "options": [
+                    "Access to a larger market for office services",
+                    "A need to avoid other manufacturing plants",
+                    "Distance from the farm as an advantage",
+                    "Proximity to a bulky, perishable raw material"
+                ],
+                "answer": 3,
+                "explanation": "Sugar cane is bulky and deteriorates after harvest. Locating nearby improves the supply of usable material."
+            },
+            {
+                "prompt": "Which feature is most characteristic of modern large-scale manufacturing?",
+                "options": [
+                    "Exclusive reliance on one artisan making each product by hand",
+                    "Production only for household consumption",
+                    "Specialised tasks coordinated with machinery and standardised production",
+                    "Absence of division of labour"
+                ],
+                "answer": 2,
+                "explanation": "Large-scale manufacturing typically uses machinery, division of labour and repeated, standardised processes."
+            },
+            {
+                "prompt": "Which feature often attracts a high-technology manufacturing cluster?",
+                "options": [
+                    "Lack of communication links",
+                    "Access to skilled workers and research institutions",
+                    "A requirement for untrained labour only",
+                    "Isolation from specialised suppliers"
+                ],
+                "answer": 1,
+                "explanation": "High-technology firms benefit from specialised skills, research networks and connected suppliers."
+            }
+        ]
+    },
+    {
+        "title": "Tertiary and Quaternary Activities",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which activity is an example of the tertiary sector?",
+                "options": [
+                    "A farm harvesting cotton",
+                    "A courier service delivering medical supplies",
+                    "A factory manufacturing cloth",
+                    "A mine extracting bauxite"
+                ],
+                "answer": 1,
+                "explanation": "The courier provides a service. Farming and mining extract or produce raw materials, while the factory manufactures goods."
+            },
+            {
+                "prompt": "Which activity best illustrates quaternary work?",
+                "options": [
+                    "A team analysing satellite data to generate information",
+                    "A farmer planting wheat",
+                    "A factory worker assembling a fan",
+                    "A retailer shelving packaged goods"
+                ],
+                "answer": 0,
+                "explanation": "Quaternary activities centre on specialised knowledge and information processing."
+            },
+            {
+                "prompt": "Which example shows the digital divide?",
+                "options": [
+                    "Two farms produce different crops using identical internet access.",
+                    "Two schools use different timetables in the same building.",
+                    "Two cities have different average rainfall but equivalent internet access.",
+                    "Two communities have very different access to reliable internet and usable devices."
+                ],
+                "answer": 3,
+                "explanation": "The digital divide refers to unequal access to digital tools, connectivity and associated opportunities."
+            },
+            {
+                "prompt": "A shop buys goods in bulk from a distributor, then sells individual items to households. Which of the shop’s functions is retail trade?",
+                "options": [
+                    "Supplying raw material to its manufacturer",
+                    "Making the items in a factory",
+                    "Selling individual items to final consumers",
+                    "Selling wholesale quantities only to other stores"
+                ],
+                "answer": 2,
+                "explanation": "Retail serves final consumers, while wholesale supplies business buyers, typically in larger quantities."
+            }
+        ]
+    },
+    {
+        "title": "Transport and Communication (World)",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "On a world map, which two water bodies are linked by the Suez Canal?",
+                "options": [
+                    "The Black Sea and the Caspian Sea",
+                    "The North Sea and the Baltic Sea",
+                    "The Mediterranean Sea and the Red Sea",
+                    "The Caribbean Sea and the Pacific Ocean"
+                ],
+                "answer": 2,
+                "explanation": "Suez crosses Egypt and connects the Mediterranean with the Red Sea."
+            },
+            {
+                "prompt": "Which Pacific port is the eastern endpoint of the classic Moscow–Vladivostok Trans-Siberian Railway route?",
+                "options": [
+                    "Vancouver",
+                    "Vladivostok",
+                    "Hamburg",
+                    "Perth"
+                ],
+                "answer": 1,
+                "explanation": "The route crosses Russia from Moscow to Vladivostok on the Pacific coast."
+            },
+            {
+                "prompt": "Which canal lets ships travel between the Atlantic and Pacific without sailing around the tip of South America?",
+                "options": [
+                    "Panama Canal",
+                    "Suez Canal",
+                    "Kiel Canal",
+                    "Corinth Canal"
+                ],
+                "answer": 0,
+                "explanation": "The Panama Canal crosses the Isthmus of Panama between the two ocean systems."
+            },
+            {
+                "prompt": "Which mode is generally suitable for international movement of bulky, low-value goods when speed is secondary?",
+                "options": [
+                    "Express air freight",
+                    "Passenger taxis",
+                    "Postal bicycles",
+                    "Ocean shipping"
+                ],
+                "answer": 3,
+                "explanation": "Ships carry large bulk volumes at low unit cost. Air transport is usually chosen for speed or high-value cargo."
+            }
+        ]
+    },
+    {
+        "title": "International Trade (World)",
+        "section": "Fundamentals of Human Geography",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A country exports goods worth 260 units and imports goods worth 310 units. What is its merchandise trade balance?",
+                "options": [
+                    "A surplus of 50 units",
+                    "A deficit of 570 units",
+                    "A surplus of 570 units",
+                    "A deficit of 50 units"
+                ],
+                "answer": 3,
+                "explanation": "Merchandise trade balance equals exports minus imports. 260 − 310 = −50."
+            },
+            {
+                "prompt": "Two countries sign a trading arrangement specifically with each other. Which term describes it?",
+                "options": [
+                    "Multilateral trade arrangement",
+                    "Domestic retail trade",
+                    "Bilateral trade arrangement",
+                    "Internal wholesale trade"
+                ],
+                "answer": 2,
+                "explanation": "A bilateral arrangement is between two parties. Multilateral arrangements involve several parties."
+            },
+            {
+                "prompt": "Which condition helps explain why two countries can benefit from specialising and trading?",
+                "options": [
+                    "Each country has exactly the same comparative advantage.",
+                    "Their opportunity costs for producing goods differ.",
+                    "Both countries can make only the same good at the same cost.",
+                    "The countries must produce every traded good in equal amounts."
+                ],
+                "answer": 1,
+                "explanation": "Different opportunity costs let each specialise relatively more in the goods it produces at a lower opportunity cost."
+            },
+            {
+                "prompt": "What function makes a port an entrepôt?",
+                "options": [
+                    "Receiving imported goods for transfer or re-export",
+                    "Handling only local passenger ferries",
+                    "Preventing every import from reaching foreign buyers",
+                    "Moving goods solely within one factory district"
+                ],
+                "answer": 0,
+                "explanation": "An entrepôt acts as a trade and redistribution centre through which goods may be re-exported."
+            }
+        ]
+    },
+    {
+        "title": "Population Distribution, Density, Growth and Composition",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A district has 2.4 million residents and an area of 12,000 km². What is its arithmetic population density?",
+                "options": [
+                    "200 people per km²",
+                    "20 people per km²",
+                    "500 people per km²",
+                    "2,000 people per km²"
+                ],
+                "answer": 0,
+                "explanation": "Arithmetic density divides total population by total area. 2,400,000 ÷ 12,000 = 200."
+            },
+            {
+                "prompt": "Which pair correctly matches the highest and lowest population densities among Indian states in Census 2011?",
+                "options": [
+                    "Highest: Kerala; lowest: Rajasthan",
+                    "Highest: West Bengal; lowest: Sikkim",
+                    "Highest: Uttar Pradesh; lowest: Mizoram",
+                    "Highest: Bihar; lowest: Arunachal Pradesh"
+                ],
+                "answer": 3,
+                "explanation": "Bihar recorded the highest density among states, while Arunachal Pradesh recorded the lowest. The comparison excludes Union Territories."
+            },
+            {
+                "prompt": "A region records 9,000 births, 4,000 deaths, 2,000 arrivals and 1,000 departures in a year. What is net population growth?",
+                "options": [
+                    "5,000",
+                    "8,000",
+                    "6,000",
+                    "4,000"
+                ],
+                "answer": 2,
+                "explanation": "Natural increase is 9,000 − 4,000 = 5,000. Net migration adds 2,000 − 1,000 = 1,000, giving 6,000."
+            },
+            {
+                "prompt": "Two districts have the same population, but one has a much larger proportion of urban residents. Which aspect differs?",
+                "options": [
+                    "Total population size",
+                    "Rural–urban population composition",
+                    "Natural increase by definition",
+                    "Population density by definition"
+                ],
+                "answer": 1,
+                "explanation": "Composition describes how residents are grouped. The proportion living in urban areas can differ even when total populations match."
+            }
+        ]
+    },
+    {
+        "title": "Human Settlements",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A village has houses grouped around a central pond, with agricultural fields surrounding the built-up area. What settlement pattern does this illustrate?",
+                "options": [
+                    "Dispersed",
+                    "Clustered",
+                    "Isolated",
+                    "Linear"
+                ],
+                "answer": 1,
+                "explanation": "The dwellings are concentrated around a common centre. A linear pattern is arranged mainly along a route or feature."
+            },
+            {
+                "prompt": "A city’s main activities are running state offices, the secretariat and other government institutions. Which function best describes it?",
+                "options": [
+                    "Administrative centre",
+                    "Mining town",
+                    "Religious centre",
+                    "Industrial town"
+                ],
+                "answer": 0,
+                "explanation": "Functional classifications identify a town's characteristic activity. State administration makes this an administrative centre."
+            },
+            {
+                "prompt": "Farmhouses are spread across a hilly area, with each dwelling separated by fields or woodland. Which rural settlement type fits?",
+                "options": [
+                    "Nucleated",
+                    "Clustered",
+                    "Compact",
+                    "Dispersed"
+                ],
+                "answer": 3,
+                "explanation": "Dispersed settlements have physically separated dwellings rather than a continuous or compact village core."
+            },
+            {
+                "prompt": "A town grows around rail junctions and warehouses that transfer goods between several routes. What is its most direct function?",
+                "options": [
+                    "Pilgrimage and worship",
+                    "Tea plantation management",
+                    "Transport and distribution",
+                    "Mineral extraction"
+                ],
+                "answer": 2,
+                "explanation": "The transfer and storage of goods at a junction support a transport and distribution function."
+            }
+        ]
+    },
+    {
+        "title": "Land Resources and Agriculture",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A farm has a net sown area of 80 hectares and a gross cropped area of 120 hectares. What is its cropping intensity?",
+                "options": [
+                    "67%",
+                    "40%",
+                    "150%",
+                    "200%"
+                ],
+                "answer": 2,
+                "explanation": "Cropping intensity equals gross cropped area divided by net sown area, multiplied by 100. Here it is 120 ÷ 80 × 100."
+            },
+            {
+                "prompt": "Which crop and Indian state are correctly paired for an agricultural map exercise?",
+                "options": [
+                    "Coffee — Punjab",
+                    "Tea — Assam",
+                    "Jute — Himachal Pradesh",
+                    "Wheat — Kerala"
+                ],
+                "answer": 1,
+                "explanation": "Assam is a major tea-producing state. The other pairings do not represent major producing regions for those crops."
+            },
+            {
+                "prompt": "Which pair correctly identifies a typical kharif crop and a typical rabi crop in India?",
+                "options": [
+                    "Kharif rice; rabi wheat",
+                    "Kharif wheat; rabi rice",
+                    "Kharif lentils; rabi jute",
+                    "Kharif mustard; rabi cotton"
+                ],
+                "answer": 0,
+                "explanation": "Rice is commonly grown during the monsoon season, while wheat is typically sown in winter and harvested in spring."
+            },
+            {
+                "prompt": "Which land parcel illustrates a common property resource at the village level?",
+                "options": [
+                    "A field exclusively owned and used by one farmer",
+                    "A privately fenced orchard",
+                    "A factory site closed to the community",
+                    "A pasture managed for shared community grazing"
+                ],
+                "answer": 3,
+                "explanation": "Access to a common pasture is managed collectively. The other examples are privately or exclusively controlled."
+            }
+        ]
+    },
+    {
+        "title": "Water Resources",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Several neighbouring villages plan contour barriers, tree cover and recharge pits within the same drainage area. What approach is this?",
+                "options": [
+                    "Sea-water desalination",
+                    "Inter-basin navigation",
+                    "Urban piped distribution",
+                    "Watershed management"
+                ],
+                "answer": 3,
+                "explanation": "A watershed is a drainage area. Coordinated treatment of slopes, streams and infiltration addresses runoff and groundwater across that area."
+            },
+            {
+                "prompt": "Groundwater extraction in a district stays above natural recharge for several years. What change is most likely?",
+                "options": [
+                    "The water table permanently rises.",
+                    "The recharge rate automatically matches withdrawals.",
+                    "The water table falls.",
+                    "Surface runoff stops throughout the district."
+                ],
+                "answer": 2,
+                "explanation": "If more water is removed than replenished, groundwater storage declines, often lowering the water table."
+            },
+            {
+                "prompt": "Which action harvests rainwater for later use at a school?",
+                "options": [
+                    "Pumping more groundwater from a deep well",
+                    "Directing filtered rooftop runoff into a storage tank",
+                    "Allowing rooftop runoff to enter a sewer immediately",
+                    "Importing tanker water from another town"
+                ],
+                "answer": 1,
+                "explanation": "Rainwater harvesting captures rainfall where it falls so it can be stored or used to replenish groundwater."
+            },
+            {
+                "prompt": "Which measure directly reduces the amount of untreated domestic pollution entering an urban river?",
+                "options": [
+                    "Treating sewage before discharge",
+                    "Building higher walls along the river",
+                    "Deepening a road drain while keeping the same outlet",
+                    "Planting a roadside screen without treating effluent"
+                ],
+                "answer": 0,
+                "explanation": "Sewage treatment removes or reduces pollutants before the wastewater reaches the river."
+            }
+        ]
+    },
+    {
+        "title": "Mineral and Energy Resources",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which mineral site and state are correctly paired for a map exercise?",
+                "options": [
+                    "Jharia coalfield — Jharkhand",
+                    "Jharia coalfield — Gujarat",
+                    "Jharia coalfield — Kerala",
+                    "Jharia coalfield — Punjab"
+                ],
+                "answer": 0,
+                "explanation": "Jharia is a coalfield in the Dhanbad area of Jharkhand."
+            },
+            {
+                "prompt": "Which power source uses a renewable flow of energy?",
+                "options": [
+                    "A coal-fired plant",
+                    "A petroleum-fired generator",
+                    "A natural-gas power station",
+                    "A wind farm"
+                ],
+                "answer": 3,
+                "explanation": "Wind is replenished by atmospheric processes. Coal, petroleum and natural gas are finite fossil fuels."
+            },
+            {
+                "prompt": "Which ore supplies the main mineral input for producing aluminium?",
+                "options": [
+                    "Mica",
+                    "Manganese ore",
+                    "Bauxite",
+                    "Limestone"
+                ],
+                "answer": 2,
+                "explanation": "Bauxite is refined into alumina, from which aluminium is obtained."
+            },
+            {
+                "prompt": "Which action reduces demand for newly mined metal while keeping the metal in productive use?",
+                "options": [
+                    "Discarding metal mixed with unusable waste",
+                    "Recovering and recycling it from discarded goods",
+                    "Replacing reusable parts more frequently",
+                    "Storing all scrap in a landfill"
+                ],
+                "answer": 1,
+                "explanation": "Recycling recovers material already extracted and reduces the need for virgin ore."
+            }
+        ]
+    },
+    {
+        "title": "Planning and Sustainable Development in Indian Context",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Why is the Integrated Tribal Development Project in Bharmaur an example of target-area planning?",
+                "options": [
+                    "It gives every district the same programme regardless of local needs.",
+                    "It directs coordinated services to a specific region with identified needs.",
+                    "It allocates funds only to the most industrialised cities.",
+                    "It is designed to change the national exchange rate."
+                ],
+                "answer": 1,
+                "explanation": "Target-area planning tailors action to the needs of a place. Bharmaur is a tribal region of Himachal Pradesh."
+            },
+            {
+                "prompt": "Which action helps limit waterlogging and soil salinity in the Indira Gandhi Canal command area?",
+                "options": [
+                    "Matching irrigation to crop needs and maintaining drainage",
+                    "Applying additional irrigation to every field continuously",
+                    "Blocking drains to retain standing water",
+                    "Switching every farm to the most water-intensive crop"
+                ],
+                "answer": 0,
+                "explanation": "Drainage removes excess water and limiting over-irrigation helps prevent a rising water table and the buildup of salts."
+            },
+            {
+                "prompt": "Which development decision best reflects intergenerational sustainability?",
+                "options": [
+                    "Using all available groundwater immediately to maximise this year’s output",
+                    "Removing soil protection once this season’s crop is planted",
+                    "Treating resource depletion as irrelevant if sales rise",
+                    "Limiting resource use to levels that leave future residents viable options"
+                ],
+                "answer": 3,
+                "explanation": "Sustainable development considers present needs and future access to resources and opportunities."
+            },
+            {
+                "prompt": "What is a suitable priority for a programme focused on drought-prone villages?",
+                "options": [
+                    "Expansion of high-water-demand crops without a water budget",
+                    "Building a deep-water seaport in every village",
+                    "Soil-moisture conservation and drought-resilient livelihoods",
+                    "Removing all vegetation from catchments"
+                ],
+                "answer": 2,
+                "explanation": "A drought-prone area benefits from water security, reduced runoff and livelihoods that cope with variable rainfall."
+            }
+        ]
+    },
+    {
+        "title": "Transport and Communication (India)",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which four metropolitan cities does the Golden Quadrilateral road network connect?",
+                "options": [
+                    "Delhi, Hyderabad, Bengaluru and Kochi",
+                    "Mumbai, Pune, Nagpur and Surat",
+                    "Delhi, Mumbai, Chennai and Kolkata",
+                    "Kolkata, Patna, Lucknow and Jaipur"
+                ],
+                "answer": 2,
+                "explanation": "The Golden Quadrilateral connects Delhi, Mumbai, Chennai and Kolkata through a national road network."
+            },
+            {
+                "prompt": "Which approach is especially suitable for moving crude oil continuously from a port to an inland refinery?",
+                "options": [
+                    "Short-distance air freight",
+                    "Pipeline transport",
+                    "Passenger rail coaches",
+                    "Small road vans"
+                ],
+                "answer": 1,
+                "explanation": "A pipeline carries liquids continuously between fixed points and is widely used to transport crude oil and products."
+            },
+            {
+                "prompt": "Which communication example primarily addresses a broad public audience?",
+                "options": [
+                    "A radio weather bulletin",
+                    "A private telephone call",
+                    "A message exchanged between two classmates",
+                    "A letter to a named customer"
+                ],
+                "answer": 0,
+                "explanation": "Radio broadcasting is mass communication. The other examples are directed to identified recipients."
+            },
+            {
+                "prompt": "A factory can choose rail or air for a heavy, low-value shipment with no tight deadline. Which general comparison favours rail?",
+                "options": [
+                    "Air generally carries larger bulk loads at lower cost.",
+                    "Rail is available to any site without terminals.",
+                    "Air journeys need no fuel.",
+                    "Rail generally has a lower cost for bulky freight."
+                ],
+                "answer": 3,
+                "explanation": "For heavy bulk loads the cost per tonne is generally lower by rail. Air prioritises speed and is better suited to high-value or urgent freight."
+            }
+        ]
+    },
+    {
+        "title": "International Trade (India)",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "Which major seaport and state are correctly matched for a map exercise?",
+                "options": [
+                    "Kochi — Gujarat",
+                    "Haldia — Tamil Nadu",
+                    "Paradip — Kerala",
+                    "Mormugao — Goa"
+                ],
+                "answer": 3,
+                "explanation": "Mormugao, also written Marmagao in course materials, is a port in Goa."
+            },
+            {
+                "prompt": "What is a port’s hinterland?",
+                "options": [
+                    "The global ocean area patrolled by the port",
+                    "Only the water inside the harbour",
+                    "The inland area linked to it by flows of goods and services",
+                    "The district that supplies all domestic flights"
+                ],
+                "answer": 2,
+                "explanation": "A hinterland is the land area from which a port draws cargo and to which it distributes imports."
+            },
+            {
+                "prompt": "In a simplified merchandise trade account, exports are ₹700 crore and imports are ₹850 crore. What is the merchandise trade balance?",
+                "options": [
+                    "A surplus of ₹150 crore",
+                    "A deficit of ₹150 crore",
+                    "A deficit of ₹1,550 crore",
+                    "A balance of zero"
+                ],
+                "answer": 1,
+                "explanation": "Merchandise trade balance is exports minus imports. Here 700 − 850 = −150 crore."
+            },
+            {
+                "prompt": "Which is an example of a change in the direction of trade?",
+                "options": [
+                    "A larger share of exports goes to a different trading partner.",
+                    "The same partners buy a larger share of machinery than food.",
+                    "The weight of an exported product changes.",
+                    "The same import arrives in reusable packaging."
+                ],
+                "answer": 0,
+                "explanation": "Direction refers to the countries or territories involved. Composition refers to the mix of products traded."
+            }
+        ]
+    },
+    {
+        "title": "Geographical Perspective on Selected Issues and Problems",
+        "section": "India: People and Economy",
+        "note_id": null,
+        "questions": [
+            {
+                "prompt": "A city collects kitchen waste separately and composts it. What benefit follows most directly?",
+                "options": [
+                    "Less biodegradable waste needs to be sent to a landfill.",
+                    "All industrial air pollution disappears.",
+                    "Groundwater recharge automatically doubles.",
+                    "Electronic waste becomes safe to burn."
+                ],
+                "answer": 0,
+                "explanation": "Composting diverts biodegradable material from disposal and can turn it into a useful soil amendment."
+            },
+            {
+                "prompt": "Which pattern shows a push factor in rural-to-urban migration?",
+                "options": [
+                    "A city advertises better-paid factory jobs.",
+                    "A town offers expanded higher education.",
+                    "A city opens a new metro line.",
+                    "Repeated crop failures reduce reliable work in the village."
+                ],
+                "answer": 3,
+                "explanation": "A push factor makes the place of origin harder to remain in. Better opportunities at the destination are pull factors."
+            },
+            {
+                "prompt": "On a hillside, long periods without plant cover are followed by heavy rain. What kind of land degradation is most likely?",
+                "options": [
+                    "Faster formation of deep fertile soil",
+                    "Instant restoration of vegetation",
+                    "Removal of topsoil by runoff",
+                    "Lower erosion because the soil is exposed"
+                ],
+                "answer": 2,
+                "explanation": "Roots and plant cover reduce erosion. Bare slopes are vulnerable to runoff that carries away fertile topsoil."
+            },
+            {
+                "prompt": "Which change directly improves a basic environmental service in an underserved urban settlement?",
+                "options": [
+                    "Increasing building height without upgrading utilities",
+                    "Providing reliable safe water and sanitation",
+                    "Renaming the neighbourhood on a map",
+                    "Increasing the length of the commute"
+                ],
+                "answer": 1,
+                "explanation": "Water supply and sanitation address immediate living conditions and reduce exposure to contaminated water."
+            }
+        ]
+    }
+]
