@@ -6,9 +6,12 @@
 @endpush
 
 @section('content')
+    @php
+        $language = $attempt['subject'] === 'hindi' ? 'hi' : 'en';
+    @endphp
     <div class="page-heading max-w-[900px]">
         <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · {{ count($attempt['test']['questions']) }} questions</p>
-        <h1>{{ $attempt['test']['title'] }}</h1>
+        <h1 lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</h1>
     </div>
     <form method="post" action="{{ route('practice.attempt.submit', $attempt['id']) }}" data-practice-attempt="{{ $attempt['id'] }}" class="mb-14 grid max-w-[1040px] gap-5 lg:grid-cols-[minmax(0,1fr)_260px]">
         @csrf
@@ -28,12 +31,13 @@
             <div class="grid gap-5">
                 @foreach($attempt['test']['questions'] as $index => $question)
                     <fieldset data-practice-question class="min-w-0 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6" id="question-{{ $index + 1 }}" aria-labelledby="question-heading-{{ $index + 1 }}">
-                        <h2 data-practice-heading id="question-heading-{{ $index + 1 }}" tabindex="-1" class="mb-4 text-lg font-semibold leading-snug">{{ $index + 1 }}. {{ $question['prompt'] }}</h2>
+                        <h2 data-practice-heading id="question-heading-{{ $index + 1 }}" tabindex="-1" class="mb-4 text-lg font-semibold leading-snug" lang="{{ $language }}">{{ $index + 1 }}. {{ $question['prompt'] }}</h2>
+                        <x-practice-passage :passage="$question['passage'] ?? null" :language="$language" :expanded="true"/>
                         <div class="grid gap-2">
                             @foreach($question['options'] as $optionIndex => $option)
                                 <label class="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border border-(--line) bg-(--bg) px-3 py-2 has-checked:border-(--ring) has-checked:bg-(--hero)">
                                     <input type="radio" name="answers[{{ $index }}]" value="{{ $optionIndex }}" required @checked((string) old('answers.'.$index, '') === (string) $optionIndex) class="size-4 shrink-0 accent-(--accent)">
-                                    <span data-practice-option>{{ $option }}</span>
+                                    <span data-practice-option lang="{{ $language }}">{{ $option }}</span>
                                 </label>
                             @endforeach
                         </div>
@@ -48,8 +52,9 @@
                     @foreach($attempt['test']['questions'] as $index => $question)
                         <li class="flex flex-wrap items-start justify-between gap-x-4 gap-y-1 py-3">
                             <div class="min-w-0 grow">
-                                <p class="font-semibold">{{ $index + 1 }}. {{ $question['prompt'] }}</p>
+                                <p class="font-semibold" lang="{{ $language }}">{{ $index + 1 }}. {{ $question['prompt'] }}</p>
                                 <p class="muted mt-1" data-practice-choice>Unanswered</p>
+                                <x-practice-passage :passage="$question['passage'] ?? null" :language="$language" class="mt-2"/>
                             </div>
                             <button type="button" class="text-link py-1" data-practice-jump="{{ $index }}" aria-label="Edit question {{ $index + 1 }}">Edit</button>
                         </li>

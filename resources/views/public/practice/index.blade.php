@@ -49,9 +49,9 @@
                 <a href="{{ route('practice.tests.show', [$subject, $assignment]) }}" class="subject-card">
                     <x-note-icon :subject="$subjects[$subject]"/>
                     <span class="grow">
-                        <strong>{{ $test['title'] }}</strong>
+                        <strong lang="{{ $subject === 'hindi' && $mode === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</strong>
                         <span class="metadata">
-                            @if($test['section'])<span>{{ $test['section'] }}</span>@endif
+                            @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
                             <span>{{ count($test['questions']) }} questions</span>
                         </span>
                     </span>

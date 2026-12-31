@@ -44,7 +44,9 @@ if (form) {
             const button = navigatorButtons[index];
             button.dataset.answered = Boolean(answer);
             button.setAttribute('aria-label', `Question ${index + 1}, ${answer ? 'answered' : 'unanswered'}`);
-            choices[index].textContent = answer?.closest('label').querySelector('[data-practice-option]').textContent ?? 'Unanswered';
+            const selectedOption = answer?.closest('label').querySelector('[data-practice-option]');
+            choices[index].textContent = selectedOption?.textContent ?? 'Unanswered';
+            choices[index].lang = selectedOption?.lang || 'en';
         });
 
         try {

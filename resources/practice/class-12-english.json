@@ -1,0 +1,1310 @@
+[
+  {
+    "title": "Unseen Reading Comprehension",
+    "slug": "unseen-reading-comprehension",
+    "section": "Reading Skills",
+    "note_id": 228,
+    "questions": [
+      {
+        "prompt": "Why did the library move the repair session outdoors?",
+        "options": [
+          "To make an existing service visible to more people",
+          "To sell equipment left over from the pilot",
+          "To replace book borrowing with repairs",
+          "To reduce the number of volunteers"
+        ],
+        "answer": 0,
+        "explanation": "The courtyard made the existing service easier for passers-by to notice.",
+        "passage": "The town library began hosting a free Saturday repair table in a room behind the reading hall. Volunteers could tighten an umbrella joint or mend a broken bag zip, but few people knew the table existed. After a month, the library moved the table to the courtyard. More people stopped to ask questions, including several who had nothing to repair that day. Volunteers started recording the most frequent faults. When the log showed repeated zip problems, they used that information to choose the topic for a short workshop. The library now lends the workshop activity sheets to people who cannot attend."
+      },
+      {
+        "prompt": "What does the repair log help the volunteers do?",
+        "options": [
+          "Charge a different fee for every object",
+          "Keep track of members’ reading habits",
+          "Discard items that may break again",
+          "Choose workshop topics based on recurring faults"
+        ],
+        "answer": 3,
+        "explanation": "Recording recurring problems showed which repairs would be useful to teach.",
+        "passage": "The town library began hosting a free Saturday repair table in a room behind the reading hall. Volunteers could tighten an umbrella joint or mend a broken bag zip, but few people knew the table existed. After a month, the library moved the table to the courtyard. More people stopped to ask questions, including several who had nothing to repair that day. Volunteers started recording the most frequent faults. When the log showed repeated zip problems, they used that information to choose the topic for a short workshop. The library now lends the workshop activity sheets to people who cannot attend."
+      },
+      {
+        "prompt": "Which description best fits the passage?",
+        "options": [
+          "A debate about whether repairs should be banned",
+          "A biography of one of the library volunteers",
+          "An account of how a service adapted in response to observation",
+          "A set of instructions for repairing a zip"
+        ],
+        "answer": 2,
+        "explanation": "The passage follows a decision and its outcomes.",
+        "passage": "The town library began hosting a free Saturday repair table in a room behind the reading hall. Volunteers could tighten an umbrella joint or mend a broken bag zip, but few people knew the table existed. After a month, the library moved the table to the courtyard. More people stopped to ask questions, including several who had nothing to repair that day. Volunteers started recording the most frequent faults. When the log showed repeated zip problems, they used that information to choose the topic for a short workshop. The library now lends the workshop activity sheets to people who cannot attend."
+      },
+      {
+        "prompt": "Which outcome most clearly extends the reach of the project?",
+        "options": [
+          "Volunteers meet on Saturday mornings",
+          "Activity sheets can be borrowed by people unable to attend",
+          "The service began with damaged umbrellas",
+          "The team started recording results"
+        ],
+        "answer": 1,
+        "explanation": "Borrowable sheets let people use the materials even when they miss the session.",
+        "passage": "The town library began hosting a free Saturday repair table in a room behind the reading hall. Volunteers could tighten an umbrella joint or mend a broken bag zip, but few people knew the table existed. After a month, the library moved the table to the courtyard. More people stopped to ask questions, including several who had nothing to repair that day. Volunteers started recording the most frequent faults. When the log showed repeated zip problems, they used that information to choose the topic for a short workshop. The library now lends the workshop activity sheets to people who cannot attend."
+      }
+    ]
+  },
+  {
+    "title": "Case-Based Reading With Data",
+    "slug": "case-based-reading",
+    "section": "Reading Skills",
+    "note_id": 228,
+    "questions": [
+      {
+        "prompt": "Which travel mode gained the most students from July to September?",
+        "options": [
+          "Cycling",
+          "Walking",
+          "Bus",
+          "Private car"
+        ],
+        "answer": 1,
+        "explanation": "Walking increased by 18 students, compared with gains of 10 for cycling and 4 for the bus.",
+        "passage": "A school’s travel team surveyed the same 100 Class 12 students on their main way of reaching school. In July, 20 walked, 12 cycled, 28 took the bus and 40 arrived by private car. In September, 38 walked, 22 cycled, 32 took the bus and 8 arrived by private car. A marked crossing opened between the two surveys. The team did not ask students why their travel choices changed."
+      },
+      {
+        "prompt": "What can the team reasonably conclude about the new crossing?",
+        "options": [
+          "The survey shows a change, but cannot establish the crossing as its sole cause.",
+          "The crossing made all students walk to school.",
+          "The crossing caused the number of bus users to fall.",
+          "The study proves that cycling is unsafe."
+        ],
+        "answer": 0,
+        "explanation": "Other changes could have influenced travel choices between the two dates.",
+        "passage": "A school’s travel team surveyed the same 100 Class 12 students on their main way of reaching school. In July, 20 walked, 12 cycled, 28 took the bus and 40 arrived by private car. In September, 38 walked, 22 cycled, 32 took the bus and 8 arrived by private car. A marked crossing opened between the two surveys. The team did not ask students why their travel choices changed."
+      },
+      {
+        "prompt": "What share of surveyed students walked in September?",
+        "options": [
+          "18%",
+          "20%",
+          "62%",
+          "38%"
+        ],
+        "answer": 3,
+        "explanation": "Thirty-eight of the hundred students reported walking in September.",
+        "passage": "A school’s travel team surveyed the same 100 Class 12 students on their main way of reaching school. In July, 20 walked, 12 cycled, 28 took the bus and 40 arrived by private car. In September, 38 walked, 22 cycled, 32 took the bus and 8 arrived by private car. A marked crossing opened between the two surveys. The team did not ask students why their travel choices changed."
+      },
+      {
+        "prompt": "Which follow-up question would provide evidence about students’ reasons for switching?",
+        "options": [
+          "What is the colour of the bus?",
+          "Which room is your classroom?",
+          "What influenced your choice of travel mode this month?",
+          "How many desks are in the library?"
+        ],
+        "answer": 2,
+        "explanation": "Asking about reasons helps test possible explanations for the change.",
+        "passage": "A school’s travel team surveyed the same 100 Class 12 students on their main way of reaching school. In July, 20 walked, 12 cycled, 28 took the bus and 40 arrived by private car. In September, 38 walked, 22 cycled, 32 took the bus and 8 arrived by private car. A marked crossing opened between the two surveys. The team did not ask students why their travel choices changed."
+      }
+    ]
+  },
+  {
+    "title": "Notice Writing",
+    "slug": "notice-writing",
+    "section": "Creative Writing Skills",
+    "note_id": 229,
+    "questions": [
+      {
+        "prompt": "Which details are essential in a notice inviting students to a debate?",
+        "options": [
+          "The writer’s childhood memories and a greeting",
+          "A long account of the debate club’s history",
+          "Eligibility, time, venue and registration instructions",
+          "A newspaper headline and the judges’ biographies"
+        ],
+        "answer": 2,
+        "explanation": "Students need enough specific information to decide whether and how to participate."
+      },
+      {
+        "prompt": "Which notice line gives the clearest action and deadline?",
+        "options": [
+          "Tell someone that you are interested whenever possible.",
+          "Register with the Cultural Secretary by 3 p.m. on 12 August.",
+          "Debates are enjoyable, so do come.",
+          "Registration details will be discussed in the future."
+        ],
+        "answer": 1,
+        "explanation": "The line identifies the contact person and a precise deadline."
+      },
+      {
+        "prompt": "Where does the writer identify the issuing organisation?",
+        "options": [
+          "At the top of the notice",
+          "Inside the salutation",
+          "Only in a postscript",
+          "Only on the envelope"
+        ],
+        "answer": 0,
+        "explanation": "The name of the issuing organisation helps readers identify who issued the notice."
+      },
+      {
+        "prompt": "Which title suits a notice informing students about a changed practice venue?",
+        "options": [
+          "Life Beyond the Classroom",
+          "Respected Members of the Panel",
+          "The Story of a Tournament",
+          "Debate Practice Venue Changed"
+        ],
+        "answer": 3,
+        "explanation": "A concise heading tells students what information the notice contains."
+      }
+    ]
+  },
+  {
+    "title": "Invitations and Replies",
+    "slug": "invitations-and-replies",
+    "section": "Creative Writing Skills",
+    "note_id": 229,
+    "questions": [
+      {
+        "prompt": "Which response clearly accepts a formal invitation?",
+        "options": [
+          "Ms Sen has received some information about a function.",
+          "Ms Sen may look at the invitation next week.",
+          "Ms Sen asks all invitees to change the date.",
+          "Ms Sen thanks the organisers and confirms that she will attend at 10 a.m."
+        ],
+        "answer": 3,
+        "explanation": "A formal acceptance acknowledges the invitation and states that the recipient will attend."
+      },
+      {
+        "prompt": "What should a formal invitation give the guest before asking for an RSVP?",
+        "options": [
+          "The guest’s school marks and personal interests",
+          "A review of last year’s event",
+          "The occasion, date, time and venue",
+          "A description of the printing process"
+        ],
+        "answer": 2,
+        "explanation": "These details let the guest make a practical decision about attending."
+      },
+      {
+        "prompt": "Which line is suitable for a polite refusal?",
+        "options": [
+          "I won’t come. Please stop sending invitations.",
+          "Thank you for inviting me. I regret that I cannot attend because of a prior commitment.",
+          "I accept, but I will definitely be absent.",
+          "I’ll ignore the invitation so you can guess my reply."
+        ],
+        "answer": 1,
+        "explanation": "A refusal should clearly communicate the decision while acknowledging the invitation."
+      },
+      {
+        "prompt": "What information makes an RSVP request actionable?",
+        "options": [
+          "A reply deadline and a way to contact the host",
+          "A decorative border and a longer title",
+          "The number of all guests who have declined",
+          "A list of menu items without any contact details"
+        ],
+        "answer": 0,
+        "explanation": "A deadline and contact channel let guests respond on time."
+      }
+    ]
+  },
+  {
+    "title": "Formal Letters and Job Applications",
+    "slug": "formal-letters",
+    "section": "Creative Writing Skills",
+    "note_id": 229,
+    "questions": [
+      {
+        "prompt": "Which opening suits a letter to the editor about unsafe crossings?",
+        "options": [
+          "I wish to draw attention to inadequate pedestrian crossings near the school.",
+          "Dear classmates, let me tell you what I did this weekend.",
+          "I am applying for the position of laboratory assistant.",
+          "Please keep this complaint private and do not publish it."
+        ],
+        "answer": 0,
+        "explanation": "The opening clearly identifies a public issue appropriate for a letter to the editor."
+      },
+      {
+        "prompt": "What makes a job application more persuasive?",
+        "options": [
+          "List every personal preference without mentioning the role.",
+          "Rewrite the employer’s advertisement as the opening paragraph.",
+          "Give a long personal story with no evidence of suitability.",
+          "Connect relevant experience to the advertised responsibilities and enclose a bio-data."
+        ],
+        "answer": 3,
+        "explanation": "Relevant evidence shows how the applicant meets the employer’s stated needs."
+      },
+      {
+        "prompt": "Which subject line is precise for a job application?",
+        "options": [
+          "An important message for everyone",
+          "Read this as soon as possible",
+          "Application for the post of Junior Library Assistant",
+          "What I plan to do after school"
+        ],
+        "answer": 2,
+        "explanation": "Naming the post immediately tells the recipient why the letter was sent."
+      },
+      {
+        "prompt": "Which detail is relevant in a bio-data for a library assistant post?",
+        "options": [
+          "The first names of every neighbour",
+          "Experience cataloguing books during a school library placement",
+          "The applicant’s favourite television programme",
+          "Unrelated opinions about a recent film"
+        ],
+        "answer": 1,
+        "explanation": "Relevant work or volunteering experience connects the bio-data to the duties of the post."
+      }
+    ]
+  },
+  {
+    "title": "Article and Report Writing",
+    "slug": "article-and-report-writing",
+    "section": "Creative Writing Skills",
+    "note_id": 229,
+    "questions": [
+      {
+        "prompt": "Which opening suits a factual report on a school exhibition already held?",
+        "options": [
+          "Our school will surely stage the greatest exhibition ever.",
+          "More than 200 visitors attended the school’s science exhibition on Friday in the main hall.",
+          "Would you blame me for disliking science fairs?",
+          "Dear parents, you are invited to an exhibition next week."
+        ],
+        "answer": 1,
+        "explanation": "A factual report begins with verified core details about what happened."
+      },
+      {
+        "prompt": "Which approach suits an article arguing for more school reading time?",
+        "options": [
+          "Present a clear viewpoint, support it with examples and suggest a practical change.",
+          "List only the venue, time and attendance for an annual ceremony.",
+          "Write an RSVP accepting a formal invitation.",
+          "Give only headings with no discussion or evidence."
+        ],
+        "answer": 0,
+        "explanation": "An argumentative article develops a position and supports it with reasons."
+      },
+      {
+        "prompt": "What makes a quote suitable for a factual event report?",
+        "options": [
+          "It is invented to make the report more exciting.",
+          "It is presented without any indication of who said it.",
+          "It replaces all the verifiable details about the event.",
+          "It is accurate, relevant and attributed to an identified source."
+        ],
+        "answer": 3,
+        "explanation": "Accurate attribution lets readers distinguish an observation from someone’s statement."
+      },
+      {
+        "prompt": "Which ending suits an article on cutting food waste?",
+        "options": [
+          "Announce the author’s examination roll number.",
+          "Repeat the heading with no further thought.",
+          "Suggest that students take smaller portions first and track the amount discarded over a week.",
+          "List the names of everyone who read the first draft."
+        ],
+        "answer": 2,
+        "explanation": "A concrete and relevant action follows naturally from the article’s argument."
+      }
+    ]
+  },
+  {
+    "title": "The Last Lesson",
+    "slug": "the-last-lesson",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "Why does Franz pay closer attention in the final French lesson than he usually does?",
+        "options": [
+          "Losing the chance to learn French makes him recognise its value.",
+          "He has prepared the assigned grammar more thoroughly than usual.",
+          "He wants to impress the official who issued the school order.",
+          "He believes the final lesson will determine his promotion."
+        ],
+        "answer": 0,
+        "explanation": "The prospect of losing French instruction turns a routine lesson into something Franz wants to hold on to."
+      },
+      {
+        "prompt": "What does the presence of the villagers in the schoolroom add to the story?",
+        "options": [
+          "It suggests that the villagers will replace the schoolteacher.",
+          "It shows that families had already prepared for the new curriculum.",
+          "It suggests that parents blame children alone for the change.",
+          "It shows that the loss affects the whole community."
+        ],
+        "answer": 3,
+        "explanation": "The adults come to honour their teacher and the language, sharing the pupils’ sense of loss and regret."
+      },
+      {
+        "prompt": "How does M. Hamel's unusual choice of clothes affect the mood?",
+        "options": [
+          "It suggests that he feels relieved about leaving his teaching post.",
+          "It shows that he wants to make the new authorities feel welcome.",
+          "It gives an ordinary school day the solemnity of a public occasion.",
+          "It helps disguise how late Franz has arrived for class."
+        ],
+        "answer": 2,
+        "explanation": "The formal clothes mark the last lesson as a significant communal event."
+      },
+      {
+        "prompt": "How does the news of the new language policy change the significance of Franz's neglected schoolwork?",
+        "options": [
+          "He decides that the grammar exercises had never had any purpose.",
+          "A habit of postponing study becomes a source of regret.",
+          "His poor preparation transfers responsibility for the policy to him.",
+          "His previous reluctance proves that the new language will suit him better."
+        ],
+        "answer": 1,
+        "explanation": "Franz had assumed he would always have time to improve. The order takes away that opportunity."
+      }
+    ]
+  },
+  {
+    "title": "Lost Spring",
+    "slug": "lost-spring",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "What connects Saheb's ragpicking and Mukesh's work around the bangle industry?",
+        "options": [
+          "Both children have chosen family trades that they hope to master.",
+          "Economic pressures narrow both children's choices about work and education.",
+          "Both jobs give the boys steady wages and the same independence.",
+          "Both children believe the work will pay for professional training."
+        ],
+        "answer": 1,
+        "explanation": "Their occupations differ, but poverty limits the alternatives available to them."
+      },
+      {
+        "prompt": "What does Mukesh's wish to become a motor mechanic show?",
+        "options": [
+          "He can imagine work outside the occupation expected of him.",
+          "He intends to improve the existing bangle-making furnaces.",
+          "He expects an education to guarantee him a government job.",
+          "He believes his family's craft should be taught in schools."
+        ],
+        "answer": 0,
+        "explanation": "His goal matters because it breaks with the expectation that children will inherit their family's occupation."
+      },
+      {
+        "prompt": "What does Saheb give up when he takes a job at a tea stall?",
+        "options": [
+          "A formal place in a school for working children.",
+          "A guaranteed share of his family's future income.",
+          "The chance to work with his own relatives in the stall.",
+          "Some control over his time and movements."
+        ],
+        "answer": 3,
+        "explanation": "The new job brings regular compensation, but Saheb now follows an employer's directions."
+      },
+      {
+        "prompt": "Why does the narrative describe the social and economic pressures around Firozabad's bangle workers?",
+        "options": [
+          "To suggest that demand for bangles gives workers the power to set their pay.",
+          "To show that most families freely choose to keep children away from school.",
+          "To explain why families can struggle to leave the trade even when its working conditions are damaging.",
+          "To imply that a single employer controls every home workshop in the town."
+        ],
+        "answer": 2,
+        "explanation": "A network of economic dependence and social expectation keeps families in the occupation across generations."
+      }
+    ]
+  },
+  {
+    "title": "Deep Water",
+    "slug": "deep-water",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "Why does Douglas continue swimming in other settings after taking lessons?",
+        "options": [
+          "He regards open water as easier to swim in than the training pool.",
+          "He needs to improve his race times to finish the instructor's course.",
+          "He wants to find out whether his confidence holds when his instructor and familiar pool are absent.",
+          "He wants to settle who was responsible for his original accident."
+        ],
+        "answer": 2,
+        "explanation": "The lessons teach him a skill, and his independent swims test whether he can use it when fear returns."
+      },
+      {
+        "prompt": "What makes the instructor's method effective for Douglas?",
+        "options": [
+          "It depends on a single successful swim to remove every anxious thought.",
+          "It breaks swimming into manageable skills and builds confidence through repetition.",
+          "It asks Douglas to confront the deepest water before learning breathing technique.",
+          "It teaches him to avoid situations where old fears might resurface."
+        ],
+        "answer": 1,
+        "explanation": "Practising smaller parts of swimming allows Douglas to build skill and regain control step by step."
+      },
+      {
+        "prompt": "How does the account of the pool accident help readers understand the later training?",
+        "options": [
+          "It establishes that fear is a lasting obstacle that technique alone may initially fail to overcome.",
+          "It establishes that Douglas had already mastered swimming before the accident.",
+          "It proves that Douglas's main problem is his distrust of every instructor.",
+          "It suggests that Douglas can overcome his fear by recalling the accident in detail."
+        ],
+        "answer": 0,
+        "explanation": "The accident explains the strength of his fear and the need to practise both technique and confidence."
+      },
+      {
+        "prompt": "What does the memoir ultimately suggest about courage?",
+        "options": [
+          "It depends chiefly on forgetting experiences that caused fear.",
+          "It is measured by the speed with which someone learns a new skill.",
+          "It arrives only when every danger has been removed.",
+          "It can involve practising persistently even when fear has not fully disappeared."
+        ],
+        "answer": 3,
+        "explanation": "Douglas acts despite lingering fear and gradually reduces its hold on him."
+      }
+    ]
+  },
+  {
+    "title": "The Rattrap",
+    "slug": "the-rattrap",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "How does the peddler's theft put his own rattrap metaphor to the test?",
+        "options": [
+          "He proves that gifts are always given with an ulterior motive.",
+          "He discovers that he can recognise temptation only when other people face it.",
+          "He uses his metaphor to convince the crofter to lend him money.",
+          "He follows a temptation himself and then finds that it limits his freedom."
+        ],
+        "answer": 3,
+        "explanation": "The money attracts him, but after stealing it he becomes afraid of discovery and loses his way."
+      },
+      {
+        "prompt": "Why is Edla's decision after the mistaken identity is exposed important?",
+        "options": [
+          "She agrees to conceal the truth so that her father can continue the celebration.",
+          "She keeps the peddler nearby while waiting for the crofter to arrive.",
+          "She keeps her offer of hospitality even after discovering that the guest has no rank.",
+          "She urges the peddler to keep pretending in order to avoid embarrassment."
+        ],
+        "answer": 2,
+        "explanation": "Edla's kindness survives the loss of social status. The peddler responds to being treated with dignity."
+      },
+      {
+        "prompt": "What makes the returned money more revealing than a verbal apology alone?",
+        "options": [
+          "It shows that the peddler plans to buy his way into a family.",
+          "It shows the peddler taking a concrete step to repair harm he caused.",
+          "It suggests that the crofter has privately forgiven him already.",
+          "It proves that he was never tempted by the money in the first place."
+        ],
+        "answer": 1,
+        "explanation": "Returning the stolen money costs him a gain he had deliberately taken, giving weight to his change of conduct."
+      },
+      {
+        "prompt": "Why is the identity the peddler adopts in his final message significant?",
+        "options": [
+          "It refers to the honourable conduct he was encouraged to live up to.",
+          "It establishes that the ironmaster's original identification was accurate.",
+          "It challenges the ironmaster to offer him a permanent place in the household.",
+          "It claims that the peddler took the money in an official capacity."
+        ],
+        "answer": 0,
+        "explanation": "The identity recalls how Edla treated him and how he chose to respond to her trust."
+      }
+    ]
+  },
+  {
+    "title": "Indigo",
+    "slug": "indigo",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "Why does the chapter treat a partial refund as a significant outcome for the Champaran tenants?",
+        "options": [
+          "It demonstrates that the planters can be made to yield to the tenants' demands.",
+          "It completely pays off every tenant's remaining debts.",
+          "It establishes that the planters had already accepted the tenants as equal partners.",
+          "It marks the immediate end of every economic hardship in Champaran."
+        ],
+        "answer": 0,
+        "explanation": "The concession challenges the planters' authority and helps the tenants see that their claims can be heard."
+      },
+      {
+        "prompt": "What does Shukla's persistence contribute to the account?",
+        "options": [
+          "It suggests that the lawyers already negotiated a final settlement before Gandhi arrived.",
+          "It shows that Gandhi first learned about the issue from a planter's official report.",
+          "It establishes that regional officials had asked outsiders to supervise the dispute.",
+          "It shows that a farmer initiates the encounter by keeping Champaran's problem before Gandhi."
+        ],
+        "answer": 3,
+        "explanation": "Shukla repeatedly presses Gandhi to visit, giving the farmers an active role in bringing the issue to his attention."
+      },
+      {
+        "prompt": "Why is the local lawyers' decision to stay alongside Gandhi important?",
+        "options": [
+          "It gives Gandhi the authority to appoint the official inquiry.",
+          "It shows that the lawyers expect the dispute to move to a different province.",
+          "It shows them accepting responsibility to people they might otherwise have left alone.",
+          "It allows them to settle all grievances without hearing from tenants."
+        ],
+        "answer": 2,
+        "explanation": "Their resolve to remain demonstrates solidarity, especially because they are prepared to face consequences."
+      },
+      {
+        "prompt": "What is the purpose of including education and community work after the dispute?",
+        "options": [
+          "It suggests that the schools were a condition imposed by the planters.",
+          "It shows that local self-reliance required work beyond the immediate settlement.",
+          "It changes the subject to a separate campaign unrelated to Champaran.",
+          "It implies that literacy by itself ended the need for collective action."
+        ],
+        "answer": 1,
+        "explanation": "The later work addresses everyday conditions and extends the chapter's focus from one grievance to community capacity."
+      }
+    ]
+  },
+  {
+    "title": "Poets and Pancakes",
+    "slug": "poets-and-pancakes",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "Why does the narrator spend time on the make-up department and ordinary studio jobs?",
+        "options": [
+          "To argue that technical workers secretly make all the studio's creative decisions.",
+          "To reveal the routines and labour behind the public image of filmmaking.",
+          "To establish that studio work had changed very little from stage performance.",
+          "To rank the departments by the artistic quality of the films they produced."
+        ],
+        "answer": 1,
+        "explanation": "The details make usually invisible workers and routines part of the story of how cinema was made."
+      },
+      {
+        "prompt": "What does the puzzlement during Stephen Spender's visit show?",
+        "options": [
+          "The setting and audience can determine how a distinguished visitor's speech is received.",
+          "The studio staff understood Spender's political and literary context from the beginning.",
+          "The studio chose visiting speakers mainly according to their use in film scripts.",
+          "The narrator considered literary work impossible to discuss with filmmakers."
+        ],
+        "answer": 0,
+        "explanation": "Spender's visit makes little sense to many listeners at the time. Later context helps the narrator make sense of it."
+      },
+      {
+        "prompt": "How does the account of Subbu complicate any simple picture of studio hierarchy?",
+        "options": [
+          "It shows that actors had no influence over the way scenes were imagined.",
+          "It establishes that positions in the studio were awarded entirely through examinations.",
+          "It presents professional success as unrelated to one's contribution to the studio.",
+          "It shows that practical ingenuity and creative suggestions can matter alongside formal status."
+        ],
+        "answer": 3,
+        "explanation": "Subbu's ability to suggest workable alternatives helps explain his importance to the studio."
+      },
+      {
+        "prompt": "What does the connection between the two parts of the title capture?",
+        "options": [
+          "The replacement of film crews with authors and critics.",
+          "A rivalry between writers and make-up artists over screen credits.",
+          "The unexpected meeting of everyday film production and literary culture.",
+          "A single long project that turned an English poem into a film."
+        ],
+        "answer": 2,
+        "explanation": "The make-up and the literary reference point to two worlds the narrator encounters at the same workplace."
+      }
+    ]
+  },
+  {
+    "title": "The Interview",
+    "slug": "the-interview",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "How do the two parts of the chapter work together?",
+        "options": [
+          "The second dismantles the first part's claim that no writer will ever agree to an interview.",
+          "The first explains how to be a novelist, and the second tests those instructions against book sales.",
+          "The first considers competing views of interviews, and the second lets readers see an interview in practice.",
+          "Each part describes the same conversation from a different participant's perspective."
+        ],
+        "answer": 2,
+        "explanation": "The chapter pairs an overview of a disputed form with a concrete instance in which a novelist discusses his work."
+      },
+      {
+        "prompt": "What does the discussion of the reception of Eco's novel suggest?",
+        "options": [
+          "A demanding historical setting inevitably reduces a novel's readership.",
+          "A work's popularity is difficult to predict from a single feature or formula.",
+          "Fiction succeeds only when it avoids specialist knowledge.",
+          "The success of a novel mainly proves the strength of its author's academic reputation."
+        ],
+        "answer": 1,
+        "explanation": "The novel's success challenges easy assumptions about what a broad readership will choose to read."
+      },
+      {
+        "prompt": "What role do small gaps in Eco's daily schedule play in the interview?",
+        "options": [
+          "They show how he makes productive use of time that might otherwise pass unused.",
+          "They explain why he had to give up academic writing to produce novels.",
+          "They are the breaks he takes to avoid switching between two kinds of work.",
+          "They are a method of estimating how long readers spend on each chapter."
+        ],
+        "answer": 0,
+        "explanation": "Eco's comments offer a practical explanation for his productivity across several kinds of work."
+      },
+      {
+        "prompt": "Why do some of the people discussed in the first part object to interviews?",
+        "options": [
+          "They believe that a writer's work becomes legally unavailable after an interview.",
+          "They think that a published interview can only discuss facts that are already public.",
+          "They object chiefly because interviews cannot include any discussion of ideas.",
+          "They feel that public questioning can intrude on a person's privacy or reduce their control over how they are portrayed."
+        ],
+        "answer": 3,
+        "explanation": "The first part presents a conflict between the interview's public value and the interviewee's sense of personal boundaries."
+      }
+    ]
+  },
+  {
+    "title": "Going Places",
+    "slug": "going-places",
+    "section": "Flamingo · Prose",
+    "note_id": 231,
+    "questions": [
+      {
+        "prompt": "What does Jansie's response to Sophie's ambitions bring out?",
+        "options": [
+          "Jansie quietly hopes to copy Sophie's plans without telling her.",
+          "Jansie has access to money that makes similar plans realistic for her.",
+          "Jansie thinks imagination makes Sophie better prepared for their expected jobs.",
+          "Jansie's attention to realistic opportunities contrasts with Sophie's imaginative plans."
+        ],
+        "answer": 3,
+        "explanation": "Jansie's practical objections make the gap between Sophie's imagined future and her circumstances more visible."
+      },
+      {
+        "prompt": "What does Sophie's decision to wait for Danny Casey reveal?",
+        "options": [
+          "She wants to find out whether Jansie has told him about her plans.",
+          "She deliberately uses the wait to show Geoff that she invented the story.",
+          "Her imagined encounter has acquired the emotional force of a real promise for her.",
+          "She can now judge her daydreams without getting disappointed by them."
+        ],
+        "answer": 2,
+        "explanation": "Her hope and disappointment show how deeply she has invested in the story she wants to believe."
+      },
+      {
+        "prompt": "Why is Geoff especially important to Sophie's private world?",
+        "options": [
+          "He has already arranged a place for Sophie to start a business.",
+          "His relative silence leaves room for her to imagine a wider life she hopes to enter.",
+          "His knowledge of football allows him to prove her story immediately.",
+          "He urges her to discuss each ambition publicly so that it becomes real."
+        ],
+        "answer": 1,
+        "explanation": "Sophie sees Geoff's life beyond the home as mysterious and hopes that sharing a secret will draw them closer."
+      },
+      {
+        "prompt": "What is the effect of contrasting the public football match with Sophie's private story?",
+        "options": [
+          "It lets readers distinguish a shared event from an encounter whose reality is uncertain.",
+          "It establishes that the footballer confirmed both meetings in front of the crowd.",
+          "It shows that the family stopped supporting Casey after hearing Sophie's story.",
+          "It reveals that Sophie had no particular interest in Casey's success on the pitch."
+        ],
+        "answer": 0,
+        "explanation": "The ordinary experience of watching a celebrated player makes the imagined personal connection possible without confirming it."
+      }
+    ]
+  },
+  {
+    "title": "My Mother at Sixty-Six",
+    "slug": "my-mother-at-sixty-six",
+    "section": "Flamingo · Poetry",
+    "note_id": 232,
+    "questions": [
+      {
+        "prompt": "What does the movement of the trees and children seen from the car emphasise?",
+        "options": [
+          "The mother's need to escape the activity in the streets.",
+          "The contrast between surrounding vitality and the mother's frailty.",
+          "The speaker's preference for childhood memories over present events.",
+          "The impression that the mother is stronger than the speaker expects."
+        ],
+        "answer": 1,
+        "explanation": "Images of speed and youth sharpen the speaker's awareness of her mother's stillness and ageing."
+      },
+      {
+        "prompt": "Why is the speaker's smile at the airport important?",
+        "options": [
+          "It offers reassurance while leaving her fear of separation unresolved.",
+          "It confirms that her concern disappears once she reaches the airport.",
+          "It shows that she has decided childhood fears deserve no sympathy.",
+          "It suggests that the mother has asked the speaker to hide her travel plans."
+        ],
+        "answer": 0,
+        "explanation": "The final gesture preserves outward composure even though the possibility of parting remains painful."
+      },
+      {
+        "prompt": "What does the memory of a childhood fear add to the poem?",
+        "options": [
+          "It dates the mother's illness precisely to the speaker's early years.",
+          "It suggests that the speaker has forgotten most of her recent conversations.",
+          "It reveals why the girl's mother travelled often when the speaker was young.",
+          "It connects a moment in adulthood to a long-standing fear of losing her mother."
+        ],
+        "answer": 3,
+        "explanation": "The airport farewell revives a fear with roots in childhood, giving the brief moment emotional depth."
+      },
+      {
+        "prompt": "What is the main effect of shifting the speaker's attention outside the car and then back to her mother?",
+        "options": [
+          "It reveals that the speaker finds the outside world more worrying than the farewell.",
+          "It suggests that the mother's condition improves during the journey.",
+          "It shows that a momentary distraction does not settle the speaker's anxiety.",
+          "It makes the travel details more important than the relationship between mother and daughter."
+        ],
+        "answer": 2,
+        "explanation": "The outside scene interrupts the speaker's distress, but looking at her mother again brings the feeling back."
+      }
+    ]
+  },
+  {
+    "title": "Keeping Quiet",
+    "slug": "keeping-quiet",
+    "section": "Flamingo · Poetry",
+    "note_id": 232,
+    "questions": [
+      {
+        "prompt": "What kind of change does the shared pause in the poem invite?",
+        "options": [
+          "A lasting decision to withdraw from all shared responsibilities.",
+          "An agreement to make work faster by eliminating all conversation.",
+          "A brief interruption of habitual activity that creates room for reflection and connection.",
+          "A collective attempt to avoid thinking about harm and conflict."
+        ],
+        "answer": 2,
+        "explanation": "The proposed pause is temporary. It gives people a chance to notice how they affect others and reconsider their actions."
+      },
+      {
+        "prompt": "Why does the poem turn to the Earth as an example?",
+        "options": [
+          "The Earth proves that life continues only when human beings stop using language.",
+          "The Earth illustrates how apparent stillness can accompany renewal.",
+          "The Earth provides a fixed schedule for stopping every kind of work.",
+          "The Earth shows that visible action is the only sign of growth."
+        ],
+        "answer": 1,
+        "explanation": "Periods in which nature appears inactive can still sustain change and future life."
+      },
+      {
+        "prompt": "What is the effect of placing examples of human activity beside examples of harm to nature?",
+        "options": [
+          "It shows that a pause can help people recognise consequences they routinely overlook.",
+          "It makes environmental damage seem unrelated to human habits.",
+          "It restricts the poem's message to the people who work at sea.",
+          "It implies that reflection matters only when it leads to greater production."
+        ],
+        "answer": 0,
+        "explanation": "The examples connect routine or aggressive activity with harm, widening the purpose of the proposed silence."
+      },
+      {
+        "prompt": "Why does the speaker make an appeal to people acting together?",
+        "options": [
+          "A unanimous vote is needed before any individual can reflect.",
+          "The pause is presented as a competition among different communities.",
+          "The poem assumes that people everywhere have identical lives and duties.",
+          "A shared experience can momentarily interrupt the divisions that keep people apart."
+        ],
+        "answer": 3,
+        "explanation": "The invitation is broad enough to let people participate together across differences of language, place and occupation."
+      }
+    ]
+  },
+  {
+    "title": "A Thing of Beauty",
+    "slug": "a-thing-of-beauty",
+    "section": "Flamingo · Poetry",
+    "note_id": 232,
+    "questions": [
+      {
+        "prompt": "How does the poem describe beauty's effect during difficult periods?",
+        "options": [
+          "Beauty makes the causes of sadness disappear as soon as they arise.",
+          "Beauty depends on the viewer forgetting older experiences of joy.",
+          "A beautiful thing is valuable chiefly because its effect is brief.",
+          "The value of a beautiful thing can endure and help people bear discouragement."
+        ],
+        "answer": 3,
+        "explanation": "The poem recognises hardship while presenting beauty as a recurring source of hope and refreshment."
+      },
+      {
+        "prompt": "Why does the poem include both natural sights and accounts of admirable deeds?",
+        "options": [
+          "It treats human stories as less enduring than natural sights.",
+          "It suggests that natural beauty can be understood only through history.",
+          "It broadens the sources of beauty to include sensory experience and human memory.",
+          "It divides beauty into two forms that produce opposite emotional effects."
+        ],
+        "answer": 2,
+        "explanation": "The examples show how beauty can be found in what people experience directly and in the deeds they remember."
+      },
+      {
+        "prompt": "What does the image of beauty as an abundant source suggest?",
+        "options": [
+          "Beauty is an object that can be stored for only one person.",
+          "Beauty can offer repeated nourishment over time.",
+          "Beauty must always come from something physically large.",
+          "Beauty is used up whenever people pay attention to it."
+        ],
+        "answer": 1,
+        "explanation": "The recurring supply in the image conveys the lasting emotional benefit the poem associates with beauty."
+      },
+      {
+        "prompt": "What is gained by acknowledging troublesome days alongside examples of beauty?",
+        "options": [
+          "The poem grounds its claim about beauty's sustaining power in real adversity.",
+          "The poem suggests that beautiful things usually cause disappointment.",
+          "The poem postpones its central idea until it has dismissed ordinary suffering.",
+          "The poem changes from celebrating beauty to arguing that hope is futile."
+        ],
+        "answer": 0,
+        "explanation": "The difficulties help explain why the comfort produced by beauty matters."
+      }
+    ]
+  },
+  {
+    "title": "A Roadside Stand",
+    "slug": "a-roadside-stand",
+    "section": "Flamingo · Poetry",
+    "note_id": 232,
+    "questions": [
+      {
+        "prompt": "What do the stand's owners mainly want from the passing traffic?",
+        "options": [
+          "A chance to earn income by selling to travellers.",
+          "Free transport to settle permanently in the city.",
+          "Advice on changing the style of their house.",
+          "A place for travellers to rest without buying anything."
+        ],
+        "answer": 0,
+        "explanation": "The stand represents an attempt to participate in an economy whose wealth mostly passes the sellers by."
+      },
+      {
+        "prompt": "What do the motorists' responses reveal about the relation between the stand and the city?",
+        "options": [
+          "The city visitors prefer goods produced by the roadside sellers over city shops.",
+          "The travellers are troubled because they cannot identify who owns the stand.",
+          "The city and the stand share an equal interest in keeping traffic moving.",
+          "The travellers notice inconveniences while overlooking why the sellers need their custom."
+        ],
+        "answer": 3,
+        "explanation": "The contrast between the sellers' hopes and the motorists' concerns shows whose needs carry weight."
+      },
+      {
+        "prompt": "Why is the poem sceptical about aid offered in the name of improving rural lives?",
+        "options": [
+          "It believes that rural sellers would object to every increase in their income.",
+          "It suggests that all rural problems ended when the stand opened.",
+          "Well-publicised schemes can take control away from the people they claim to help.",
+          "It assumes that private generosity alone can fix unequal access to markets."
+        ],
+        "answer": 2,
+        "explanation": "The speaker asks readers to look at whether an offer of help gives people meaningful control over their circumstances."
+      },
+      {
+        "prompt": "How does the speaker's frustration deepen the poem?",
+        "options": [
+          "It shows that the speaker becomes most interested in improving the signs.",
+          "It reveals the pressure of witnessing suffering that sympathy alone cannot resolve.",
+          "It suggests that the speaker shares the motorists' view that poverty is an inconvenience.",
+          "It establishes that one quick decision could settle the owners' difficulties."
+        ],
+        "answer": 1,
+        "explanation": "The speaker's unease makes the moral difficulty of responding to persistent hardship part of the poem."
+      }
+    ]
+  },
+  {
+    "title": "Aunt Jennifer’s Tigers",
+    "slug": "aunt-jennifers-tigers",
+    "section": "Flamingo · Poetry",
+    "note_id": 232,
+    "questions": [
+      {
+        "prompt": "What does the contrast between Aunt Jennifer and the embroidered tigers convey?",
+        "options": [
+          "Her artwork proves she already enjoys the same freedom in her marriage.",
+          "She gives her artwork a fearlessness that is difficult to express in her own life.",
+          "She chooses tigers primarily to advertise her technical skills.",
+          "The tigers show that she accepts the roles other people expect of her."
+        ],
+        "answer": 1,
+        "explanation": "The animals' confidence sets off the strain she experiences, making the artwork an expression of possible freedom."
+      },
+      {
+        "prompt": "Why does the poem emphasise the apparent weight of the wedding band?",
+        "options": [
+          "Its weight gives physical form to the pressure Aunt Jennifer feels in marriage.",
+          "Its size shows that others use jewellery to judge her embroidery.",
+          "Its design explains why she chooses bright colours for the tigers.",
+          "Its cost reveals that she wants to pass it down to future generations."
+        ],
+        "answer": 0,
+        "explanation": "The ordinary object becomes a symbol of an enduring personal and social burden."
+      },
+      {
+        "prompt": "What does the survival of the embroidered tigers imply?",
+        "options": [
+          "The artwork releases the artist from her difficulties during her lifetime.",
+          "The tigers come to share the same fear that shapes their maker's life.",
+          "Future viewers will learn exactly what happened in Aunt Jennifer's marriage.",
+          "The freedom imagined in the artwork can outlast the artist's own constraints."
+        ],
+        "answer": 3,
+        "explanation": "The ending preserves the contrast between the artist's life and the freer movement she gave her creatures."
+      },
+      {
+        "prompt": "What is the purpose of describing the effort involved in moving the needle?",
+        "options": [
+          "The difficulty permits readers to judge the quality of the finished design.",
+          "The movement shows that Aunt Jennifer has forgotten how to embroider.",
+          "The movement makes an otherwise invisible pressure perceptible in everyday work.",
+          "The difficulty explains why Aunt Jennifer never finishes the tigers."
+        ],
+        "answer": 2,
+        "explanation": "The physical strain in a familiar task helps the reader see the emotional weight the poem portrays."
+      }
+    ]
+  },
+  {
+    "title": "The Third Level",
+    "slug": "the-third-level",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "Why is Galesburg in 1894 attractive to Charley?",
+        "options": [
+          "He believes a new railway job is waiting for him there.",
+          "He wants to investigate a childhood loss that happened there.",
+          "He imagines it as a place where life would feel calmer and more secure.",
+          "He hopes the town will help him establish the value of his collection."
+        ],
+        "answer": 2,
+        "explanation": "Charley imagines the town and period as a refuge from pressures he associates with modern life."
+      },
+      {
+        "prompt": "How does Sam's apparent letter change the way readers can interpret Charley's story?",
+        "options": [
+          "It proves that Charley's first description contained no accurate details.",
+          "It complicates the explanation that the third level is only Charley's response to stress.",
+          "It settles that Sam had been deliberately misleading Charley for a financial reward.",
+          "It shows that Charley admits inventing the station to explain his spending."
+        ],
+        "answer": 1,
+        "explanation": "The letter seems to connect Sam to the same place, keeping a second interpretation open without settling the mystery."
+      },
+      {
+        "prompt": "What does the problem with Charley's money at the ticket counter contribute?",
+        "options": [
+          "It makes the difference between the two time periods concrete.",
+          "It shows that the clerk has never seen money of any kind.",
+          "It suggests that Charley never intended to leave the station.",
+          "It resolves the question of how Sam later bought a ticket."
+        ],
+        "answer": 0,
+        "explanation": "A simple transaction fails because Charley has money from a different era, grounding the imagined encounter in practical detail."
+      },
+      {
+        "prompt": "Why is a busy railway station an effective setting for the story?",
+        "options": [
+          "It removes any need to make the departure into the past feel surprising.",
+          "It implies that nearly all the people travelling through it are looking for the past.",
+          "It is the place where Charley first learns about his own childhood.",
+          "Its familiar routes make the discovery of an unfamiliar passage feel both plausible and strange."
+        ],
+        "answer": 3,
+        "explanation": "A large station with many passages allows a startling possibility to emerge inside an ordinary routine."
+      }
+    ]
+  },
+  {
+    "title": "The Tiger King",
+    "slug": "the-tiger-king",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "Why is the role of the wooden tiger at the end ironic?",
+        "options": [
+          "The ruler's subjects always understood the wooden tiger as a protective charm.",
+          "The ruler actively trusts the prediction only after the toy is brought to him.",
+          "The tiger in the prediction turns out to be an honorary title given to a court official.",
+          "The ruler focuses on living tigers, yet a toy tiger brings about the foretold danger."
+        ],
+        "answer": 3,
+        "explanation": "The ending fulfils the prophecy in a way the king's campaign could not prevent."
+      },
+      {
+        "prompt": "What do the officials' actions after the hunt for the hundredth tiger show?",
+        "options": [
+          "They have persuaded the king to abandon the prophecy entirely.",
+          "They are given authority to choose a new ruler if the last tiger survives.",
+          "Fear of the king encourages them to protect a false account of his success.",
+          "They want to publicise evidence that the hunt has missed its target."
+        ],
+        "answer": 2,
+        "explanation": "The officials allow the king to believe he has succeeded, exposing how unchecked power distorts what reaches him."
+      },
+      {
+        "prompt": "How does the decision to hunt so many tigers develop the satire?",
+        "options": [
+          "It shows that the ruler consults the public before changing his priorities.",
+          "It turns a ruler's private insecurity into an exercise of public power.",
+          "It suggests that the ruler believes a change in wildlife policy will improve public services.",
+          "It demonstrates how concern for wildlife shapes the ruler's personal ambitions."
+        ],
+        "answer": 1,
+        "explanation": "The king manipulates official decisions and resources to avoid a danger he believes is personal."
+      },
+      {
+        "prompt": "What assumption makes the ruler vulnerable to the ending?",
+        "options": [
+          "He assumes that defeating each threat he can identify is enough to control the prophecy.",
+          "He assumes that the astrologer can explain the meaning only after it comes true.",
+          "He assumes that his officials can protect the tiger population from him.",
+          "He assumes that giving his son a toy will undo the work of his advisers."
+        ],
+        "answer": 0,
+        "explanation": "He treats the prophecy as something he can defeat by counting known targets, leaving himself blind to an unexpected outcome."
+      }
+    ]
+  },
+  {
+    "title": "Journey to the End of the Earth",
+    "slug": "journey-to-the-end-of-the-earth",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "Why does the writer reflect on Gondwana while describing Antarctica?",
+        "options": [
+          "The geological history connects a present landscape with the much longer history of the planet.",
+          "The ancient landmass supplies a timetable for future student expeditions.",
+          "The comparison shows that Antarctica's climate has remained constant over geological time.",
+          "The history fixes the exact cause of each environmental change observed on the visit."
+        ],
+        "answer": 0,
+        "explanation": "Antarctica gives the writer a way to think about shifting continents and climate on a scale far larger than a human life."
+      },
+      {
+        "prompt": "Why are phytoplankton useful to the writer's argument?",
+        "options": [
+          "They prove that any change in the Antarctic environment affects only microscopic life.",
+          "They provide a separate example that has little to do with larger environmental questions.",
+          "They explain why large Antarctic animals can thrive independently of marine food webs.",
+          "They show how changes affecting small organisms can have effects across an ecosystem."
+        ],
+        "answer": 3,
+        "explanation": "By focusing on the base of a food web, the writer shows the importance of connections that are easy to overlook."
+      },
+      {
+        "prompt": "What is the educational purpose of bringing students to Antarctica?",
+        "options": [
+          "It grants the students the formal authority to enforce Antarctic conservation rules.",
+          "It is meant to replace classroom learning about every other ecosystem.",
+          "Direct observation helps young people connect environmental ideas with what they may influence later.",
+          "It lets students see an example of a place that is isolated from human influence elsewhere."
+        ],
+        "answer": 2,
+        "explanation": "Firsthand experience gives students a tangible way to think about planetary change and future responsibility."
+      },
+      {
+        "prompt": "How does the description of Antarctica's scale contribute to the essay?",
+        "options": [
+          "It establishes that the essay is mainly a catalogue of travel distances.",
+          "It widens a personal travel account into a reflection on humanity's place in Earth's history.",
+          "It suggests personal experience is too limited to raise environmental questions.",
+          "It implies that the writer values the scenery chiefly as a subject for photographs."
+        ],
+        "answer": 1,
+        "explanation": "Immense distances and time scales help the writer connect the journey to processes that extend beyond the travellers."
+      }
+    ]
+  },
+  {
+    "title": "The Enemy",
+    "slug": "the-enemy",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "What makes the discovery of the wounded man a dilemma for Sadao?",
+        "options": [
+          "He has to decide which of two familiar patients he should attend to first.",
+          "His duty to treat a person in danger conflicts with wartime expectations about national loyalty.",
+          "He wants to offer help but has never learned how to treat serious injuries.",
+          "His medical work obliges him to follow the servants' decision."
+        ],
+        "answer": 1,
+        "explanation": "The man is from an enemy country, yet Sadao sees an injured person whose life he can save."
+      },
+      {
+        "prompt": "What does the General's failure to follow through on his offer reveal?",
+        "options": [
+          "His personal concerns take priority even when he has spoken from a position of official authority.",
+          "He had always planned to reconcile the opposing countries through the incident.",
+          "He lacks the formal rank to discuss the matter with Sadao.",
+          "He trusts the servants to take over responsibility as soon as they leave."
+        ],
+        "answer": 0,
+        "explanation": "The General's reliance on Sadao and concern for his own health expose the gap between official power and consistent action."
+      },
+      {
+        "prompt": "Why is the reaction of Hana and the servants important to the household scenes?",
+        "options": [
+          "It shows that everyone in the house shares the same view from the start.",
+          "It establishes that Hana expects the servants to make the final medical decision.",
+          "It suggests that the household is most concerned about losing its income.",
+          "It shows how the same emergency can bring out different loyalties, fears and practical choices."
+        ],
+        "answer": 3,
+        "explanation": "Hana helps despite unease, while the servants' withdrawal makes the social risks of the decision visible."
+      },
+      {
+        "prompt": "What does the ending reveal about Sadao's position on the man he saved?",
+        "options": [
+          "He concludes that medical responsibility should apply only to people whose views he shares.",
+          "He becomes certain that personal loyalties are irrelevant in every wartime decision.",
+          "His actions uphold the value of a life without erasing the prejudice and uncertainty he still has to examine.",
+          "He comes to believe that the General made all the decisive choices in the episode."
+        ],
+        "answer": 2,
+        "explanation": "The story allows a humane act and unresolved personal questions to coexist, giving Sadao's decision moral complexity."
+      }
+    ]
+  },
+  {
+    "title": "On the Face of It",
+    "slug": "on-the-face-of-it",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "How does Mr Lamb's conversation change what Derry considers possible?",
+        "options": [
+          "It helps him find a place where he will never encounter other people again.",
+          "It convinces him to hide his facial scars before making new friends.",
+          "It invites him to form relationships and interests without letting other people's reactions define him.",
+          "It makes him believe that his difficulties will disappear when his appearance changes."
+        ],
+        "answer": 2,
+        "explanation": "Mr Lamb takes an interest in Derry as a person and offers a way of looking beyond other people's judgments."
+      },
+      {
+        "prompt": "What does Derry's decision to return to the garden show?",
+        "options": [
+          "He obeys a condition Mr Lamb set before he would speak to him again.",
+          "He starts making choices for himself even when his mother is uneasy about them.",
+          "He intends to prove that his mother's worries were right all along.",
+          "He is primarily looking for a place where no one will ask him to talk."
+        ],
+        "answer": 1,
+        "explanation": "Derry chooses to return of his own accord, putting the independence discussed in the garden into practice."
+      },
+      {
+        "prompt": "Why are the garden and the open gate significant to Mr Lamb's role?",
+        "options": [
+          "They make his willingness to admit others visible in the way he lives.",
+          "They show that he expects visitors to know about gardening before they enter.",
+          "They mark the only space in which he feels able to speak about his disability.",
+          "They are signs that he has stopped taking an interest in the wider world."
+        ],
+        "answer": 0,
+        "explanation": "His approach to the space reflects his openness to visitors and to the unexpected conversations they bring."
+      },
+      {
+        "prompt": "How does the ending affect the significance of Derry's return?",
+        "options": [
+          "The outcome makes clear that Derry's decision was entirely driven by fear.",
+          "The outcome means the earlier conversation had failed to influence Derry's outlook.",
+          "The outcome proves that the two characters never learnt anything from one another.",
+          "The outcome makes the loss painful while preserving the importance of Derry's independent choice."
+        ],
+        "answer": 3,
+        "explanation": "The reversal is painful because Derry has changed his outlook enough to return, even though he cannot resume the conversation he had hoped for."
+      }
+    ]
+  },
+  {
+    "title": "Memories of Childhood",
+    "slug": "memories-of-childhood",
+    "section": "Vistas",
+    "note_id": 233,
+    "questions": [
+      {
+        "prompt": "Why does the forced cutting of Zitkala-Ša's hair carry particular significance?",
+        "options": [
+          "It is a shared rite that helps new pupils exercise greater control over their school routines.",
+          "It prevents her from taking part in a school activity she had hoped to join.",
+          "It follows a disagreement about whether she should return home for the holidays.",
+          "It asserts the school's control over her body and disregards the cultural meaning she attaches to her hair."
+        ],
+        "answer": 3,
+        "explanation": "The haircut is imposed against her wishes and carries meanings in her community that the institution ignores."
+      },
+      {
+        "prompt": "Why does Bama interpret the way the elder carries the food differently after speaking to her brother?",
+        "options": [
+          "She learns that the elder is protecting food he intends to share with his neighbours.",
+          "She discovers that the elder chose to carry food as part of a celebration.",
+          "She learns that his manner of carrying it reflects caste discrimination rather than a personal habit.",
+          "She realises that the parcel was intended for her brother rather than the landlord."
+        ],
+        "answer": 2,
+        "explanation": "Her brother supplies the social explanation that makes Bama reconsider an incident she initially finds amusing."
+      },
+      {
+        "prompt": "How do the two accounts differ in the responses to discrimination they most directly portray?",
+        "options": [
+          "Zitkala-Ša appeals mainly to school examination results, while Bama challenges a school rule about dress.",
+          "Zitkala-Ša resists an immediate bodily act, while Bama pursues education as one way to challenge a lasting barrier.",
+          "Zitkala-Ša and Bama both respond by leaving education permanently.",
+          "Bama's brother urges acceptance, while Zitkala-Ša decides that the haircut has no cultural meaning."
+        ],
+        "answer": 1,
+        "explanation": "The experiences occur in different settings and show different responses: immediate refusal and a longer-term determination to build opportunity."
+      },
+      {
+        "prompt": "What does presenting both incidents through childhood recollection add to the chapter?",
+        "options": [
+          "It lets readers see how children first encounter injustice and make sense of what they witness or experience.",
+          "It suggests that the adults in both accounts disappear before the children understand their experiences.",
+          "It establishes that the events took place in the same system and had identical causes.",
+          "It allows the narrators to relate events without considering their influence on later beliefs."
+        ],
+        "answer": 0,
+        "explanation": "The remembered perspectives preserve the immediate reactions of children while connecting those reactions to broader structures of discrimination."
+      }
+    ]
+  }
+]

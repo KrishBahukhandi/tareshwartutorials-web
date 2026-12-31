@@ -18,6 +18,8 @@ class PracticeCatalog
         'economics' => 'Economics',
         'political-science' => 'Political Science',
         'geography' => 'Geography',
+        'english' => 'English',
+        'hindi' => 'Hindi',
     ];
 
     public const FULL_SYLLABUS = 'full-syllabus';
@@ -28,7 +30,7 @@ class PracticeCatalog
     ];
 
     /**
-     * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string}>}>
+     * @return array<string, array{title: string, note_id: int|null, mode: 'chapter'|'full', section: string|null, questions: list<array{prompt: string, options: list<string>, answer: int, explanation: string, passage?: string}>}>
      */
     public static function assignments(string $subject): array
     {
@@ -46,7 +48,7 @@ class PracticeCatalog
 
             foreach ($chapters as $chapter) {
                 $track = $chapter['track'] ?? '';
-                $assignments[Str::slug($chapter['title'])] = [
+                $assignments[$chapter['slug'] ?? Str::slug($chapter['title'])] = [
                     'title' => $chapter['title'],
                     'note_id' => $chapter['note_id'],
                     'mode' => 'chapter',

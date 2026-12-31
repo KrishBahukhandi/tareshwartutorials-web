@@ -31,6 +31,7 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
 })->with([
     ['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13],
     ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17],
+    ['english', 25], ['hindi', 30],
 ]);
 
 test('a free full-syllabus test grades a selection from every chapter', function (string $subject, int $chapters) {
@@ -64,7 +65,30 @@ test('a free full-syllabus test grades a selection from every chapter', function
     $this->get(route('practice.attempt.show', $attempt))->assertOk()
         ->assertSee("{$questionCount} of {$questionCount}")->assertSee('Answer review');
     Mail::assertNothingSent();
-})->with([['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17]]);
+})->with([
+    ['mathematics', 13], ['biology', 13], ['business-studies', 12], ['economics', 14],
+    ['political-science', 15], ['geography', 17], ['english', 25], ['hindi', 30],
+]);
+
+test('reading quizzes show the passage during the test and in the answer review', function (string $subject, string $assignment, string $language, string $summary, int $noteId) {
+    $questions = PracticeCatalog::assignments($subject)[$assignment]['questions'];
+    $passageOpening = Str::before($questions[0]['passage'], "\n");
+    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
+        ->assertSee(route('notes.show', $noteId));
+
+    $this->post(route('practice.tests.start', [$subject, $assignment]), ['delivery' => 'screen'])->assertRedirect();
+    $attempt = session('practice.attempt.id');
+    $this->get(route('practice.attempt.show', $attempt))->assertOk()
+        ->assertSee('lang="'.$language.'"', false)->assertSee($summary)->assertSee($passageOpening)
+        ->assertDontSee($questions[0]['explanation']);
+
+    $this->post(route('practice.attempt.submit', $attempt), ['answers' => array_column($questions, 'answer')])->assertRedirect();
+    $this->get(route('practice.attempt.show', $attempt))->assertOk()
+        ->assertSee('4 of 4')->assertSee($passageOpening)->assertSee($questions[0]['explanation']);
+})->with([
+    ['english', 'case-based-reading', 'en', 'Reading passage', 228],
+    ['hindi', 'unseen-poetry', 'hi', 'अपठित पाठ', 239],
+]);
 
 test('geography keeps identically named chapters from its two books separate', function () {
     $assignments = PracticeCatalog::assignments('geography');

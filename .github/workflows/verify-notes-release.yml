@@ -101,6 +101,7 @@ jobs:
               ("history", 24), ("physics", 28), ("chemistry", 20),
               ("mathematics", 26), ("biology", 26), ("business-studies", 24), ("economics", 28),
               ("political-science", 30), ("geography", 34),
+              ("english", 50), ("hindi", 60),
           ]
           for subject, count in full_tests:
               with urlopen(f"{practice}?class=12&subject={subject}&mode=full", timeout=10) as response:

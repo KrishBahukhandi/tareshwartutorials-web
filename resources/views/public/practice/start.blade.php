@@ -8,11 +8,11 @@
 @section('content')
     <div class="page-heading max-w-[820px]">
         <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $test['mode']]) }}">← Choose another test</a>
-        <h1>{{ $test['title'] }}</h1>
+        <h1 lang="{{ $subject === 'hindi' && $test['mode'] === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</h1>
         <div class="metadata">
             <span>Class 12 {{ $subjectName }}</span>
             <span>{{ $test['mode'] === 'full' ? 'Full syllabus' : 'Chapter-wise' }}</span>
-            @if($test['section'])<span>{{ $test['section'] }}</span>@endif
+            @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
         </div>
     </div>
 
@@ -61,6 +61,6 @@
     </form>
 
     @if($test['note_id'])
-        <p class="mb-12"><a class="text-link" href="{{ route('notes.show', $test['note_id']) }}">Review the chapter notes <x-icon name="arrow"/></a></p>
+        <p class="mb-12"><a class="text-link" href="{{ route('notes.show', $test['note_id']) }}">{{ in_array($subject, ['english', 'hindi'], true) ? 'Review the study notes' : 'Review the chapter notes' }} <x-icon name="arrow"/></a></p>
     @endif
 @endsection

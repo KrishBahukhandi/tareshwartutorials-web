@@ -6,8 +6,11 @@
 @endpush
 
 @section('content')
+    @php
+        $language = $attempt['subject'] === 'hindi' ? 'hi' : 'en';
+    @endphp
     <div class="page-heading max-w-[900px]" data-practice-completed="{{ $attempt['id'] }}">
-        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · {{ $attempt['test']['title'] }}</p>
+        <p class="metadata">Class 12 {{ $attempt['subjectName'] }} · <span lang="{{ $attempt['test']['mode'] === 'chapter' ? $language : 'en' }}">{{ $attempt['test']['title'] }}</span></p>
         <h1>Your practice result</h1>
     </div>
     <section aria-label="Score summary" class="mb-10 max-w-[900px] rounded-3xl bg-(--hero) p-5 sm:p-7">
@@ -48,12 +51,13 @@
                         <p class="muted text-sm font-semibold">Question {{ $index + 1 }}</p>
                         <p class="practice-answer-state" data-correct="{{ $correct ? 'true' : 'false' }}">{{ $correct ? 'Correct' : 'Incorrect' }}</p>
                     </div>
-                    <h3 class="font-semibold">{{ $question['prompt'] }}</h3>
-                    <p class="mt-2"><strong>Your answer.</strong> {{ $question['options'][$selected] }}</p>
+                    <h3 class="font-semibold" lang="{{ $language }}">{{ $question['prompt'] }}</h3>
+                    <x-practice-passage :passage="$question['passage'] ?? null" :language="$language" class="mt-2"/>
+                    <p class="mt-2"><strong>Your answer.</strong> <span lang="{{ $language }}">{{ $question['options'][$selected] }}</span></p>
                     @unless($correct)
-                        <p class="mt-1"><strong>Correct answer.</strong> {{ $question['options'][$question['answer']] }}</p>
+                        <p class="mt-1"><strong>Correct answer.</strong> <span lang="{{ $language }}">{{ $question['options'][$question['answer']] }}</span></p>
                     @endunless
-                    <p class="muted mt-2">{{ $question['explanation'] }}</p>
+                    <p class="muted mt-2" lang="{{ $language }}">{{ $question['explanation'] }}</p>
                 </li>
             @endforeach
         </ol>
