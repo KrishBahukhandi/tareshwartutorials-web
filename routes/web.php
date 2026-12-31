@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\Admin\PracticeDashboardController;
 use App\Http\Controllers\Admin\ResourceController as AdminResourceController;
 use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
@@ -9,11 +10,20 @@ use App\Http\Controllers\Public\PracticeController;
 use App\Http\Controllers\Public\ResourceController;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\SitemapController;
+use App\Http\Middleware\RequirePracticeAdmin;
 use Illuminate\Foundation\Http\Middleware\PreventRequestForgery;
 use Illuminate\Session\Middleware\StartSession;
 use Illuminate\Support\Facades\Route;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
+
+Route::domain(config('practice.admin_host'))->name('practice-admin.')
+    ->middleware(['throttle:60,1', RequirePracticeAdmin::class])
+    ->controller(PracticeDashboardController::class)->group(function () {
+        Route::get('/', 'index')->name('dashboard');
+        Route::post('/sign-out', 'logout')->name('logout');
+        Route::any('/{path}', fn () => abort(404))->where('path', '.*');
+    });
 
 // Public reads need no session or cookies, even when the session store is remote.
 Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, PreventRequestForgery::class])

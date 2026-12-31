@@ -35,6 +35,8 @@ php artisan view:cache --no-interaction
 if [ -n "${SUPABASE_DB_URL:-}" ]; then
     if ! timeout --kill-after=2s 10s php artisan practice:check-database --no-interaction; then
         printf '%s\n' 'Supabase progress database check did not succeed. Starting the site with bundled notes.'
+    elif ! timeout --kill-after=2s 45s php artisan practice:prepare-admin --no-interaction; then
+        printf '%s\n' 'Private practice setup incomplete. Bundled student content remains available.'
     fi
 fi
 
