@@ -85,7 +85,7 @@
                             <span class="metadata">
                                 @if($test['section'])<span lang="{{ $subject === 'hindi' ? 'hi' : 'en' }}">{{ $test['section'] }}</span>@endif
                                 <span>{{ count($test['questions']) }} questions</span>
-                                @if(isset($test['chapter_count']))<span>· {{ $test['chapter_count'] }} chapters</span>@endif
+                                @if(isset($test['chapter_count']))<span>{{ $test['chapter_count'] }} chapters</span>@endif
                             </span>
                         </span>
                         <x-icon name="arrow"/>
