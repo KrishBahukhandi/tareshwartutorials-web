@@ -17,3 +17,21 @@ test('the site navigation highlights only the current section', function (string
     'practice with a class selected' => ['/practice?class=12&subject=biology', 'Practice'],
     'practice progress' => ['/practice/progress', 'Practice'],
 ]);
+
+test('class notes are grouped under a closed Notes dropdown', function () {
+    $html = $this->get('/notes?class=12')->assertOk()->getContent();
+    $document = new DOMDocument;
+    $document->loadHTML($html, LIBXML_NOERROR | LIBXML_NOWARNING);
+    $xpath = new DOMXPath($document);
+    $nav = '//nav[@id="primary-links"]';
+    $dropdown = "$nav/details";
+
+    expect($xpath->evaluate("normalize-space({$dropdown}[not(@open)]/summary)"))->toBe('Notes')
+        ->and($xpath->evaluate("count($nav/a)"))->toBe(2.0);
+
+    foreach ([10, 11, 12] as $level) {
+        $link = "$dropdown/ul/li/a[normalize-space(.)='Class $level']";
+
+        expect($xpath->evaluate("string($link/@href)"))->toBe(route('notes.index', ['class' => $level]));
+    }
+});

@@ -18,6 +18,7 @@ if (theme) {
 const menu = document.querySelector('.menu-button');
 if (menu) {
     const links = document.getElementById(menu.getAttribute('aria-controls'));
+    const notes = links.querySelector('.notes-menu');
     const mobile = window.matchMedia('(max-width: 740px)');
     const isOpen = () => menu.getAttribute('aria-expanded') === 'true';
 
@@ -25,6 +26,7 @@ if (menu) {
         menu.setAttribute('aria-expanded', String(open));
         menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
         links.classList.toggle('open', open);
+        if (!open && notes) notes.open = false;
     }
 
     menu.hidden = false;
@@ -34,17 +36,21 @@ if (menu) {
         if (isOpen()) links.querySelector('a')?.focus();
     });
     document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && isOpen()) {
+        if (event.key !== 'Escape') return;
+        if (notes?.open) {
+            notes.open = false;
+            notes.querySelector('summary').focus();
+        } else if (isOpen()) {
             toggleMenu(false);
             menu.focus();
         }
     });
-    document.addEventListener('click', (event) => {
+    function closeOutsideMenus(event) {
+        if (notes?.open && !notes.contains(event.target)) notes.open = false;
         if (isOpen() && !menu.contains(event.target) && !links.contains(event.target)) toggleMenu(false);
-    });
-    document.addEventListener('focusin', (event) => {
-        if (isOpen() && !menu.contains(event.target) && !links.contains(event.target)) toggleMenu(false);
-    });
+    }
+    document.addEventListener('click', closeOutsideMenus);
+    document.addEventListener('focusin', closeOutsideMenus);
     mobile.addEventListener('change', () => {
         if (!mobile.matches) toggleMenu(false);
     });
