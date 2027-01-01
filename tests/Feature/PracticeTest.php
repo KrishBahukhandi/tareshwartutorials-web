@@ -23,12 +23,14 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
     expect($assignments)->toHaveCount($chapters + 1)
         ->and($assignments[ArchivedPracticeBank::FULL_SYLLABUS]['questions'])->toHaveCount($chapters * 2);
 
-    [$chapter] = publishPracticeFixture($subject, array_key_first($assignments));
+    $chapterSlug = array_key_first($assignments);
+    [$chapter] = publishPracticeFixture($subject, $chapterSlug);
     [$full] = publishPracticeFixture($subject, ArchivedPracticeBank::FULL_SYLLABUS);
 
     $base = route('practice.index', ['class' => 12, 'subject' => $subject]);
     $this->get($base)->assertOk()->assertCookieMissing(config('session.cookie'))
-        ->assertSee('Chapter-wise')->assertSee($chapter)->assertDontSee($full);
+        ->assertSee('Choose a chapter')->assertDontSee($chapter)->assertDontSee($full);
+    $this->get($base.'&chapter='.$chapterSlug.'-fixture')->assertOk()->assertSee($chapter)->assertDontSee($full);
     $this->get($base.'&mode=full')->assertOk()->assertSee(($chapters * 2).' questions')
         ->assertSee($full)->assertDontSee($chapter);
 })->with([

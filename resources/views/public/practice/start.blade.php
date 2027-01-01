@@ -7,7 +7,7 @@
 
 @section('content')
     <div class="page-heading max-w-[820px]">
-        <a class="text-link mb-4" href="{{ route('practice.index', ['class' => $classLevel ?? null, 'subject' => $subject, 'mode' => $test['mode']]).(isset($test['chapter_slug']) ? '#'.$test['chapter_slug'] : '') }}">← Choose another test</a>
+        <a class="text-link mb-4" href="{{ route('practice.index', ['class' => $classLevel ?? null, 'subject' => $subject, 'mode' => $test['mode'], 'chapter' => $chapterSlug]) }}">← Choose another test</a>
         <h1 lang="{{ $subject === 'hindi' && $test['mode'] === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</h1>
         <div class="metadata">
             <span>{{ $className ?? 'Class 12' }} {{ $subjectName }}</span>

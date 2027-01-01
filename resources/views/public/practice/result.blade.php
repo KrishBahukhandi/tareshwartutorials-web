@@ -35,7 +35,7 @@
                 <a class="button secondary" href="{{ route('practice-admin.assignments.show', $preview->id, false) }}">Return to draft</a>
             @elseif(isset($attempt['publication']))
                 <a class="button" href="{{ route('practice.assignments.show', $attempt['publication']) }}">Try this test again</a>
-                <a class="button secondary" href="{{ route('practice.index', ['class' => $attempt['classLevel'], 'subject' => $attempt['subject'], 'mode' => $attempt['test']['mode']]) }}">Choose another test <x-icon name="arrow"/></a>
+                <a class="button secondary" href="{{ route('practice.index', ['class' => $attempt['classLevel'], 'subject' => $attempt['subject'], 'mode' => $attempt['test']['mode'], 'chapter' => $attempt['chapterSlug'] ?? null]) }}">Choose another test <x-icon name="arrow"/></a>
             @else
                 <a class="button secondary" href="{{ route('practice.index') }}">Browse practice tests <x-icon name="arrow"/></a>
             @endif

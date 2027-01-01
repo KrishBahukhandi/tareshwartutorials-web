@@ -27,21 +27,37 @@ class PracticeController extends Controller
         $classLevel = $request->query('class', '');
         $subject = $request->query('subject', '');
         $mode = $request->query('mode', 'chapter');
-        abort_unless(is_string($classLevel) && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
+        $chapterSlug = $mode === 'chapter' ? $request->query('chapter') : null;
+        abort_unless(is_string($classLevel) && is_string($subject) && in_array($mode, ['chapter', 'full'], true)
+            && ($chapterSlug === null || (is_string($chapterSlug) && strlen($chapterSlug) <= 255)), 404);
+
+        $filters = ['class' => $classLevel, 'subject' => $subject, 'mode' => $mode];
 
         $classes = collect();
         $subjects = collect();
         $assignments = null;
+        $chapters = null;
+        $chapter = null;
         $unavailable = false;
         if (filled(config('database.connections.supabase_progress.url'))) {
             try {
                 $options = $publications->options();
                 $classes = $options->unique('class_level');
                 $subjects = $options->whereNotNull('subject_slug')->groupBy('class_level');
-                $class = $classes->firstWhere('class_level', '===', $classLevel);
-                if ($class && $subjects->get($classLevel, collect())->contains('subject_slug', '===', $subject)) {
-                    $assignments = $publications->forSelection($class->class_slug, $subject, $mode)
-                        ->simplePaginate(24)->appends(['class' => $classLevel, 'subject' => $subject, 'mode' => $mode]);
+                $selection = $subjects->get($classLevel, collect())->firstWhere('subject_slug', '===', $subject);
+
+                if ($selection && $mode === 'chapter') {
+                    $chapterOptions = $publications->chapters($selection->subject_id);
+                    if ($chapterSlug === null) {
+                        $chapters = $chapterOptions->get();
+                    } else {
+                        $chapter = $chapterOptions->where('slug', $chapterSlug)->first();
+                    }
+                }
+
+                if ($selection && ($mode === 'full' || $chapter)) {
+                    $assignments = $publications->forSelection($selection->subject_id, $chapter?->id)
+                        ->simplePaginate(24)->appends($filters + ['chapter' => $chapterSlug]);
                 }
             } catch (Throwable $exception) {
                 Log::warning('Student practice catalogue unavailable.', ['type' => $exception::class]);
@@ -49,8 +65,10 @@ class PracticeController extends Controller
             }
         }
 
+        abort_if(! $unavailable && $chapterSlug !== null && ! $chapter, 404);
+
         return response()->view('public.practice.index', compact(
-            'classes', 'classLevel', 'subjects', 'subject', 'mode', 'assignments', 'unavailable',
+            'classes', 'classLevel', 'subjects', 'subject', 'mode', 'filters', 'chapters', 'chapter', 'assignments', 'unavailable',
         ))->header('Cache-Control', 'private, no-store');
     }
 

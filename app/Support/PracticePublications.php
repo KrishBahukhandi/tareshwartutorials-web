@@ -24,7 +24,7 @@ class PracticePublications
             ->where('a.status', 'published')->whereNotNull('v.published_at')->whereNotNull('v.snapshot')
             ->where('v.version', $db->table('assignment_versions')->whereColumn('assignment_id', 'a.id')->selectRaw('max(version)'))
             ->select(['a.id', 'a.title', 'a.difficulty', 's.slug as subject_slug', 's.name as subject',
-                'c.name as school_class', 'c.slug as class_slug', 'ch.number', 'ch.title as chapter',
+                'c.name as school_class', 'c.slug as class_slug', 'ch.number', 'ch.title as chapter', 'ch.slug as chapter_slug',
                 'v.version', 'v.snapshot->question_count as question_count'])
             ->orderByDesc('v.published_at')->orderByDesc('v.id');
     }
@@ -34,16 +34,21 @@ class PracticePublications
     {
         return self::connection()->table('classes as c')->leftJoin('subjects as s', 's.class_id', '=', 'c.id')
             ->orderBy('c.name')->orderBy('s.name')
-            ->get(['c.slug as class_slug', 'c.name as class_name', 's.slug as subject_slug', 's.name as subject_name'])
+            ->get(['c.slug as class_slug', 'c.name as class_name', 's.id as subject_id', 's.slug as subject_slug', 's.name as subject_name'])
             ->each(function (object $row): void {
                 $row->class_level = self::classLevel($row->class_slug);
             });
     }
 
-    public function forSelection(string $classSlug, string $subject, string $mode): Builder
+    public function chapters(int $subjectId): Builder
     {
-        return self::listing()->where('c.slug', $classSlug)->where('s.slug', $subject)
-            ->whereNull('a.chapter_id', not: $mode === 'chapter');
+        return self::connection()->table('chapters')->where('subject_id', $subjectId)
+            ->select(['id', 'number', 'title', 'slug'])->orderBy('number');
+    }
+
+    public function forSelection(int $subjectId, ?int $chapterId): Builder
+    {
+        return self::listing()->where('a.subject_id', $subjectId)->where('a.chapter_id', $chapterId);
     }
 
     private static function connection(): Connection
@@ -57,7 +62,7 @@ class PracticePublications
         return $db;
     }
 
-    /** @return array{publication:int,version:int,classLevel:string,className:string,subject:string,subjectName:string,test:array<string,mixed>} */
+    /** @return array{publication:int,version:int,classLevel:string,className:string,subject:string,subjectName:string,chapterSlug:?string,test:array<string,mixed>} */
     public function find(int $id): array
     {
         abort_if(blank(config('database.connections.supabase_progress.url')), 404);
@@ -73,7 +78,7 @@ class PracticePublications
         return [
             'publication' => $id, 'version' => (int) $row->version,
             'classLevel' => self::classLevel($row->class_slug), 'className' => $row->school_class,
-            'subject' => $row->subject_slug, 'subjectName' => $row->subject,
+            'subject' => $row->subject_slug, 'subjectName' => $row->subject, 'chapterSlug' => $row->chapter_slug,
             'test' => [...$test, 'section' => $row->chapter, 'note_id' => null],
         ];
     }

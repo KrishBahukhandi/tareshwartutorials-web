@@ -2,7 +2,7 @@
 
 use Illuminate\Support\Facades\DB;
 
-test('student filters show admin-created classes and subjects and only the matching published tests', function () {
+test('student filters list database chapters first and show only the selected chapter’s published tests', function () {
     setUpPracticeAdminDatabase();
     $db = DB::connection('supabase_progress');
     $db->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
@@ -20,16 +20,29 @@ test('student filters show admin-created classes and subjects and only the match
     $this->post($subjects, ['label' => 'Biology'], $headers)->assertRedirect();
     $subject = $db->table('subjects')->value('id');
     $this->post($subjects.'/'.$subject.'/chapters', ['label' => 'Ecology', 'number' => 1], $headers)->assertRedirect();
-    $chapter = $db->table('chapters')->value('id');
+    $chapter = $db->table('chapters')->where('slug', 'ecology')->value('id');
+    $this->post($subjects.'/'.$subject.'/chapters', ['label' => 'Genetics', 'number' => 3], $headers)->assertRedirect();
+    $genetics = $db->table('chapters')->where('slug', 'genetics')->value('id');
+    $this->post($subjects.'/'.$subject.'/chapters', ['label' => 'Evolution', 'number' => 2], $headers)->assertRedirect();
 
     $this->get($practice)->assertOk()->assertSeeInOrder(['Choose class', 'Class 10', 'Class 12', 'Choose subject', 'Biology', 'Test type', 'Show tests'])
         ->assertSee('data-class="12"', false)->assertDontSee('Physics');
     $filter = $practice.'?class=12&subject=biology';
-    $this->get($filter)->assertOk()->assertSee('No assignments have been published for this selection.');
+    $this->get($filter)->assertOk()->assertSee('Choose a chapter')->assertSeeInOrder(['Ecology', 'Evolution', 'Genetics']);
+    $this->get($filter.'&chapter=ecology')->assertOk()->assertSee('No assignments have been published for this chapter yet.');
+    $this->get($filter.'&chapter=missing')->assertNotFound();
+    $this->get($filter.'&chapter[]=ecology')->assertNotFound();
+    $otherSubject = $db->table('subjects')->insertGetId(['class_id' => $class, 'name' => 'Chemistry', 'slug' => 'chemistry']);
+    $db->table('chapters')->insert(['subject_id' => $otherSubject, 'title' => 'Solutions', 'slug' => 'solutions', 'number' => 1]);
+    $this->get($filter.'&chapter=solutions')->assertNotFound();
 
-    foreach (['chapter' => 'Ecology check', 'full' => 'Biology review'] as $mode => $title) {
+    foreach ([
+        ['chapter', 'Ecology check', $chapter, $filter.'&mode=chapter&chapter=ecology'],
+        ['chapter', 'Genetics check', $genetics, $filter.'&mode=chapter&chapter=genetics'],
+        ['full', 'Biology review', $chapter, $filter.'&mode=full'],
+    ] as [$mode, $title, $chapterId, $url]) {
         $this->post($admin.'/assignments', [
-            'class_id' => $class, 'subject_id' => $subject, 'chapter_id' => $mode === 'chapter' ? $chapter : null,
+            'class_id' => $class, 'subject_id' => $subject, 'chapter_id' => $mode === 'chapter' ? $chapterId : null,
             'scope' => $mode, 'source' => 'manual', 'difficulty' => 'easy', 'title' => $title,
         ], $headers)->assertRedirect();
         $id = $db->table('assignments')->where('title', $title)->value('id');
@@ -38,20 +51,26 @@ test('student filters show admin-created classes and subjects and only the match
             'prompt' => 'Which term describes interactions among organisms and their environment?',
             'options' => ['A' => 'Ecology', 'B' => 'Anatomy', 'C' => 'Taxonomy', 'D' => 'Genetics'],
             'correct_option' => 'A', 'reasoning' => 'Ecology studies these interactions.',
-            'chapter_id' => $chapter,
+            'chapter_id' => $chapterId,
         ], $headers)->assertRedirect();
-        $this->get($filter.'&mode='.$mode)->assertOk()->assertDontSee($title);
+        $this->get($url)->assertOk()->assertDontSee($title);
         $revision = $this->get($draft, $headers)->assertOk()->viewData('revision');
         $this->post($draft.'/publish', compact('revision'), $headers)->assertRedirect();
-        $this->get($filter.'&mode='.$mode)->assertOk()->assertSee($title)
+        $this->get($url)->assertOk()->assertSee($title)
             ->assertSee('/practice/assignments/'.$id)->assertDontSee('Ecology studies these interactions.');
     }
 
-    $this->get($filter)->assertSee('Ecology check')->assertDontSee('Biology review');
-    $this->get($filter.'&mode=full')->assertSee('Biology review')->assertDontSee('Ecology check');
-    $this->get($practice.'?class=10&subject=biology')->assertOk()->assertDontSee('Ecology check');
+    $this->get($filter)->assertSeeInOrder(['Ecology', 'Evolution', 'Genetics'])
+        ->assertSee($filter.'&mode=chapter&chapter=ecology')->assertDontSee('Ecology check')->assertDontSee('/practice/assignments/');
+    $this->get($filter.'&chapter=ecology')->assertSee('Ecology check')->assertSee('All chapters')
+        ->assertSee($filter.'&mode=chapter')->assertDontSee('Genetics check')->assertDontSee('Biology review');
+    $this->get($filter.'&chapter=genetics')->assertSee('Genetics check')->assertDontSee('Ecology check');
+    $this->get($filter.'&chapter=evolution')->assertOk()->assertSee('No assignments have been published for this chapter yet.');
+    $this->get($filter.'&mode=full')->assertSee('Biology review')->assertDontSee('Ecology check')->assertDontSee('Choose a chapter');
+    $this->get($practice.'?class=10&subject=biology&chapter=ecology')->assertNotFound();
+    $this->get($practice.'/assignments/1')->assertOk()->assertSee($filter.'&mode=chapter&chapter=ecology');
     $this->post($admin.'/assignments/1/unpublish', ['version' => 2], $headers)->assertRedirect();
-    $this->get($filter)->assertOk()->assertDontSee('Ecology check');
+    $this->get($filter.'&chapter=ecology')->assertOk()->assertSee('No assignments have been published for this chapter yet.');
     $this->get($practice.'/assignments/1')->assertNotFound();
 });
 

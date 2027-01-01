@@ -46,7 +46,9 @@ test('a Class 12 Biology assignment keeps one student link through unpublish, ed
         ->assertSee($this->link)->assertSee('Copy link')->assertDontSee('href="/assignments/1"', false);
     $this->get('https://'.config('practice.admin_host'), $this->headers)->assertOk()->assertSee('Manage catalog')->assertDontSee('Biology overview');
     $this->post($this->draft.'/questions', $this->item, $this->headers)->assertNotFound();
-    $this->get($this->catalog)->assertOk()->assertSee($this->link)->assertSee($this->assignment['title'])
+    $chapterPage = $this->catalog.'&mode=chapter&chapter=sexual-reproduction-in-flowering-plants';
+    $this->get($this->catalog)->assertOk()->assertSee($chapterPage)->assertDontSee($this->link);
+    $this->get($chapterPage)->assertOk()->assertSee($this->link)->assertSee($this->assignment['title'])
         ->assertSee('1 question')->assertDontSee('Six questions in each free assignment')->assertDontSee($this->item['prompt'])
         ->assertDontSee($this->item['reasoning'])->assertDontSee(config('practice.admin_host'))->assertHeaderContains('Cache-Control', 'no-store');
     $this->get($this->catalog.'&mode=full')->assertDontSee($this->link);
@@ -70,7 +72,7 @@ test('a Class 12 Biology assignment keeps one student link through unpublish, ed
     $this->get($this->link)->assertOk()->assertSee('name="version" value="3"', false);
     $this->post($this->link, ['delivery' => 'screen', 'version' => 2])->assertSessionHasErrors('version');
     $this->post($attempt, ['answers' => [1]])->assertRedirect();
-    $this->get($attempt)->assertOk()->assertSee('1 of 1')->assertSee($this->item['reasoning'])->assertSee($this->link);
+    $this->get($attempt)->assertOk()->assertSee('1 of 1')->assertSee($this->item['reasoning'])->assertSee($this->link)->assertSee($chapterPage);
     $this->post($this->link, ['delivery' => 'screen', 'version' => 3])->assertRedirect();
     $this->get($this->student.'/practice/attempts/'.session('practice.attempt.id'))->assertOk()
         ->assertSee($changed['prompt'])->assertDontSee($this->item['prompt']);
@@ -121,7 +123,7 @@ test('published assignments for a separate class and subject stay in their own p
     $this->post($this->draft.'/questions', $this->item, $this->headers)->assertRedirect();
     ($this->publish)();
     $this->get($this->catalog)->assertOk()->assertSee('Class 11')->assertDontSee($this->link);
-    $this->get($this->student.'/practice?class=11&subject=botany')->assertOk()->assertSee($this->link)->assertDontSee('Class 12 Biology practice');
+    $this->get($this->student.'/practice?class=11&subject=botany&chapter=flowers')->assertOk()->assertSee($this->link)->assertDontSee('Class 12 Biology practice');
     $this->get($this->link)->assertOk()->assertSee('Class 11 Botany');
 });
 
