@@ -20,7 +20,9 @@ if (menu) {
     const links = document.getElementById(menu.getAttribute('aria-controls'));
     const notes = links.querySelector('.notes-menu');
     const mobile = window.matchMedia('(max-width: 740px)');
+    const desktopHover = window.matchMedia('(width > 740px) and (any-hover: hover) and (any-pointer: fine)');
     const isOpen = () => menu.getAttribute('aria-expanded') === 'true';
+    let notesOpenedByHover = false;
 
     function toggleMenu(open) {
         menu.setAttribute('aria-expanded', String(open));
@@ -34,6 +36,16 @@ if (menu) {
     menu.addEventListener('click', () => {
         toggleMenu(!isOpen());
         if (isOpen()) links.querySelector('a')?.focus();
+    });
+    notes?.addEventListener('pointerenter', (event) => {
+        if (!desktopHover.matches || event.pointerType !== 'mouse' || notes.open) return;
+        notesOpenedByHover = true;
+        notes.open = true;
+    });
+    notes?.addEventListener('pointerleave', (event) => {
+        if (event.pointerType !== 'mouse' || !notesOpenedByHover) return;
+        notesOpenedByHover = false;
+        if (!notes.contains(document.activeElement)) notes.open = false;
     });
     document.addEventListener('keydown', (event) => {
         if (event.key !== 'Escape') return;
@@ -51,9 +63,7 @@ if (menu) {
     }
     document.addEventListener('click', closeOutsideMenus);
     document.addEventListener('focusin', closeOutsideMenus);
-    mobile.addEventListener('change', () => {
-        if (!mobile.matches) toggleMenu(false);
-    });
+    mobile.addEventListener('change', () => toggleMenu(false));
 }
 
 const openPdf = document.querySelector('[data-open-pdf]');

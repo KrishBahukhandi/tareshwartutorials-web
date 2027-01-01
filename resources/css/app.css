@@ -89,7 +89,7 @@ a, button { transition: color .18s, background .18s, box-shadow .18s, transform 
 .notes-menu-links {
     position: absolute;
     z-index: 10;
-    inset-block-start: calc(100% + 4px);
+    inset-block-start: 100%;
     inset-inline-start: -12px;
     min-width: 10rem;
     max-height: min(60vh, 24rem);
