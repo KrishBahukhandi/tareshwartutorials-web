@@ -5,6 +5,7 @@ use App\Http\Controllers\Admin\PracticeCatalogController;
 use App\Http\Controllers\Admin\PracticeDashboardController;
 use App\Http\Controllers\Admin\PracticePreviewController;
 use App\Http\Controllers\Admin\PracticeQuestionController;
+use App\Http\Controllers\Admin\PracticeResultsController;
 use App\Http\Controllers\Admin\ResourceController as AdminResourceController;
 use App\Http\Controllers\Auth\ForgotPasswordController;
 use App\Http\Controllers\Auth\LoginController;
@@ -25,6 +26,7 @@ Route::domain(config('practice.admin_host'))->name('practice-admin.')
     ->middleware(['throttle:60,1', RequirePracticeAdmin::class])
     ->group(function () {
         Route::get('/', [PracticeDashboardController::class, 'index'])->name('dashboard');
+        Route::get('/results', [PracticeResultsController::class, 'index'])->name('results');
         Route::post('/sign-out', [PracticeDashboardController::class, 'logout'])->name('logout');
 
         Route::prefix('assignments')->name('assignments.')->controller(PracticeAssignmentController::class)->group(function () {
@@ -100,6 +102,7 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
     });
 
 Route::prefix('practice')->name('practice.')->controller(PracticeController::class)->group(function () {
+    Route::get('progress', 'progress')->name('progress')->middleware('throttle:60,1');
     Route::get('assignments/{assignment}', 'published')->whereNumber('assignment')->name('assignments.show')->block();
     Route::post('assignments/{assignment}', 'startPublished')->whereNumber('assignment')->name('assignments.start')->middleware('throttle:15,1')->block();
     Route::get('tests/{subject}/{assignment}', 'test')->name('tests.show')->block();

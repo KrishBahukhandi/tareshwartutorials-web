@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\StartPracticeRequest;
 use App\Mail\PracticeResult;
 use App\Support\PracticeCatalog;
+use App\Support\PracticeProgress;
 use App\Support\PracticePublications;
 use App\Support\PracticeScore;
 use Illuminate\Http\RedirectResponse;
@@ -17,6 +18,7 @@ use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
+use Symfony\Component\HttpFoundation\Cookie;
 use Throwable;
 
 class PracticeController extends Controller
@@ -126,7 +128,14 @@ class PracticeController extends Controller
             ->header('Cache-Control', 'private, no-store');
     }
 
-    public function submit(Request $request, string $attempt): RedirectResponse
+    public function progress(Request $request, PracticeProgress $progress): Response
+    {
+        return response()->view('public.practice.progress', $progress->history($progress->browserToken($request)))
+            ->header('Cache-Control', 'private, no-store')
+            ->header('X-Robots-Tag', 'noindex');
+    }
+
+    public function submit(Request $request, PracticeProgress $progress, string $attempt): RedirectResponse
     {
         $state = $this->attempt($request, $attempt);
         if (isset($state['score'])) {
@@ -149,6 +158,8 @@ class PracticeController extends Controller
         $state = [...$state, ...$result];
         $state['emailStatus'] = $contact === null ? 'off' : 'unconfirmed';
 
+        $browserToken = $progress->browserToken($request) ?? Str::random(64);
+        $state['progressSaved'] = $progress->save($state, $browserToken);
         $request->session()->put('practice.attempt', $state);
         $request->session()->save();
 
@@ -157,7 +168,12 @@ class PracticeController extends Controller
             $request->session()->put('practice.attempt.emailStatus', $status);
         }
 
-        return to_route('practice.attempt.show', $attempt);
+        $response = to_route('practice.attempt.show', $attempt);
+        if ($state['progressSaved']) {
+            $response->withCookie(Cookie::create(PracticeProgress::COOKIE, $browserToken, now()->addYear(), '/practice', secure: $request->isSecure()));
+        }
+
+        return $response;
     }
 
     /**

@@ -20,6 +20,7 @@
             <h1>{{ $classes[$classLevel] }} practice tests</h1>
             <p class="mt-3 max-w-[590px]">Choose a chapter or practise the full syllabus. Check your score and review the explanations after each test.</p>
         @endif
+        <a class="text-link mt-4" href="{{ route('practice.progress') }}">My progress <x-icon name="arrow"/></a>
     </div>
 
     @if(count($classes) > 1)

@@ -34,6 +34,9 @@
             <a href="{{ route('practice-admin.assignments.index', absolute: false) }}"
                @if(request()->routeIs('practice-admin.assignments.*')) aria-current="page" @endif
                class="border-b-2 border-transparent py-3 text-slate-600 hover:text-violet-800 aria-[current=page]:border-violet-600 aria-[current=page]:text-violet-800">Assignments</a>
+            <a href="{{ route('practice-admin.results', absolute: false) }}"
+               @if(request()->routeIs('practice-admin.results')) aria-current="page" @endif
+               class="border-b-2 border-transparent py-3 text-slate-600 hover:text-violet-800 aria-[current=page]:border-violet-600 aria-[current=page]:text-violet-800">Results</a>
         </div>
     </nav>
     <main class="wrap py-6 sm:py-10">

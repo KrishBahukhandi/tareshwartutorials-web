@@ -19,6 +19,11 @@
             <p class="font-semibold">{{ round($attempt['score'] * 100 / $attempt['total']) }}%</p>
         </div>
         <progress class="practice-progress mt-4 block h-2 w-full" aria-label="Marks earned" value="{{ $attempt['score'] }}" max="{{ $attempt['total'] }}"></progress>
+        @if($attempt['progressSaved'] ?? false)
+            <a href="{{ route('practice.progress') }}" class="text-link mt-4">View my saved progress <x-icon name="arrow"/></a>
+        @elseif(array_key_exists('progressSaved', $attempt))
+            <p class="mt-4" role="status">Your score is available here. Saving to your history is temporarily unavailable.</p>
+        @endif
         @if($attempt['emailStatus'] === 'sent')
             <p class="mt-4" role="status">We sent a copy to the email address you entered.</p>
         @elseif(in_array($attempt['emailStatus'], ['unconfirmed', 'limited'], true))
