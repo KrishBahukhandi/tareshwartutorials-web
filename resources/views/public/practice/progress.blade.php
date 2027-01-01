@@ -9,13 +9,57 @@
     <div class="page-heading max-w-[900px]">
         <a href="{{ route('practice.index') }}" class="text-link mb-4">← Student Practice</a>
         <h1>My practice progress</h1>
-        <p class="mt-3">Review scores saved in this browser. Clearing site cookies or switching browsers removes access to this history.</p>
+        @if($signedIn)
+            <p class="mt-3">Sign in with the same Google account on another device to see these scores.</p>
+        @else
+            <p class="mt-3">Guest scores are saved to this browser. Clearing cookies removes access to this history.</p>
+        @endif
     </div>
+
+    @if($signedIn || $googleEnabled)
+        <section class="mb-8 max-w-[900px] rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6" aria-label="Practice account">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                @if($signedIn)
+                    <p class="font-semibold">Signed in with Google</p>
+                    <form method="post" action="{{ route('practice.progress.sign-out') }}">
+                        @csrf
+                        <button type="submit" class="button secondary">Sign out</button>
+                    </form>
+                @else
+                    <p class="font-semibold">Sync your progress across devices</p>
+                    <form method="post" action="{{ route('practice.google.sign-in') }}">
+                        @csrf
+                        <button type="submit" class="button">Sign in with Google</button>
+                    </form>
+                @endif
+            </div>
+            @if($canImport)
+                <details class="mt-4 border-t border-(--line) pt-4">
+                    <summary class="cursor-pointer font-semibold">Import scores from this browser</summary>
+                    <form method="post" action="{{ route('practice.progress.import') }}" class="mt-3 grid justify-items-start gap-3">
+                        @csrf
+                        <p>Move this browser’s guest scores into your Google-linked account.</p>
+                        <label class="flex gap-2">
+                            <input type="checkbox" name="confirm_import" value="1" class="mt-1 size-4" required>
+                            <span>These guest scores belong to me.</span>
+                        </label>
+                        <button type="submit" class="button secondary">Import my scores</button>
+                    </form>
+                </details>
+            @endif
+            @if(session('practice_account_status'))
+                <p class="mt-4" role="status">{{ session('practice_account_status') }}</p>
+            @endif
+            @error('account')
+                <p class="mt-4" role="alert">{{ $message }}</p>
+            @enderror
+        </section>
+    @endif
 
     @if($unavailable)
         <p role="status" class="mb-10 rounded-xl border border-(--line) p-5">Your saved scores are temporarily unavailable. Try again later.</p>
     @elseif(empty($summary->completions))
-        <p class="mb-10 rounded-xl border border-(--line) p-5">Your first score will appear here after you complete a practice test.</p>
+        <p class="mb-10 rounded-xl border border-(--line) p-5">{{ $signedIn ? 'Your account has no saved scores yet.' : 'Your first score will appear here after you complete a practice test.' }}</p>
     @else
         <dl class="mb-8 grid max-w-[900px] grid-cols-3 gap-3 rounded-2xl bg-(--hero) p-4 sm:p-6">
             @foreach(['Tests completed' => $summary->completions, 'Average score' => round($summary->average).'%', 'Best score' => round($summary->best).'%'] as $label => $value)

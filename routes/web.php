@@ -12,6 +12,7 @@ use App\Http\Controllers\Auth\LoginController;
 use App\Http\Controllers\Auth\PasswordChangeController;
 use App\Http\Controllers\Auth\ResetPasswordController;
 use App\Http\Controllers\Public\PracticeController;
+use App\Http\Controllers\Public\PracticeStudentController;
 use App\Http\Controllers\Public\ResourceController;
 use App\Http\Controllers\SearchController;
 use App\Http\Controllers\SitemapController;
@@ -99,6 +100,14 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
         Route::get('/robots.txt', [SitemapController::class, 'robots'])->name('robots');
         Route::view('/terms', 'public.terms')->name('terms');
         Route::view('/privacy', 'public.privacy')->name('privacy');
+    });
+
+Route::prefix('practice')->name('practice.')->middleware('throttle:60,1,practice-student-account')
+    ->controller(PracticeStudentController::class)->group(function () {
+        Route::post('google/sign-in', 'signIn')->name('google.sign-in')->block();
+        Route::get('google/callback', 'callback')->name('google.callback')->block(30, 10);
+        Route::post('progress/import', 'import')->name('progress.import')->block();
+        Route::post('progress/sign-out', 'signOut')->name('progress.sign-out')->block();
     });
 
 Route::prefix('practice')->name('practice.')->controller(PracticeController::class)->group(function () {

@@ -130,7 +130,21 @@ class PracticeController extends Controller
 
     public function progress(Request $request, PracticeProgress $progress): Response
     {
-        return response()->view('public.practice.progress', $progress->history($progress->browserToken($request)))
+        $student = $progress->studentId($request);
+        $browser = $progress->browserToken($request);
+        $history = $progress->history($browser, $student);
+        $canImport = false;
+        if ($student !== null && $browser !== null && ! $history['unavailable']) {
+            try {
+                $canImport = $progress->hasImportableScores($browser);
+            } catch (Throwable $exception) {
+                Log::warning('Practice guest scores unavailable for import.', ['type' => $exception::class]);
+            }
+        }
+
+        return response()->view('public.practice.progress', $history + [
+            'signedIn' => $student !== null, 'googleEnabled' => $progress->googleEnabled(), 'canImport' => $canImport,
+        ])
             ->header('Cache-Control', 'private, no-store')
             ->header('X-Robots-Tag', 'noindex');
     }
@@ -158,8 +172,9 @@ class PracticeController extends Controller
         $state = [...$state, ...$result];
         $state['emailStatus'] = $contact === null ? 'off' : 'unconfirmed';
 
-        $browserToken = $progress->browserToken($request) ?? Str::random(64);
-        $state['progressSaved'] = $progress->save($state, $browserToken);
+        $student = $progress->studentId($request);
+        $browserToken = ($student === null ? $progress->browserToken($request) : null) ?? Str::random(64);
+        $state['progressSaved'] = $progress->save($state, $browserToken, $student);
         $request->session()->put('practice.attempt', $state);
         $request->session()->save();
 
@@ -169,7 +184,7 @@ class PracticeController extends Controller
         }
 
         $response = to_route('practice.attempt.show', $attempt);
-        if ($state['progressSaved']) {
+        if ($state['progressSaved'] && $student === null) {
             $response->withCookie(Cookie::create(PracticeProgress::COOKIE, $browserToken, now()->addYear(), '/practice', secure: $request->isSecure()));
         }
 

@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use Illuminate\Database\Connection;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -20,8 +21,39 @@ class PracticeProgress
         return is_string($value) && preg_match('/\A[a-zA-Z0-9]{64}\z/', $value) ? $value : null;
     }
 
+    public function googleEnabled(): bool
+    {
+        return filled(config('practice.google_client_id')) && filled(config('practice.google_client_secret'))
+            && filled(config('database.connections.supabase_progress.url'));
+    }
+
+    public function studentId(Request $request): ?int
+    {
+        $student = $request->session()->get('practice.student_id');
+
+        return is_int($student) && $student > 0 ? $student : null;
+    }
+
+    public function googleStudent(string $subject): int
+    {
+        $table = $this->connection()->table('practice_students');
+        $table->insertOrIgnore(['google_subject' => $subject, 'created_at' => now()]);
+
+        return (int) $table->where('google_subject', $subject)->sole(['id'])->id;
+    }
+
+    public function import(int $student, string $browserToken): int
+    {
+        return $this->guestResults($browserToken)->update(['student_id' => $student]);
+    }
+
+    public function hasImportableScores(string $browserToken): bool
+    {
+        return $this->guestResults($browserToken)->exists();
+    }
+
     /** @param array<string, mixed> $attempt */
-    public function save(array $attempt, string $browserToken): bool
+    public function save(array $attempt, string $browserToken, ?int $student = null): bool
     {
         if (blank(config('database.connections.supabase_progress.url'))) {
             return false;
@@ -32,6 +64,7 @@ class PracticeProgress
             $this->results()->insertOrIgnore([
                 'attempt_id' => $attempt['id'],
                 'browser_hash' => hash('sha256', $browserToken),
+                'student_id' => $student,
                 'class_level' => $attempt['classLevel'] ?? '12',
                 'class_name' => $attempt['className'] ?? 'Class 12',
                 'subject_slug' => $attempt['subject'],
@@ -56,14 +89,16 @@ class PracticeProgress
     }
 
     /** @return array<string, mixed> */
-    public function history(?string $browserToken): array
+    public function history(?string $browserToken, ?int $student = null): array
     {
-        if ($browserToken === null) {
+        if ($browserToken === null && $student === null) {
             return ['summary' => null, 'attempts' => null, 'unavailable' => false];
         }
 
         try {
-            $query = $this->results()->where('browser_hash', hash('sha256', $browserToken));
+            $query = $student === null
+                ? $this->guestResults($browserToken)
+                : $this->results()->where('student_id', $student);
 
             return [
                 'summary' => $this->summary(clone $query),
@@ -110,7 +145,17 @@ class PracticeProgress
             ->orderByDesc('completed_at')->orderByDesc('attempt_id');
     }
 
+    private function guestResults(string $browserToken): Builder
+    {
+        return $this->results()->whereNull('student_id')->where('browser_hash', hash('sha256', $browserToken));
+    }
+
     private function results(): Builder
+    {
+        return $this->connection()->table('practice_results');
+    }
+
+    private function connection(): Connection
     {
         $db = DB::connection('supabase_progress');
         if (blank(config('database.connections.supabase_progress.url')) || $db->getConfig('search_path') !== 'practice'
@@ -118,6 +163,6 @@ class PracticeProgress
             throw new RuntimeException('Invalid practice database configuration.');
         }
 
-        return $db->table('practice_results');
+        return $db;
     }
 }

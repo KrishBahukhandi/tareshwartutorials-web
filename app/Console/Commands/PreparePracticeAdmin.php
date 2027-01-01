@@ -78,7 +78,7 @@ class PreparePracticeAdmin extends Command
     {
         $db->statement('REVOKE ALL ON ALL TABLES IN SCHEMA practice FROM PUBLIC, anon, authenticated, service_role');
         $db->statement('REVOKE ALL ON ALL SEQUENCES IN SCHEMA practice FROM PUBLIC, anon, authenticated, service_role');
-        foreach (['admins', 'activity_logs', 'classes', 'subjects', 'chapters', 'assignments', 'assignment_versions', 'questions', 'question_options', 'assignment_questions', 'imports', 'practice_results', 'migrations'] as $table) {
+        foreach (['admins', 'activity_logs', 'classes', 'subjects', 'chapters', 'assignments', 'assignment_versions', 'questions', 'question_options', 'assignment_questions', 'imports', 'practice_results', 'practice_students', 'migrations'] as $table) {
             $db->statement("ALTER TABLE practice.{$table} ENABLE ROW LEVEL SECURITY");
         }
     }
