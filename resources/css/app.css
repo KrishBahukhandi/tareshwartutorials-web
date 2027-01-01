@@ -342,14 +342,36 @@ h2 { font-size: clamp(1.45rem, 2.35vw, 1.85rem); }
 }
 @media (max-width: 740px) {
     .wrap { width: min(92%, 580px); }
-    .header-inner { flex-wrap: wrap; min-height: 66px; gap: 0; padding-block: 10px; }
-    .brand { font-size: 1.08rem; margin-left: 4px; gap: 10px; }
-    .brand-mark { width: 27px; height: 23px; }
-    .header-actions { gap: 5px; }
-    .round-button { width: 36px; height: 36px; }
-    .primary-links { width: 100%; order: 3; justify-content: space-between; font-size: .875rem; gap: 4px; padding-top: 8px; }
+    .header-inner { flex-wrap: wrap; min-height: 66px; gap: 10px 8px; padding-block: 10px; }
+    .site-header .brand { flex: 1; min-width: 0; font-size: 1.08rem; line-height: 1.15; margin-left: 4px; gap: 8px; }
+    .site-header .brand-mark { flex: none; width: 27px; height: 23px; }
+    .header-actions { flex: none; gap: 4px; }
+    .header-actions .round-button { width: 44px; height: 44px; }
+    .primary-links {
+        display: grid;
+        order: 3;
+        width: 100%;
+        min-width: 0;
+        gap: 2px;
+        padding: 6px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: var(--surface);
+    }
+    .primary-links a {
+        display: flex;
+        align-items: center;
+        min-height: 46px;
+        padding: 8px 14px;
+        border-radius: 10px;
+    }
+    .primary-links a:hover, .primary-links a[aria-current], .menu-button[aria-expanded=true] { background: var(--hero); }
+    .primary-links a[aria-current], .menu-button[aria-expanded=true] { color: var(--accent); }
+    .primary-links a[aria-current] { font-weight: 750; }
+    .primary-links a[aria-current]::after { content: none; }
+    .primary-links a:focus-visible { outline-offset: -2px; }
     .primary-links.collapsible:not(.open) { display: none; }
-    .menu-button { display: flex; border-color: transparent; }
+    .menu-button { display: flex; }
     .hero { margin-top: 20px; border-radius: 20px; }
     .hero-copy { padding: 30px 22px 0; width: 100%; }
     .hero h1 { font-size: clamp(1.85rem, 9vw, 3.2rem); }
@@ -374,8 +396,7 @@ h2 { font-size: clamp(1.45rem, 2.35vw, 1.85rem); }
     .reader-layout .button { padding: 12px 14px; font-size: .9rem; }
 }
 @media (max-width: 375px) {
-    .brand { font-size: .96rem; }
-    .header-actions { gap: 0; }
+    .site-header .brand { font-size: .96rem; }
     .hero-copy { padding-inline: 15px; }
     .note-search > .icon { display: none; }
     .reader-layout .button { padding: 10px; gap: 6px; }

@@ -26,7 +26,7 @@
             <x-brand/>
             <nav aria-label="Main navigation" id="primary-links" class="primary-links">
                 <a href="{{ route('home') }}" @if(request()->routeIs('home')) aria-current="page" @endif>Home</a>
-                <x-class-links :active="$classLevel ?? $freeResource->class_level ?? null"/>
+                <x-class-links :active="request()->routeIs('notes.*') ? ($classLevel ?? $freeResource->class_level ?? null) : null"/>
                 <a href="{{ route('practice.index') }}" @if(request()->routeIs('practice.*')) aria-current="page" @endif>Practice</a>
             </nav>
             <div class="header-actions">
@@ -36,7 +36,7 @@
                 <button class="round-button theme-button" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
                     <x-icon name="moon"/><x-icon name="sun"/>
                 </button>
-                <button type="button" class="round-button menu-button" aria-expanded="false" aria-controls="primary-links" aria-label="Menu" hidden>
+                <button type="button" class="round-button menu-button" aria-expanded="false" aria-controls="primary-links" aria-label="Open navigation" hidden>
                     <x-icon name="menu"/><x-icon name="close"/>
                 </button>
             </div>
