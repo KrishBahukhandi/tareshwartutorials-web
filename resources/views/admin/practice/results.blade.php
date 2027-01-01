@@ -9,13 +9,12 @@
     @else
         @php
             $url = route('practice-admin.results', absolute: false);
-            $biology = $classLevel === '12' && $subject === 'biology';
+            $all = $classLevel === '' && $subject === '';
         @endphp
         <nav aria-label="Class and subject" class="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
-            <a href="{{ $url }}" @if($biology) aria-current="page" @endif
-               class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-violet-800 aria-[current=page]:bg-violet-100">Class 12 Biology</a>
+            <a href="{{ $url }}" @if($all) aria-current="page" @endif
+               class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-violet-800 aria-[current=page]:bg-violet-100">All results</a>
             @foreach($topics as $topic)
-                @continue($topic->class_level === '12' && $topic->subject_slug === 'biology')
                 <a href="{{ route('practice-admin.results', ['class' => $topic->class_level, 'subject' => $topic->subject_slug], false) }}"
                    @if($classLevel === $topic->class_level && $subject === $topic->subject_slug) aria-current="page" @endif
                    class="rounded-lg border border-slate-200 bg-white px-3 py-2 text-violet-800 aria-[current=page]:bg-violet-100">{{ $topic->class_name }} {{ $topic->subject_name }}</a>
@@ -41,7 +40,7 @@
                                 <div class="min-w-0 wrap-anywhere">
                                     <p class="font-semibold text-slate-950">{{ $item->title }}</p>
                                     <p class="mt-1 text-slate-600">
-                                        {{ $item->mode === 'chapter' ? 'Chapter-wise' : 'Full syllabus' }}
+                                        {{ $item->class_name }} {{ $item->subject_name }} · {{ $item->mode === 'chapter' ? 'Chapter-wise' : 'Full syllabus' }}
                                         @if($item->difficulty) · {{ ucfirst($item->difficulty) }} @endif
                                         @if(isset($item->assignment_version)) · Version {{ $item->assignment_version }} @endif
                                     </p>

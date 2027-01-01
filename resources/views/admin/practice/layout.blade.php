@@ -25,11 +25,8 @@
     </header>
     <nav aria-label="Admin navigation" class="border-b border-slate-200 bg-white">
         <div class="wrap flex flex-wrap gap-x-3 text-xs font-semibold sm:gap-x-6 sm:text-sm">
-            <a href="{{ route('practice-admin.dashboard', absolute: false) }}"
-               @if(request()->routeIs('practice-admin.dashboard')) aria-current="page" @endif
-               class="border-b-2 border-transparent py-3 text-slate-600 hover:text-violet-800 aria-[current=page]:border-violet-600 aria-[current=page]:text-violet-800">Biology overview</a>
             <a href="{{ route('practice-admin.catalog.classes', absolute: false) }}"
-               @if(request()->routeIs('practice-admin.catalog.*')) aria-current="page" @endif
+               @if(request()->routeIs('practice-admin.dashboard', 'practice-admin.catalog.*')) aria-current="page" @endif
                class="border-b-2 border-transparent py-3 text-slate-600 hover:text-violet-800 aria-[current=page]:border-violet-600 aria-[current=page]:text-violet-800">Manage catalog</a>
             <a href="{{ route('practice-admin.assignments.index', absolute: false) }}"
                @if(request()->routeIs('practice-admin.assignments.*')) aria-current="page" @endif

@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Str;
 use Pdo\Mysql;
+use Pdo\Pgsql;
 
 return [
 
@@ -106,6 +107,10 @@ return [
             'prefix' => '',
             'search_path' => 'practice',
             'sslmode' => 'require',
+            // Send bound parameters with the query in one PostgreSQL request.
+            'options' => defined('Pdo\Pgsql::ATTR_DISABLE_PREPARES')
+                ? [Pgsql::ATTR_DISABLE_PREPARES => true]
+                : (defined('PDO::PGSQL_ATTR_DISABLE_PREPARES') ? [PDO::PGSQL_ATTR_DISABLE_PREPARES => true] : []),
         ],
 
         'sqlsrv' => [

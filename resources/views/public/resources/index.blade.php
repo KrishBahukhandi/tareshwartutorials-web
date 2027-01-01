@@ -16,7 +16,7 @@
     @if($practiceSubject !== false || ($classLevel === '10' && $subject === 'Economics'))
         <div class="mb-6 flex flex-wrap gap-x-5 gap-y-2">
             @if($practiceSubject !== false)
-                <a class="text-link" href="{{ route('practice.index', ['class' => 12, 'subject' => $practiceSubject]) }}">Free Class 12 {{ $subject }} tests <x-icon name="arrow"/></a>
+                <a class="text-link" href="{{ route('practice.index', ['class' => $classLevel, 'subject' => $practiceSubject]) }}">Class {{ $classLevel }} {{ $subject }} practice <x-icon name="arrow"/></a>
             @endif
             @if($classLevel === '12' && $subject === 'History')
                 <a class="text-link" href="{{ route('practice.history.part-three') }}">Free Class 12 History Part III practice pack <x-icon name="arrow"/></a>

@@ -1,10 +1,9 @@
 <?php
 
 use App\Support\PracticeAssignmentAdmin;
-use App\Support\PracticeCatalog;
 use App\Support\PracticeProgress;
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Support\Facades\DB;
+use Tests\Support\PracticeBiologySeeder;
 
 beforeEach(function () {
     setUpPracticeAdminDatabase();
@@ -15,13 +14,12 @@ beforeEach(function () {
     $this->origin = 'https://app.tareshwartutorials.com';
     $this->history = $this->origin.'/practice/progress';
     $this->dashboard = 'https://'.config('practice.admin_host').'/results';
-    $this->start = $this->origin.'/practice/tests/biology/ecosystem-hard';
-    $this->test = PracticeCatalog::assignments('biology')['ecosystem-hard'];
 });
 
-test('a bundled Biology score survives the session and stays private to the same browser', function () {
+test('a published Biology score survives the session and stays private to the same browser', function () {
+    [$this->start, $this->test] = publishPracticeFixture('biology', 'ecosystem-hard');
     $this->get($this->history)->assertOk()->assertSee('Your first score')->assertHeaderContains('Cache-Control', 'no-store');
-    $this->post($this->start, ['delivery' => 'screen'])->assertRedirect();
+    $this->post($this->start, ['delivery' => 'screen', 'version' => 2])->assertRedirect();
     $attempt = $this->origin.'/practice/attempts/'.session('practice.attempt.id');
     $this->post($attempt, ['answers' => [0]])->assertSessionHasErrors('answers');
     expect($this->db->table('practice_results')->count())->toBe(0);
@@ -43,7 +41,7 @@ test('a bundled Biology score survives the session and stays private to the same
     $this->withUnencryptedCookie(PracticeProgress::COOKIE, $cookie->getValue())->get($this->history)
         ->assertOk()->assertSee($this->test['title'])->assertSee('100%')->assertHeaderContains('Cache-Control', 'no-store');
 
-    $this->post($this->start, ['delivery' => 'screen'])->assertRedirect();
+    $this->post($this->start, ['delivery' => 'screen', 'version' => 2])->assertRedirect();
     $second = $this->origin.'/practice/attempts/'.session('practice.attempt.id');
     $incorrect = array_map(fn (int $answer): int => ($answer + 1) % 4, $answers);
     $this->post($second, ['answers' => $incorrect])->assertRedirect();
@@ -90,8 +88,9 @@ test('published Biology scores are attributed to the version taken and preview c
 });
 
 test('a results database outage still lets a student finish and review a Biology test', function () {
+    [$this->start, $this->test] = publishPracticeFixture('biology', 'ecosystem-hard');
+    $this->post($this->start, ['delivery' => 'screen', 'version' => 2])->assertRedirect();
     config(['database.connections.supabase_progress.url' => null]);
-    $this->post($this->start, ['delivery' => 'screen'])->assertRedirect();
     $attempt = $this->origin.'/practice/attempts/'.session('practice.attempt.id');
     $this->post($attempt, ['answers' => array_column($this->test['questions'], 'answer')])
         ->assertRedirect($attempt)->assertCookieMissing(PracticeProgress::COOKIE);

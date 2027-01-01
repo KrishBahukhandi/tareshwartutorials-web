@@ -41,12 +41,10 @@ jobs:
         run: |
           python3 - <<'PY'
           from pathlib import Path
-          from http.cookiejar import CookieJar
           import json
           import re
           from urllib.error import HTTPError
-          from urllib.parse import urlencode
-          from urllib.request import HTTPCookieProcessor, Request, build_opener, urlopen
+          from urllib.request import Request, urlopen
           from xml.etree import ElementTree
 
           origin = "http://127.0.0.1:8080"
@@ -97,52 +95,15 @@ jobs:
                   assert response.read() == Path(f"resources/revision/{filename}").read_bytes()
           practice = f"{origin}/practice"
           assert practice in urls
-          full_tests = [
-              ("history", 24), ("physics", 28), ("chemistry", 20),
-              ("mathematics", 26), ("biology", 39), ("business-studies", 24), ("economics", 28),
-              ("political-science", 30), ("geography", 34),
-              ("english", 50), ("hindi", 60),
-          ]
-          for subject, count in full_tests:
-              with urlopen(f"{practice}?class=12&subject={subject}&mode=full", timeout=10) as response:
-                  assert f"{count} questions".encode() in response.read(), subject
-          with urlopen(f"{practice}?class=12&subject=biology&mode=full", timeout=10) as response:
-              biology_full = response.read()
-          for level in ("easy", "medium", "hard"):
-              url = f"{practice}/tests/biology/full-syllabus-{level}"
-              assert url.encode() in biology_full, level
-              with urlopen(url, timeout=10) as response:
-                  content = response.read()
-                  assert f"{level.title()} · Full syllabus".encode() in content and b"Covers all 13 theory chapters" in content
-                  assert b"Result email" not in content
           with urlopen(practice, timeout=10) as response:
-              biology = response.read()
-          assert b"Class 12 Biology practice" in biology
-          biology_assignments = re.findall(rb'href="[^"]+/practice/tests/biology/[^"]+-(?:easy|medium|hard)"', biology)
-          assert len(set(biology_assignments)) == 39
-          with urlopen(f"{practice}/tests/biology/ecosystem-hard", timeout=10) as response:
-              assert b"Hard assignment" in response.read()
-          with urlopen(f"{practice}?class=12&subject=accountancy&mode=full", timeout=10) as response:
-              full_accountancy = response.read()
-              for content in (b"Financial Statement Analysis", b"Computerised Accounting", b"24 questions", b"22 questions"):
-                  assert content in full_accountancy, content
-          browser = build_opener(HTTPCookieProcessor(CookieJar()))
-          test_url = practice + "/tests/physics/electric-charges-and-fields"
-
-          def csrf(html):
-              return re.search(rb'name="_token" value="([^"]+)"', html)[1].decode()
-
-          with browser.open(test_url, timeout=10) as response:
-              form = response.read()
-              assert b"Start test" in form
-          with browser.open(test_url, urlencode({"delivery": "screen", "_token": csrf(form)}).encode(), timeout=10) as response:
-              attempt = response.geturl()
-              quiz = response.read()
-          questions = json.loads(Path("resources/practice/class-12-physics.json").read_text())[0]["questions"]
-          answers = {f"answers[{index}]": question["answer"] for index, question in enumerate(questions)}
-          with browser.open(attempt, urlencode({**answers, "_token": csrf(quiz)}).encode(), timeout=10) as response:
-              result = response.read()
-              assert b"4 of 4" in result and b"Answer review" in result
+              chooser = response.read()
+              assert b"Student Practice" in chooser and b"No practice classes are available yet." in chooser
+              assert b"Choose class" in chooser and b"Choose subject" in chooser and b"Full syllabus" in chooser
+              assert b"/practice/tests/" not in chooser and b"Class 12 Biology practice" not in chooser
+          with urlopen(practice + "/tests/biology/ecosystem-hard", timeout=10) as response:
+              assert response.geturl() == practice
+          with urlopen(practice + "/progress", timeout=10) as response:
+              assert b"My practice progress" in response.read()
           try:
               urlopen(origin + "/admin", timeout=10)
           except HTTPError as error:

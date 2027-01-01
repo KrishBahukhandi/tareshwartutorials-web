@@ -36,7 +36,7 @@
                     <select name="class_id" class="{{ $field }}" required>
                         <option value="">Choose class</option>
                         @foreach($classes as $class)
-                            <option value="{{ $class->id }}" @selected(old('class_id', $defaultClass) == $class->id)>{{ $class->name }}</option>
+                            <option value="{{ $class->id }}" @selected(old('class_id') == $class->id)>{{ $class->name }}</option>
                         @endforeach
                     </select>
                 </label>
@@ -44,7 +44,7 @@
                     <select name="subject_id" class="{{ $field }}" required>
                         <option value="">Choose subject</option>
                         @foreach($subjects as $subject)
-                            <option value="{{ $subject->id }}" data-parent="{{ $subject->class_id }}" @selected(old('subject_id', $defaultSubject) == $subject->id)>{{ $subject->name }}</option>
+                            <option value="{{ $subject->id }}" data-parent="{{ $subject->class_id }}" @selected(old('subject_id') == $subject->id)>{{ $subject->name }}</option>
                         @endforeach
                     </select>
                 </label>

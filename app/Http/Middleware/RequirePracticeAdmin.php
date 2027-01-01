@@ -19,13 +19,17 @@ class RequirePracticeAdmin
     {
         abort_unless($request->isSecure() && $request->headers->get('host') === config('practice.admin_host'), 404);
 
+        $started = hrtime(true);
         try {
+            $database = DB::connection('supabase_progress');
+            $queryBaseline = $database->totalQueryDuration();
             $admin = $this->authenticate($request);
         } catch (Throwable) {
             $admin = null;
         }
         abort_unless($admin, 404);
 
+        $authenticatedAt = hrtime(true);
         $request->attributes->set('practice_admin', $admin);
         URL::useAssetOrigin('https://'.config('practice.admin_host'));
         try {
@@ -33,6 +37,9 @@ class RequirePracticeAdmin
         } finally {
             URL::useAssetOrigin(config('app.asset_url'));
         }
+        $response->headers->set('Server-Timing', sprintf('auth;dur=%.1F, db;dur=%.1F, page;dur=%.1F',
+            ($authenticatedAt - $started) / 1e6, $database->totalQueryDuration() - $queryBaseline,
+            (hrtime(true) - $authenticatedAt) / 1e6));
         $response->headers->set('Cache-Control', 'private, no-store');
         $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
         $response->headers->set('Referrer-Policy', 'no-referrer');

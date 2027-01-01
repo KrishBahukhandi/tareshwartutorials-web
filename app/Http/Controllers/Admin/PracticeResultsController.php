@@ -13,10 +13,10 @@ class PracticeResultsController extends Controller
 {
     public function index(Request $request, PracticeProgress $progress): Response
     {
-        $classLevel = $request->query('class', '12');
-        $subject = $request->query('subject', 'biology');
-        abort_unless(is_string($classLevel) && preg_match('/\A[a-z0-9-]{1,255}\z/', $classLevel)
-            && is_string($subject) && preg_match('/\A[a-z0-9-]{1,255}\z/', $subject), 404);
+        $classLevel = $request->query('class', '');
+        $subject = $request->query('subject', '');
+        abort_unless(is_string($classLevel) && preg_match('/\A[a-z0-9-]{0,261}\z/', $classLevel)
+            && is_string($subject) && preg_match('/\A[a-z0-9-]{0,255}\z/', $subject), 404);
 
         try {
             $report = $progress->report($classLevel, $subject);

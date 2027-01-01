@@ -25,7 +25,7 @@ use Symfony\Component\HttpFoundation\BinaryFileResponse;
 Route::domain(config('practice.admin_host'))->name('practice-admin.')
     ->middleware(['throttle:60,1', RequirePracticeAdmin::class])
     ->group(function () {
-        Route::get('/', [PracticeDashboardController::class, 'index'])->name('dashboard');
+        Route::get('/', [PracticeCatalogController::class, 'index'])->defaults('catalogLevel', 'classes')->name('dashboard');
         Route::get('/results', [PracticeResultsController::class, 'index'])->name('results');
         Route::post('/sign-out', [PracticeDashboardController::class, 'logout'])->name('logout');
 
@@ -105,8 +105,7 @@ Route::prefix('practice')->name('practice.')->controller(PracticeController::cla
     Route::get('progress', 'progress')->name('progress')->middleware('throttle:60,1');
     Route::get('assignments/{assignment}', 'published')->whereNumber('assignment')->name('assignments.show')->block();
     Route::post('assignments/{assignment}', 'startPublished')->whereNumber('assignment')->name('assignments.start')->middleware('throttle:15,1')->block();
-    Route::get('tests/{subject}/{assignment}', 'test')->name('tests.show')->block();
-    Route::post('tests/{subject}/{assignment}', 'start')->name('tests.start')->middleware('throttle:15,1')->block();
+    Route::get('tests/{subject}/{assignment}', 'retiredTest')->name('tests.retired');
     Route::get('attempts/{attempt}', 'show')->whereUuid('attempt')->name('attempt.show')->block();
     Route::post('attempts/{attempt}', 'submit')->whereUuid('attempt')->name('attempt.submit')->middleware('throttle:15,1')->block(120, 10);
 });

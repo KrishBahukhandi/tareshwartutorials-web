@@ -79,3 +79,26 @@ document.querySelectorAll('form[data-delete-note]').forEach((form) => {
 if (document.querySelector('[data-practice-attempt], [data-practice-completed]')) {
     import('./practice.js');
 }
+
+const practiceFilters = document.querySelector('[data-practice-filters]');
+if (practiceFilters) {
+    const classField = practiceFilters.elements.namedItem('class');
+    const subjectField = practiceFilters.elements.namedItem('subject');
+    const placeholder = subjectField.options[0];
+    const groups = Array.from(subjectField.querySelectorAll('optgroup'));
+    const submit = practiceFilters.querySelector('button[type="submit"]');
+
+    function updatePracticeSubjects(selected = '') {
+        const group = groups.find(option => option.dataset.class === classField.value);
+        const options = group ? Array.from(group.querySelectorAll('option'), option => option.cloneNode(true)) : [];
+        subjectField.replaceChildren(placeholder, ...options);
+        subjectField.value = options.some(option => option.value === selected) ? selected : '';
+        subjectField.disabled = options.length === 0;
+        submit.disabled = !subjectField.value;
+        placeholder.textContent = classField.value && !options.length ? 'No subjects available' : 'Choose subject';
+    }
+
+    classField.addEventListener('change', () => updatePracticeSubjects());
+    subjectField.addEventListener('change', () => { submit.disabled = !subjectField.value; });
+    updatePracticeSubjects(subjectField.value);
+}

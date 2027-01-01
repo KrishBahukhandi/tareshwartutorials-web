@@ -5,7 +5,6 @@ namespace App\Http\Controllers\Public;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\StartPracticeRequest;
 use App\Mail\PracticeResult;
-use App\Support\PracticeCatalog;
 use App\Support\PracticeProgress;
 use App\Support\PracticePublications;
 use App\Support\PracticeScore;
@@ -25,33 +24,39 @@ class PracticeController extends Controller
 {
     public function index(Request $request, PracticePublications $publications): Response
     {
-        $classLevel = $request->query('class', '12');
+        $classLevel = $request->query('class', '');
+        $subject = $request->query('subject', '');
         $mode = $request->query('mode', 'chapter');
-        abort_unless(is_string($classLevel) && in_array($mode, ['chapter', 'full'], true), 404);
+        abort_unless(is_string($classLevel) && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
 
-        $catalog = $publications->catalog();
-        $classes = ['12' => 'Class 12'];
-        foreach ($catalog as $entry) {
-            $classes[PracticePublications::classLevel($entry->class_slug)] = $entry->school_class;
+        $classes = collect();
+        $subjects = collect();
+        $assignments = null;
+        $unavailable = false;
+        if (filled(config('database.connections.supabase_progress.url'))) {
+            try {
+                $options = $publications->options();
+                $classes = $options->unique('class_level');
+                $subjects = $options->whereNotNull('subject_slug')->groupBy('class_level');
+                $class = $classes->firstWhere('class_level', '===', $classLevel);
+                if ($class && $subjects->get($classLevel, collect())->contains('subject_slug', '===', $subject)) {
+                    $assignments = $publications->forSelection($class->class_slug, $subject, $mode)
+                        ->simplePaginate(24)->appends(['class' => $classLevel, 'subject' => $subject, 'mode' => $mode]);
+                }
+            } catch (Throwable $exception) {
+                Log::warning('Student practice catalogue unavailable.', ['type' => $exception::class]);
+                $unavailable = true;
+            }
         }
-        abort_unless(isset($classes[$classLevel]), 404);
-        $forClass = $catalog->filter(fn (object $row): bool => PracticePublications::classLevel($row->class_slug) === $classLevel);
-        $bundled = $classLevel === '12' ? PracticeCatalog::SUBJECTS : [];
-        $subjects = $bundled + $forClass->pluck('subject', 'subject_slug')->all();
-        $subject = $request->query('subject', $classLevel === '12' ? 'biology' : (string) array_key_first($subjects));
-        abort_unless(is_string($subject) && isset($subjects[$subject]), 404);
-
-        $showDifficultyLevels = $subject === 'biology' && $mode === 'full';
-        $assignments = ! isset($bundled[$subject]) ? [] : array_filter(
-            PracticeCatalog::assignments($subject),
-            fn (array $test): bool => $test['mode'] === $mode && isset($test['difficulty']) === $showDifficultyLevels,
-        );
-        $published = $forClass->whereStrict('subject_slug', $subject)
-            ->filter(fn (object $row): bool => ($row->chapter === null) === ($mode === 'full'));
 
         return response()->view('public.practice.index', compact(
-            'classes', 'classLevel', 'subjects', 'subject', 'mode', 'assignments', 'published',
+            'classes', 'classLevel', 'subjects', 'subject', 'mode', 'assignments', 'unavailable',
         ))->header('Cache-Control', 'private, no-store');
+    }
+
+    public function retiredTest(): RedirectResponse
+    {
+        return to_route('practice.index');
     }
 
     public function published(PracticePublications $publications, int $assignment): Response
@@ -70,29 +75,6 @@ class PracticeController extends Controller
         }
 
         return $this->begin($request, $state);
-    }
-
-    public function test(string $subject, string $assignment): Response
-    {
-        $test = PracticeCatalog::assignments($subject)[$assignment] ?? abort(404);
-
-        return response()->view('public.practice.start', [
-            'subject' => $subject,
-            'subjectName' => PracticeCatalog::SUBJECTS[$subject],
-            'assignment' => $assignment,
-            'test' => $test,
-            'emailAvailable' => $this->emailAvailable(),
-        ])->header('Cache-Control', 'private, no-store');
-    }
-
-    public function start(StartPracticeRequest $request, string $subject, string $assignment): RedirectResponse
-    {
-        $test = PracticeCatalog::assignments($subject)[$assignment] ?? abort(404);
-
-        return $this->begin($request, [
-            'subject' => $subject, 'subjectName' => PracticeCatalog::SUBJECTS[$subject],
-            'assignment' => $assignment, 'test' => $test,
-        ]);
     }
 
     /** @param array<string, mixed> $state */
@@ -164,7 +146,7 @@ class PracticeController extends Controller
         $request->session()->save();
 
         if ($contact !== null) {
-            $status = $this->sendResult($contact, $state['subjectName'], $state['test']['title'], $result['score'], $total);
+            $status = $this->sendResult($contact, ($state['className'] ?? 'Class 12').' '.$state['subjectName'], $state['test']['title'], $result['score'], $total);
             $request->session()->put('practice.attempt.emailStatus', $status);
         }
 

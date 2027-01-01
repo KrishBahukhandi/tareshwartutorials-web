@@ -80,17 +80,19 @@ class PracticeProgress
     /** @return array<string, mixed> */
     public function report(string $classLevel, string $subject): array
     {
-        $query = $this->results()->where(['class_level' => $classLevel, 'subject_slug' => $subject]);
+        $query = $this->results()
+            ->when($classLevel !== '', fn (Builder $query) => $query->where('class_level', $classLevel))
+            ->when($subject !== '', fn (Builder $query) => $query->where('subject_slug', $subject));
         $topics = $this->results()->distinct()->orderBy('class_name')->orderBy('subject_name')
             ->get(['class_level', 'class_name', 'subject_slug', 'subject_name']);
 
         return [
             'topics' => $topics,
             'summary' => $this->summary(clone $query),
-            'tests' => (clone $query)->select(['test_key', 'title', 'difficulty', 'mode'])
+            'tests' => (clone $query)->select(['class_level', 'class_name', 'subject_slug', 'subject_name', 'test_key', 'title', 'difficulty', 'mode'])
                 ->selectRaw('count(*) as completions, avg(score * 100.0 / total) as average')
-                ->groupBy('test_key', 'title', 'difficulty', 'mode')
-                ->orderByDesc('completions')->orderBy('title')->orderBy('test_key')
+                ->groupBy('class_level', 'class_name', 'subject_slug', 'subject_name', 'test_key', 'title', 'difficulty', 'mode')
+                ->orderByDesc('completions')->orderBy('title')->orderBy('test_key')->orderBy('class_level')->orderBy('subject_slug')->orderBy('class_name')->orderBy('subject_name')
                 ->simplePaginate(10, pageName: 'tests')->withQueryString(),
             'attempts' => $this->recent($query)->simplePaginate(20)->withQueryString(),
         ];

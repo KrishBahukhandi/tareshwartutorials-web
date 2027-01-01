@@ -1,8 +1,8 @@
 <?php
 
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
+use Tests\Support\PracticeBiologySeeder;
 
 beforeEach(function () {
     setUpPracticeAdminDatabase();
@@ -44,10 +44,10 @@ test('a Class 12 Biology assignment keeps one student link through unpublish, ed
     ($this->publish)();
     $this->get($this->admin, $this->headers)->assertOk()->assertSee('Confirm unpublish')
         ->assertSee($this->link)->assertSee('Copy link')->assertDontSee('href="/assignments/1"', false);
-    $this->get('https://'.config('practice.admin_host'), $this->headers)->assertOk()->assertSee('View published assignments');
+    $this->get('https://'.config('practice.admin_host'), $this->headers)->assertOk()->assertSee('Manage catalog')->assertDontSee('Biology overview');
     $this->post($this->draft.'/questions', $this->item, $this->headers)->assertNotFound();
     $this->get($this->catalog)->assertOk()->assertSee($this->link)->assertSee($this->assignment['title'])
-        ->assertSee('1 question')->assertSee('Six questions in each free assignment')->assertDontSee($this->item['prompt'])
+        ->assertSee('1 question')->assertDontSee('Six questions in each free assignment')->assertDontSee($this->item['prompt'])
         ->assertDontSee($this->item['reasoning'])->assertDontSee(config('practice.admin_host'))->assertHeaderContains('Cache-Control', 'no-store');
     $this->get($this->catalog.'&mode=full')->assertDontSee($this->link);
     $this->get($this->student.'/practice?subject=physics')->assertDontSee($this->link);
@@ -125,15 +125,15 @@ test('published assignments for a separate class and subject stay in their own p
     $this->get($this->link)->assertOk()->assertSee('Class 11 Botany');
 });
 
-test('bundled Biology stays available without access to published assignments', function () {
+test('the Practice page shows an empty catalogue without a database', function () {
     config(['database.connections.supabase_progress.url' => null]);
-    $this->get($this->catalog)->assertOk()->assertSee('Six questions in each free assignment');
+    $this->get($this->catalog)->assertOk()->assertSee('No practice classes are available yet.');
     $this->get($this->link)->assertNotFound();
 });
 
-test('an unexpected database schema hides publications without breaking the bundled student tests', function () {
+test('an unexpected database schema hides the student catalogue', function () {
     config(['database.connections.supabase_progress.search_path' => 'public']);
     DB::purge('supabase_progress');
-    $this->get($this->catalog)->assertOk()->assertSee('Class 12 Biology practice')->assertDontSee($this->link);
+    $this->get($this->catalog)->assertOk()->assertSee('Practice tests are temporarily unavailable')->assertDontSee($this->link);
     $this->get($this->link)->assertStatus(503);
 });

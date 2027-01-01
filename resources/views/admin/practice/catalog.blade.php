@@ -65,9 +65,6 @@
                             <span class="shrink-0 text-sm tabular-nums text-slate-500">{{ sprintf('%02d', $row->number) }}</span>
                         @endif
                         <h2 class="text-base! font-semibold">{{ $row->{$field} }}</h2>
-                        @if($row->bundled)
-                            <span class="rounded-full bg-violet-50 px-2 py-1 text-xs font-medium text-violet-800">Bundled</span>
-                        @endif
                     </div>
                     <div class="flex flex-wrap items-center gap-4 text-sm font-semibold">
                         @if($level === 'classes')
@@ -76,9 +73,7 @@
                             <a class="text-violet-800 hover:underline" href="{{ route('practice-admin.catalog.chapters', [...$parameters, 'subjectId' => $row->id], false) }}">Chapters <span aria-hidden="true">→</span></a>
                         @endif
                         <a class="text-slate-700 hover:underline" aria-label="Edit {{ $row->{$field} }}" href="{{ route($routeName, [...$parameters, 'edit' => $row->id], false) }}#entry-form">Edit</a>
-                        @unless($row->bundled)
-                            <a class="text-rose-800 hover:underline" aria-label="Remove {{ $row->{$field} }}" href="{{ route($routeName, [...$parameters, 'remove' => $row->id], false) }}#remove-title">Remove</a>
-                        @endunless
+                        <a class="text-rose-800 hover:underline" aria-label="Remove {{ $row->{$field} }}" href="{{ route($routeName, [...$parameters, 'remove' => $row->id], false) }}#remove-title">Remove</a>
                     </div>
                 </article>
             @empty
@@ -109,8 +104,8 @@
                 @if($level === 'chapters')
                     <label class="grid gap-1.5 text-sm font-semibold" for="number">
                         Chapter number
-                        <input id="number" type="number" name="number" required min="1" max="999" @readonly($fixedNumber)
-                               value="{{ $fixedNumber ? $edit->number : old('number', $edit?->number) }}"
+                        <input id="number" type="number" name="number" required min="1" max="999"
+                               value="{{ old('number', $edit?->number) }}"
                                class="rounded-lg border border-slate-300 px-3 py-2.5 read-only:bg-slate-100">
                     </label>
                 @endif

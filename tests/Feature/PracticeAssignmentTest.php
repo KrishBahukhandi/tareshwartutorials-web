@@ -1,9 +1,9 @@
 <?php
 
-use App\Support\PracticeCatalog;
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
+use Tests\Support\ArchivedPracticeBank;
+use Tests\Support\PracticeBiologySeeder;
 
 beforeEach(function () {
     setUpPracticeAdminDatabase();
@@ -64,7 +64,7 @@ Line two <script>alert(1)</script>"';
 test('the full syllabus template imports a complete Class 12 Biology paper across all chapters', function () {
     $header = $this->get($this->url.'/template/full.csv', $this->headers)->assertDownload('questions-full.csv')
         ->assertContent('chapter_number,'.$this->columns)->getContent();
-    $paper = PracticeCatalog::assignments('biology')['full-syllabus-medium']['questions'];
+    $paper = ArchivedPracticeBank::assignments('biology')['full-syllabus-medium']['questions'];
     $chapters = $this->db->table('chapters')->pluck('number', 'slug');
     $stream = tmpfile();
     fwrite($stream, $header);
@@ -128,7 +128,7 @@ test('catalog selection and CSV scope are enforced and unknown chapters roll bac
 });
 
 test('the chapter one Biology sample imports the six easy questions and answer keys', function () {
-    $paper = PracticeCatalog::assignments('biology')[PracticeCatalog::biologyChapterSlugs()[0].'-easy']['questions'];
+    $paper = ArchivedPracticeBank::assignments('biology')[ArchivedPracticeBank::biologyChapterSlugs()[0].'-easy']['questions'];
     $stream = tmpfile();
     fwrite($stream, $this->columns);
     foreach ($paper as $question) {

@@ -1,11 +1,13 @@
 <?php
 
 use App\Mail\PracticeResult;
-use App\Support\PracticeCatalog;
 use Database\Seeders\ChapterNotesSeeder;
 use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
+use Tests\Support\ArchivedPracticeBank;
+
+beforeEach(fn () => setUpPracticeAdminDatabase());
 
 function enablePracticeMail(): void
 {
@@ -17,25 +19,18 @@ function enablePracticeMail(): void
 }
 
 test('class twelve practice lists chapter tests and full syllabus assignments', function (string $subject, int $chapters) {
-    $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
+    $assignments = array_filter(ArchivedPracticeBank::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
     expect($assignments)->toHaveCount($chapters + 1)
-        ->and($assignments[PracticeCatalog::FULL_SYLLABUS]['questions'])->toHaveCount($chapters * 2);
+        ->and($assignments[ArchivedPracticeBank::FULL_SYLLABUS]['questions'])->toHaveCount($chapters * 2);
+
+    [$chapter] = publishPracticeFixture($subject, array_key_first($assignments));
+    [$full] = publishPracticeFixture($subject, ArchivedPracticeBank::FULL_SYLLABUS);
 
     $base = route('practice.index', ['class' => 12, 'subject' => $subject]);
     $this->get($base)->assertOk()->assertCookieMissing(config('session.cookie'))
-        ->assertSee('Chapter-wise')->assertSee($subject === 'biology' ? 'Six questions in each free assignment' : '4 questions')
-        ->assertDontSee('Full-syllabus practice test');
-    $fullList = $this->get($base.'&mode=full')->assertOk();
-    if ($subject === 'biology') {
-        $fullList->assertSee('Choose your difficulty')->assertSee('39 questions')
-            ->assertSee('13 chapters')->assertDontSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]).'"', false);
-        foreach (array_keys(PracticeCatalog::DIFFICULTIES) as $difficulty) {
-            $fullList->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS.'-'.$difficulty]));
-        }
-    } else {
-        $fullList->assertSee('Full-syllabus practice test')->assertSee(($chapters * 2).' questions')
-            ->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS]));
-    }
+        ->assertSee('Chapter-wise')->assertSee($chapter)->assertDontSee($full);
+    $this->get($base.'&mode=full')->assertOk()->assertSee(($chapters * 2).' questions')
+        ->assertSee($full)->assertDontSee($chapter);
 })->with([
     ['history', 12], ['physics', 14], ['chemistry', 10], ['mathematics', 13], ['biology', 13],
     ['business-studies', 12], ['economics', 14], ['political-science', 15], ['geography', 17],
@@ -45,24 +40,23 @@ test('class twelve practice lists chapter tests and full syllabus assignments', 
 test('a free full-syllabus test grades a selection from every chapter', function (string $subject, int $chapters) {
     Mail::fake();
     $this->seed(ChapterNotesSeeder::class);
-    $subjectName = PracticeCatalog::SUBJECTS[$subject];
+    $subjectName = ArchivedPracticeBank::SUBJECTS[$subject];
     $list = route('practice.index', ['class' => 12, 'subject' => $subject]);
     $this->get(route('notes.index', ['class' => 12, 'subject' => $subjectName]))->assertOk()->assertSee($list);
 
-    $assignments = array_filter(PracticeCatalog::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
-    $full = $assignments[PracticeCatalog::FULL_SYLLABUS];
-    unset($assignments[PracticeCatalog::FULL_SYLLABUS]);
+    $assignments = array_filter(ArchivedPracticeBank::assignments($subject), fn (array $test): bool => ! isset($test['difficulty']));
+    $full = $assignments[ArchivedPracticeBank::FULL_SYLLABUS];
+    unset($assignments[ArchivedPracticeBank::FULL_SYLLABUS]);
     $expected = [];
     foreach ($assignments as $slug => $chapter) {
         expect($chapter['questions'])->toHaveCount(4);
         array_push($expected, ...array_slice($chapter['questions'], 0, 2));
-        $this->get(route('practice.tests.show', [$subject, $slug]))->assertOk()
-            ->assertSee($chapter['title'])->assertDontSee('Result email');
     }
     expect($full['questions'])->toBe($expected);
     $questionCount = $chapters * 2;
 
-    $start = $this->post(route('practice.tests.start', [$subject, PracticeCatalog::FULL_SYLLABUS]), ['delivery' => 'screen'])
+    [$url] = publishPracticeFixture($subject, ArchivedPracticeBank::FULL_SYLLABUS);
+    $start = $this->post($url, ['delivery' => 'screen', 'version' => 2])
         ->assertRedirect();
     $attempt = session('practice.attempt.id');
     $last = end($expected);
@@ -78,26 +72,18 @@ test('a free full-syllabus test grades a selection from every chapter', function
     ['political-science', 15], ['geography', 17], ['english', 25], ['hindi', 30],
 ]);
 
-test('Biology chapter practice offers three six-question assignments per prescribed chapter', function () {
-    $assignments = PracticeCatalog::assignments('biology');
+test('the archived Biology bank keeps three six-question sets per prescribed chapter', function () {
+    $assignments = ArchivedPracticeBank::assignments('biology');
     $chapterAssignments = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter');
     $chapterTests = array_filter($chapterAssignments, fn (array $test): bool => ! isset($test['difficulty']));
-    $levels = array_keys(PracticeCatalog::DIFFICULTIES);
-    $chooser = $this->get(route('practice.index'))->assertOk()
-        ->assertSee('Class 12 Biology practice')->assertSee('Biology chapter assignments')
-        ->assertSee('Genetics and Evolution')->assertSee('Ecology and Environment')
-        ->assertDontSee('Environmental Issues');
+    $levels = array_keys(ArchivedPracticeBank::DIFFICULTIES);
+    $this->get(route('practice.index'))->assertOk()->assertDontSee('Biology chapter assignments');
 
     expect($chapterTests)->toHaveCount(13)->and($chapterAssignments)->toHaveCount(52);
     $prompts = [];
     foreach ($chapterTests as $chapterSlug => $chapter) {
         foreach ($levels as $level) {
             $assignment = $chapterSlug.'-'.$level;
-            $startUrl = route('practice.tests.show', ['biology', $assignment]);
-            $chooser->assertSee($startUrl);
-            $this->get($startUrl)->assertOk()->assertSee($chapter['title'])
-                ->assertSee(ucfirst($level).' assignment')->assertDontSee('Result email');
-
             expect($assignments[$assignment]['questions'])->toHaveCount(6);
             foreach ($assignments[$assignment]['questions'] as $question) {
                 expect(array_unique($question['options']))->toHaveCount(4)
@@ -109,14 +95,15 @@ test('Biology chapter practice offers three six-question assignments per prescri
     }
     expect(array_unique($prompts))->toHaveCount(234);
 
-    $this->get(route('practice.tests.show', ['biology', 'ecosystem-expert']))->assertNotFound();
+    $this->get('/practice/tests/biology/ecosystem-hard')->assertRedirect(route('practice.index'));
+    $this->post('/practice/tests/biology/ecosystem-hard', ['delivery' => 'screen'])->assertMethodNotAllowed();
 });
 
-test('a Biology full-syllabus difficulty covers every chapter and reports chapter scores', function (string $level, ?string $nextLevel) {
+test('a Biology full-syllabus difficulty covers every chapter and reports chapter scores', function (string $level) {
     Mail::fake();
     $subject = 'biology';
-    $assignment = PracticeCatalog::FULL_SYLLABUS.'-'.$level;
-    $assignments = PracticeCatalog::assignments($subject);
+    $assignment = ArchivedPracticeBank::FULL_SYLLABUS.'-'.$level;
+    $assignments = ArchivedPracticeBank::assignments($subject);
     $chapters = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter' && ! isset($test['difficulty']));
     $questions = $assignments[$assignment]['questions'];
 
@@ -127,10 +114,10 @@ test('a Biology full-syllabus difficulty covers every chapter and reports chapte
             ->and(array_column($group, 'prompt'))->toBe(array_slice(array_column($assignments[$slug.'-'.$level]['questions'], 'prompt'), 0, 3));
     }
 
-    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
-        ->assertSee(ucfirst($level).' · Full syllabus')->assertSee('Covers all 13 theory chapters')
-        ->assertDontSee('Result email');
-    $start = $this->post(route('practice.tests.start', [$subject, $assignment]), ['delivery' => 'screen'])
+    [$url] = publishPracticeFixture($subject, $assignment);
+    $this->get($url)->assertOk()
+        ->assertSee(ucfirst($level).' · Full syllabus')->assertSee('39')->assertDontSee('Result email');
+    $start = $this->post($url, ['delivery' => 'screen', 'version' => 2])
         ->assertRedirect()->assertSessionHas('practice.attempt.test.questions', $questions);
     $attempt = session('practice.attempt.id');
     $resultUrl = route('practice.attempt.show', $attempt);
@@ -151,22 +138,17 @@ test('a Biology full-syllabus difficulty covers every chapter and reports chapte
             return true;
         });
     $result = $this->get($resultUrl)->assertOk()->assertSee('36 of 39')->assertSee('Score by chapter')
-        ->assertSee($questions[38]['explanation'])->assertSee(route('practice.index', ['subject' => $subject, 'mode' => 'full']))
-        ->assertSee(route('practice.tests.show', [$subject, 'biodiversity-and-its-conservation-'.$level]));
-    if ($nextLevel) {
-        $result->assertSee(route('practice.tests.show', [$subject, PracticeCatalog::FULL_SYLLABUS.'-'.$nextLevel]));
-    } else {
-        $result->assertDontSee('Try Hard next')->assertDontSee('Try Medium next');
-    }
+        ->assertSee($questions[38]['explanation'])->assertSee($url)->assertDontSee('/practice/tests/');
     Mail::assertNothingSent();
-})->with([['easy', 'medium'], ['medium', 'hard'], ['hard', null]]);
+})->with(['easy', 'medium', 'hard']);
 
-test('each Biology difficulty uses its own questions and offers the next level after grading', function (string $level, ?string $nextLevel) {
+test('each published Biology difficulty grades its own questions', function (string $level) {
     Mail::fake();
     $chapter = 'principles-of-inheritance-and-variation';
     $assignment = $chapter.'-'.$level;
-    $questions = PracticeCatalog::assignments('biology')[$assignment]['questions'];
-    $this->post(route('practice.tests.start', ['biology', $assignment]), ['delivery' => 'screen'])
+    $questions = ArchivedPracticeBank::assignments('biology')[$assignment]['questions'];
+    [$url] = publishPracticeFixture('biology', $assignment);
+    $this->post($url, ['delivery' => 'screen', 'version' => 2])
         ->assertRedirect()->assertSessionHas('practice.attempt.test.questions', $questions);
     $attempt = session('practice.attempt.id');
     $resultUrl = route('practice.attempt.show', $attempt);
@@ -180,23 +162,16 @@ test('each Biology difficulty uses its own questions and offers the next level a
     $answers[0] = ($answers[0] + 1) % 4;
     $this->post(route('practice.attempt.submit', $attempt), ['answers' => $answers])->assertRedirect($resultUrl);
     $result = $this->get($resultUrl)->assertOk()->assertSee('5 of 6')->assertSee($questions[0]['explanation'])
-        ->assertSee(route('notes.show', 184));
-    if ($nextLevel) {
-        $result->assertSee('Try '.ucfirst($nextLevel).' next')
-            ->assertSee(route('practice.tests.show', ['biology', $chapter.'-'.$nextLevel]));
-    } else {
-        $result->assertDontSee('Try Hard next')->assertDontSee('Try Medium next');
-    }
+        ->assertSee($url);
     Mail::assertNothingSent();
-})->with([['easy', 'medium'], ['medium', 'hard'], ['hard', null]]);
+})->with(['easy', 'medium', 'hard']);
 
-test('reading quizzes show the passage during the test and in the answer review', function (string $subject, string $assignment, string $language, string $summary, int $noteId) {
-    $questions = PracticeCatalog::assignments($subject)[$assignment]['questions'];
+test('reading quizzes show the passage during the test and in the answer review', function (string $subject, string $assignment, string $language, string $summary) {
+    $questions = ArchivedPracticeBank::assignments($subject)[$assignment]['questions'];
     $passageOpening = Str::before($questions[0]['passage'], "\n");
-    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
-        ->assertSee(route('notes.show', $noteId));
-
-    $this->post(route('practice.tests.start', [$subject, $assignment]), ['delivery' => 'screen'])->assertRedirect();
+    [$url] = publishPracticeFixture($subject, $assignment);
+    $this->get($url)->assertOk()->assertSee($assignment === 'unseen-poetry' ? $questions[0]['chapter']['title'] ?? 'Hindi' : 'English');
+    $this->post($url, ['delivery' => 'screen', 'version' => 2])->assertRedirect();
     $attempt = session('practice.attempt.id');
     $this->get(route('practice.attempt.show', $attempt))->assertOk()
         ->assertSee('lang="'.$language.'"', false)->assertSee($summary)->assertSee($passageOpening)
@@ -206,24 +181,24 @@ test('reading quizzes show the passage during the test and in the answer review'
     $this->get(route('practice.attempt.show', $attempt))->assertOk()
         ->assertSee('4 of 4')->assertSee($passageOpening)->assertSee($questions[0]['explanation']);
 })->with([
-    ['english', 'case-based-reading', 'en', 'Reading passage', 228],
-    ['hindi', 'unseen-poetry', 'hi', 'अपठित पाठ', 239],
+    ['english', 'case-based-reading', 'en', 'Reading passage'],
+    ['hindi', 'unseen-poetry', 'hi', 'अपठित पाठ'],
 ]);
 
 test('geography keeps identically named chapters from its two books separate', function () {
-    $assignments = PracticeCatalog::assignments('geography');
+    $assignments = ArchivedPracticeBank::assignments('geography');
     $world = $assignments['international-trade-world'];
     $india = $assignments['international-trade-india'];
     expect($world['questions'])->not->toBe($india['questions']);
 
-    $this->get(route('practice.tests.show', ['geography', 'international-trade-world']))->assertOk()
-        ->assertSee('International Trade (World)')->assertSee('Fundamentals of Human Geography');
-    $this->get(route('practice.tests.show', ['geography', 'international-trade-india']))->assertOk()
-        ->assertSee('International Trade (India)')->assertSee('India: People and Economy');
+    [$worldLink] = publishPracticeFixture('geography', 'international-trade-world');
+    [$indiaLink] = publishPracticeFixture('geography', 'international-trade-india');
+    $this->get($worldLink)->assertOk()->assertSee('International Trade (World)')->assertSee('Fundamentals of Human Geography');
+    $this->get($indiaLink)->assertOk()->assertSee('International Trade (India)')->assertSee('India: People and Economy');
 });
 
 test('accountancy keeps the Part B syllabus options separate for full tests', function () {
-    $assignments = PracticeCatalog::assignments('accountancy');
+    $assignments = ArchivedPracticeBank::assignments('accountancy');
     $chapters = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'chapter');
     $fullTests = array_filter($assignments, fn (array $test): bool => $test['mode'] === 'full');
     $options = [
@@ -231,11 +206,6 @@ test('accountancy keeps the Part B syllabus options separate for full tests', fu
         'full-syllabus-computerised-accounting' => ['Computerised Accounting', 22],
     ];
     expect($chapters)->toHaveCount(15)->and(array_keys($fullTests))->toBe(array_keys($options));
-    $list = route('practice.index', ['class' => 12, 'subject' => 'accountancy']);
-    $this->get($list)->assertOk()->assertSee('Part A')->assertDontSee('Full-syllabus practice test');
-    $this->get($list.'&mode=full')->assertOk()->assertSee('Accountancy full-syllabus tests')
-        ->assertSee('Financial Statement Analysis')->assertSee('Computerised Accounting');
-
     Mail::fake();
     foreach ($options as $slug => [$section, $questionCount]) {
         $questions = [];
@@ -246,10 +216,9 @@ test('accountancy keeps the Part B syllabus options separate for full tests', fu
         }
 
         expect($fullTests[$slug]['questions'])->toBe($questions)->toHaveCount($questionCount);
-        $this->get(route('practice.tests.show', ['accountancy', $slug]))->assertOk()
-            ->assertSee($section)->assertSee(route('practice.index', ['subject' => 'accountancy', 'mode' => 'full']))
-            ->assertDontSee('Result email');
-        $this->post(route('practice.tests.start', ['accountancy', $slug]), ['delivery' => 'screen'])->assertRedirect();
+        [$url] = publishPracticeFixture('accountancy', $slug);
+        $this->get($url)->assertOk()->assertSee($questionCount)->assertDontSee('Result email');
+        $this->post($url, ['delivery' => 'screen', 'version' => 2])->assertRedirect();
         $attempt = session('practice.attempt.id');
         $this->post(route('practice.attempt.submit', $attempt), ['answers' => array_column($questions, 'answer')])->assertRedirect();
         $this->get(route('practice.attempt.show', $attempt))->assertOk()->assertSee("{$questionCount} of {$questionCount}");
@@ -257,26 +226,27 @@ test('accountancy keeps the Part B syllabus options separate for full tests', fu
     Mail::assertNothingSent();
 });
 
-test('practice rejects unavailable classes subjects and assignments', function () {
-    $this->get('/practice?class=11')->assertNotFound();
+test('practice handles unavailable class selections and rejects malformed filters or assignment IDs', function () {
+    $this->get('/practice?class=11')->assertOk()->assertSee('No practice classes are available');
     $this->get('/practice?subject[]=physics')->assertNotFound();
     $this->get('/practice?mode=unsupported')->assertNotFound();
-    $this->get(route('practice.tests.show', ['physics', 'missing']))->assertNotFound();
+    $this->get('/practice/assignments/999')->assertNotFound();
 });
 
 test('practice can be completed without name or email and scores answers privately', function () {
     Mail::fake();
     $subject = 'physics';
-    $assignment = array_key_first(PracticeCatalog::assignments($subject));
-    $questions = PracticeCatalog::assignments($subject)[$assignment]['questions'];
+    $assignment = array_key_first(ArchivedPracticeBank::assignments($subject));
+    [$url] = publishPracticeFixture($subject, $assignment);
+    $questions = ArchivedPracticeBank::assignments($subject)[$assignment]['questions'];
     $answers = array_column($questions, 'answer');
     $answers[1] = ($answers[1] + 1) % 4;
 
-    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()
+    $this->get($url)->assertOk()
         ->assertSee('Test overview')->assertSee('Total marks')->assertSee('Start test')->assertDontSee('Result email');
 
-    $start = $this->post(route('practice.tests.start', [$subject, $assignment]), [
-        'delivery' => 'screen', 'name' => 'Ignored', 'email' => 'ignored@example.test',
+    $start = $this->post($url, [
+        'delivery' => 'screen', 'version' => 2, 'name' => 'Ignored', 'email' => 'ignored@example.test',
     ])->assertRedirect();
     $state = session('practice.attempt');
     expect($state['contact'])->toBeNull();
@@ -295,7 +265,7 @@ test('practice can be completed without name or email and scores answers private
     $this->get(route('practice.attempt.show', $state['id']))->assertOk()
         ->assertSee('3 of 4')->assertSee('Incorrect')->assertSee($questions[1]['explanation'])
         ->assertSee('Missed (1)')
-        ->assertSee(route('practice.tests.show', [$subject, $assignment]))
+        ->assertSee($url)
         ->assertHeader('Cache-Control', 'no-store, private');
     $this->get(route('practice.attempt.show', (string) Str::uuid()))->assertNotFound();
     Mail::assertNothingSent();
@@ -305,12 +275,12 @@ test('adult email opt-in sends a single result and discards the contact details'
     enablePracticeMail();
     Mail::fake();
     $subject = 'chemistry';
-    $assignment = PracticeCatalog::FULL_SYLLABUS;
-    $answers = array_column(PracticeCatalog::assignments($subject)[$assignment]['questions'], 'answer');
-    $url = route('practice.tests.start', [$subject, $assignment]);
-    $contact = ['delivery' => 'email', 'name' => 'Asha', 'email' => 'asha@example.test'];
+    $assignment = ArchivedPracticeBank::FULL_SYLLABUS;
+    [$url] = publishPracticeFixture($subject, $assignment);
+    $answers = array_column(ArchivedPracticeBank::assignments($subject)[$assignment]['questions'], 'answer');
+    $contact = ['delivery' => 'email', 'version' => 2, 'name' => 'Asha', 'email' => 'asha@example.test'];
 
-    $this->get(route('practice.tests.show', [$subject, $assignment]))->assertOk()->assertSee('Result email');
+    $this->get($url)->assertOk()->assertSee('Result email');
     $this->post($url, $contact)->assertSessionHasErrors('adult_recipient');
     $this->post($url, [...$contact, 'adult_recipient' => 'yes'])->assertRedirect();
     $attempt = session('practice.attempt.id');
@@ -331,17 +301,18 @@ test('configured recipient limits preserve the on-screen result', function () {
     enablePracticeMail();
     Mail::fake();
     $subject = 'history';
-    $assignment = array_key_first(PracticeCatalog::assignments($subject));
+    $assignment = array_key_first(ArchivedPracticeBank::assignments($subject));
+    [$url] = publishPracticeFixture($subject, $assignment);
     $email = 'parent@example.test';
     $key = 'practice-result:'.hash('sha256', $email);
     for ($sent = 0; $sent < 3; $sent++) {
         RateLimiter::hit($key, 3600);
     }
-    $this->post(route('practice.tests.start', [$subject, $assignment]), [
-        'delivery' => 'email', 'name' => 'Asha', 'email' => $email, 'adult_recipient' => 'yes',
+    $this->post($url, [
+        'delivery' => 'email', 'version' => 2, 'name' => 'Asha', 'email' => $email, 'adult_recipient' => 'yes',
     ]);
     $attempt = session('practice.attempt.id');
-    $answers = array_column(PracticeCatalog::assignments($subject)[$assignment]['questions'], 'answer');
+    $answers = array_column(ArchivedPracticeBank::assignments($subject)[$assignment]['questions'], 'answer');
     $this->post(route('practice.attempt.submit', $attempt), ['answers' => $answers])->assertRedirect();
     $this->get(route('practice.attempt.show', $attempt))->assertOk()->assertSee('4 of 4')
         ->assertSee('Your score and answer review are available here.');
@@ -352,9 +323,10 @@ test('the log transport never accepts a practice email request', function () {
     config(['practice.email_results' => true, 'mail.default' => 'log']);
     Mail::fake();
     $subject = 'history';
-    $assignment = array_key_first(PracticeCatalog::assignments($subject));
-    $this->post(route('practice.tests.start', [$subject, $assignment]), [
-        'delivery' => 'email', 'name' => 'Asha', 'email' => 'asha@example.test', 'adult_recipient' => 'yes',
+    $assignment = array_key_first(ArchivedPracticeBank::assignments($subject));
+    [$url] = publishPracticeFixture($subject, $assignment);
+    $this->post($url, [
+        'delivery' => 'email', 'version' => 2, 'name' => 'Asha', 'email' => 'asha@example.test', 'adult_recipient' => 'yes',
     ])->assertSessionHasErrors('email')->assertSessionMissing('practice.attempt');
     Mail::assertNothingSent();
 });

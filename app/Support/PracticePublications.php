@@ -2,6 +2,7 @@
 
 namespace App\Support;
 
+use Illuminate\Database\Connection;
 use Illuminate\Database\Query\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -13,11 +14,7 @@ class PracticePublications
 {
     public static function listing(): Builder
     {
-        $db = DB::connection('supabase_progress');
-        if ($db->getConfig('search_path') !== 'practice'
-            || ! in_array($db->getConfig('sslmode'), ['require', 'verify-ca', 'verify-full'], true)) {
-            throw new RuntimeException('Invalid practice database configuration.');
-        }
+        $db = self::connection();
 
         return $db->table('assignments as a')
             ->join('subjects as s', 's.id', '=', 'a.subject_id')
@@ -33,19 +30,31 @@ class PracticePublications
     }
 
     /** @return Collection<int, object> */
-    public function catalog(): Collection
+    public function options(): Collection
     {
-        if (blank(config('database.connections.supabase_progress.url'))) {
-            return collect();
+        return self::connection()->table('classes as c')->leftJoin('subjects as s', 's.class_id', '=', 'c.id')
+            ->orderBy('c.name')->orderBy('s.name')
+            ->get(['c.slug as class_slug', 'c.name as class_name', 's.slug as subject_slug', 's.name as subject_name'])
+            ->each(function (object $row): void {
+                $row->class_level = self::classLevel($row->class_slug);
+            });
+    }
+
+    public function forSelection(string $classSlug, string $subject, string $mode): Builder
+    {
+        return self::listing()->where('c.slug', $classSlug)->where('s.slug', $subject)
+            ->whereNull('a.chapter_id', not: $mode === 'chapter');
+    }
+
+    private static function connection(): Connection
+    {
+        $db = DB::connection('supabase_progress');
+        if ($db->getConfig('search_path') !== 'practice'
+            || ! in_array($db->getConfig('sslmode'), ['require', 'verify-ca', 'verify-full'], true)) {
+            throw new RuntimeException('Invalid practice database configuration.');
         }
 
-        try {
-            return self::listing()->get();
-        } catch (Throwable $exception) {
-            Log::warning('Published practice assignments unavailable.', ['type' => $exception::class]);
-
-            return collect();
-        }
+        return $db;
     }
 
     /** @return array{publication:int,version:int,classLevel:string,className:string,subject:string,subjectName:string,test:array<string,mixed>} */

@@ -1,10 +1,10 @@
 <?php
 
-use App\Support\PracticeCatalog;
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Mail;
+use Tests\Support\ArchivedPracticeBank;
+use Tests\Support\PracticeBiologySeeder;
 
 beforeEach(function () {
     setUpPracticeAdminDatabase();
@@ -60,7 +60,7 @@ test('Class 12 Biology drafts can start manually, be edited, and be emptied safe
 });
 
 test('imported Biology questions stay ordered after removing the middle and appending a new question', function () {
-    $paper = PracticeCatalog::assignments('biology')[PracticeCatalog::biologyChapterSlugs()[0].'-easy']['questions'];
+    $paper = ArchivedPracticeBank::assignments('biology')[ArchivedPracticeBank::biologyChapterSlugs()[0].'-easy']['questions'];
     $stream = tmpfile();
     fwrite($stream, "question,option_a,option_b,option_c,option_d,correct_option,solution,reasoning,topic,passage\n");
     foreach ($paper as $q) {

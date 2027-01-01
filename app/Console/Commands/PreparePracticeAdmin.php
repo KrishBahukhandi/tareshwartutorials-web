@@ -2,8 +2,6 @@
 
 namespace App\Console\Commands;
 
-use App\Support\PracticeCatalog;
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Console\Attributes\Description;
 use Illuminate\Console\Attributes\Signature;
 use Illuminate\Console\Command;
@@ -13,10 +11,10 @@ use RuntimeException;
 use Throwable;
 
 #[Signature('practice:prepare-admin')]
-#[Description('Prepare only the private practice schema and the Class 12 Biology pilot')]
+#[Description('Prepare only the private practice schema')]
 class PreparePracticeAdmin extends Command
 {
-    public function handle(PracticeBiologySeeder $biology): int
+    public function handle(): int
     {
         try {
             $db = DB::connection('supabase_progress');
@@ -26,7 +24,7 @@ class PreparePracticeAdmin extends Command
                 return self::FAILURE;
             }
 
-            $db->transaction(function () use ($db, $biology): void {
+            $db->transaction(function () use ($db): void {
                 $db->statement("SET LOCAL lock_timeout = '5s'");
                 $db->selectOne("SELECT pg_advisory_xact_lock(hashtext('tareshwar:practice:setup'))");
                 if ($db->scalar("SELECT to_regnamespace('practice') IS NOT NULL")
@@ -49,15 +47,7 @@ class PreparePracticeAdmin extends Command
                 }
 
                 $this->secureTables($db);
-                $biology->run();
                 $this->provisionOwner($db);
-                $chapterCount = $db->table('chapters')->join('subjects', 'subjects.id', '=', 'chapters.subject_id')
-                    ->join('classes', 'classes.id', '=', 'subjects.class_id')
-                    ->where('classes.slug', 'class-12')->where('subjects.slug', 'biology')
-                    ->whereIn('chapters.slug', PracticeCatalog::biologyChapterSlugs())->count();
-                if ($chapterCount !== 13) {
-                    throw new RuntimeException;
-                }
             });
         } catch (Throwable) {
             $this->error('Practice setup failed. No credentials or database details logged.');
@@ -65,7 +55,7 @@ class PreparePracticeAdmin extends Command
             return self::FAILURE;
         }
 
-        $this->info('Private practice schema verified. Class 12 Biology verified (13 chapters).');
+        $this->info('Private practice schema verified.');
 
         return self::SUCCESS;
     }

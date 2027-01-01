@@ -18,7 +18,7 @@ class PracticeResult extends Mailable
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: 'Your Class 12 practice result');
+        return new Envelope(subject: 'Your practice result');
     }
 
     public function content(): Content

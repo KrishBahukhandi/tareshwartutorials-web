@@ -3,7 +3,7 @@
 
 Hello {{ $studentName }},
 
-You scored **{{ $score }} of {{ $total }}** on **{{ $testTitle }}** in Class 12 {{ $practiceSubject }}.
+You scored **{{ $score }} of {{ $total }}** on **{{ $testTitle }}** in {{ $practiceSubject }}.
 
 <x-mail::button :url="route('practice.index')">
 Browse more practice tests

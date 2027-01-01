@@ -3,6 +3,7 @@
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Tests\Support\ArchivedPracticeBank;
 use Tests\TestCase;
 
 /*
@@ -84,4 +85,36 @@ function setUpPracticeAdminDatabase(): void
     foreach (glob(database_path('migrations/practice/*.php')) as $file) {
         (require $file)->up();
     }
+}
+
+/** @return array{string, array<string, mixed>} */
+function publishPracticeFixture(string $subject, string $slug): array
+{
+    $archive = ArchivedPracticeBank::assignments($subject)[$slug];
+    $db = DB::connection('supabase_progress');
+    $db->table('classes')->insertOrIgnore(['name' => 'Class 12', 'slug' => 'class-12']);
+    $class = $db->table('classes')->where('slug', 'class-12')->value('id');
+    $db->table('subjects')->insertOrIgnore(['class_id' => $class, 'slug' => $subject, 'name' => ArchivedPracticeBank::SUBJECTS[$subject]]);
+    $subjectId = $db->table('subjects')->where(['class_id' => $class, 'slug' => $subject])->value('id');
+    $chapter = null;
+    if ($archive['mode'] === 'chapter') {
+        $chapter = $db->table('chapters')->insertGetId([
+            'subject_id' => $subjectId, 'number' => 1 + $db->table('chapters')->where('subject_id', $subjectId)->max('number'),
+            'slug' => $slug.'-fixture', 'title' => $archive['section'] ?? $archive['title'],
+        ]);
+    }
+
+    $id = $db->table('assignments')->insertGetId([
+        'subject_id' => $subjectId, 'chapter_id' => $chapter, 'slug' => $slug, 'title' => $archive['title'],
+        'difficulty' => $archive['difficulty'] ?? 'easy', 'status' => 'published',
+    ]);
+    $db->table('assignment_versions')->insert([
+        'assignment_id' => $id, 'version' => 2, 'published_at' => now(),
+        'snapshot' => json_encode([
+            'title' => $archive['title'], 'mode' => $archive['mode'], 'difficulty' => $archive['difficulty'] ?? 'easy',
+            'question_count' => count($archive['questions']), 'questions' => $archive['questions'],
+        ], JSON_THROW_ON_ERROR),
+    ]);
+
+    return [route('practice.assignments.show', $id), $archive];
 }

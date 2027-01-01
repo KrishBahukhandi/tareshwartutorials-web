@@ -22,16 +22,19 @@ class PracticeAssignmentAdmin
     /** @return array<string, mixed> */
     public function page(): array
     {
-        $classes = $this->db->table('classes')->orderBy('name')->get(['id', 'name', 'slug']);
-        $subjects = $this->db->table('subjects')->orderBy('name')->get(['id', 'class_id', 'name', 'slug']);
-        $defaultClass = $classes->firstWhere('slug', 'class-12')?->id;
+        $catalog = $this->db->table('classes as c')->leftJoin('subjects as s', 's.class_id', '=', 'c.id')
+            ->leftJoin('chapters as ch', 'ch.subject_id', '=', 's.id')
+            ->orderBy('c.name')->orderBy('s.name')->orderBy('ch.number')
+            ->get(['c.id as class_id', 'c.name as class_name', 's.id as subject_id', 's.name as subject_name',
+                'ch.id as chapter_id', 'ch.number', 'ch.title']);
 
         return [
-            'classes' => $classes,
-            'subjects' => $subjects,
-            'chapters' => $this->db->table('chapters')->orderBy('number')->get(['id', 'subject_id', 'number', 'title']),
-            'defaultClass' => $defaultClass,
-            'defaultSubject' => $subjects->where('class_id', $defaultClass)->firstWhere('slug', 'biology')?->id,
+            'classes' => $catalog->unique('class_id')
+                ->map(fn (object $row): object => (object) ['id' => $row->class_id, 'name' => $row->class_name]),
+            'subjects' => $catalog->whereNotNull('subject_id')->unique('subject_id')
+                ->map(fn (object $row): object => (object) ['id' => $row->subject_id, 'class_id' => $row->class_id, 'name' => $row->subject_name]),
+            'chapters' => $catalog->whereNotNull('chapter_id')
+                ->map(fn (object $row): object => (object) ['id' => $row->chapter_id, 'subject_id' => $row->subject_id, 'number' => $row->number, 'title' => $row->title]),
             'levels' => PracticeCatalog::DIFFICULTIES,
             'maxRows' => PracticeAssignmentCsv::MAX_ROWS,
             'maxMb' => PracticeAssignmentCsv::MAX_KB / 1024,

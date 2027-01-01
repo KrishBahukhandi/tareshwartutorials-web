@@ -1,9 +1,8 @@
 <?php
 
-use App\Support\PracticeCatalog;
-use Database\Seeders\PracticeBiologySeeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Http;
+use Tests\Support\PracticeBiologySeeder;
 
 beforeEach(function () {
     setUpPracticeAdminDatabase();
@@ -62,22 +61,16 @@ test('signed assertions must match the application, identity and validity window
     'wrong algorithm' => [[], ['alg' => 'none']],
 ]);
 
-test('an active admin sees all 42 Biology sets without answer keys and can sign out', function () {
+test('an active admin lands on Manage catalog and can sign out', function () {
     $this->seed(PracticeBiologySeeder::class);
     $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
     $token = practiceAdminToken();
     $headers = ['Cf-Access-Jwt-Assertion' => $token];
-    $chapter = $this->get($this->origin, $headers)->assertOk()
+    $this->get($this->origin, $headers)->assertOk()
         ->assertHeaderContains('Cache-Control', 'no-store')->assertHeaderContains('X-Robots-Tag', 'noindex')
-        ->assertSee('Class 12 Biology')->assertSee('234')->assertSee('39')->assertDontSee($token)
-        ->assertSee('Sexual Reproduction in Flowering Plants')->assertSee('Biodiversity and its Conservation');
-    $full = $this->get($this->origin.'/?mode=full', $headers)->assertOk()->assertSee('39 Q');
-    foreach (PracticeCatalog::assignments('biology') as $slug => $test) {
-        if (isset($test['difficulty'])) {
-            ($test['mode'] === 'full' ? $full : $chapter)->assertSee(config('app.url').'/practice/tests/biology/'.$slug)
-                ->assertDontSee($test['questions'][0]['explanation']);
-        }
-    }
+        ->assertHeaderContains('Server-Timing', 'db;dur=')
+        ->assertSee('Add a class')->assertSee('Manage catalog')->assertSee('Assignments')->assertSee('Results')
+        ->assertDontSee('Biology overview')->assertDontSee($token);
     $this->get($this->origin)->assertNotFound();
     $this->get($this->origin, ['Cf-Access-Jwt-Assertion' => $token.'xx'])->assertNotFound();
     $this->post($this->origin.'/sign-out', [], $headers)->assertRedirect($this->origin.'/cdn-cgi/access/logout')
@@ -154,7 +147,7 @@ test('catalog mutations require admin access and cannot target a different paren
     $this->delete($root.'/'.$otherClass, [], $headers)->assertNotFound();
 });
 
-test('catalog rejects duplicate and invalid values and protects bundled Biology entries', function () {
+test('catalog rejects duplicate and invalid values and allows edits to pilot Biology chapters', function () {
     $this->seed(PracticeBiologySeeder::class);
     $this->practiceDb->table('admins')->insert(['email' => 'owner@example.test', 'active' => true]);
     $headers = ['Cf-Access-Jwt-Assertion' => practiceAdminToken()];
@@ -168,15 +161,14 @@ test('catalog rejects duplicate and invalid values and protects bundled Biology 
     $this->from($subjects)->post($subjects, ['label' => 'Biology'], $headers)->assertSessionHasErrors('label');
     $this->from($chapters)->post($chapters, ['number' => 1, 'label' => 'Duplicate number'], $headers)->assertSessionHasErrors('number');
     $this->from($chapters)->post($chapters, ['number' => 0, 'label' => 'Invalid number'], $headers)->assertSessionHasErrors('number');
-    $this->from($chapters)->patch($chapters.'/'.$chapter->id, ['number' => 15, 'label' => $chapter->title], $headers)->assertSessionHasErrors('number');
-    $this->from($chapters)->delete($chapters.'/'.$chapter->id, [], $headers)->assertSessionHasErrors('remove');
+    $this->from($chapters)->patch($chapters.'/'.$chapter->id, ['number' => 15, 'label' => $chapter->title], $headers)->assertRedirect($chapters);
+    $this->from($chapters)->delete($chapters.'/'.$chapter->id, [], $headers)->assertRedirect($chapters);
     $this->from($subjects)->delete($subjects.'/'.$biology->id, [], $headers)->assertSessionHasErrors('remove');
 
     $this->post($chapters, ['number' => 14, 'label' => 'Extra Revision'], $headers)->assertRedirect($chapters);
-    $this->seed(PracticeBiologySeeder::class);
-    expect($this->practiceDb->table('chapters')->count())->toBe(14);
+    expect($this->practiceDb->table('chapters')->count())->toBe(13);
     $this->get($chapters, $headers)->assertOk()->assertSee('Extra Revision');
-    $this->get($this->origin, $headers)->assertOk()->assertSee('39')->assertDontSee('Extra Revision');
+    $this->get($this->origin, $headers)->assertOk()->assertDontSee('Extra Revision');
 });
 
 test('deletion leaves nonempty classes subjects and chapters intact', function () {

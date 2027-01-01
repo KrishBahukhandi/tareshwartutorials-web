@@ -26,10 +26,18 @@ class PracticeCatalogAdmin
         $this->level = $request->route('catalogLevel');
         $classId = $request->route('classId');
         $subjectId = $request->route('subjectId');
-        $this->class = $classId ? $this->db->table('classes')->find($classId) : null;
-        abort_if($classId && ! $this->class, 404);
-        $this->subject = $subjectId ? $this->db->table('subjects')->where('class_id', $classId)->find($subjectId) : null;
-        abort_if($subjectId && ! $this->subject, 404);
+        if ($subjectId) {
+            $parent = $this->db->table('subjects as s')->join('classes as c', 's.class_id', '=', 'c.id')
+                ->where('s.id', $subjectId)->where('c.id', $classId)
+                ->first(['s.id', 's.name', 's.slug', 'c.name as class_name', 'c.slug as class_slug', 'c.id as class_id']) ?? abort(404);
+            $this->class = (object) ['id' => $parent->class_id, 'name' => $parent->class_name, 'slug' => $parent->class_slug];
+            $this->subject = (object) ['id' => $parent->id, 'name' => $parent->name, 'slug' => $parent->slug];
+
+            return;
+        }
+
+        $this->class = $classId ? ($this->db->table('classes')->find($classId) ?? abort(404)) : null;
+        $this->subject = null;
     }
 
     /** @return array<string, mixed> */
@@ -40,17 +48,12 @@ class PracticeCatalogAdmin
         $rows = $this->entries()->orderBy($this->level === 'chapters' ? 'number' : 'name')
             ->orderBy('id')->simplePaginate(25);
 
-        foreach ($rows as $row) {
-            $row->bundled = $this->isBundled($row);
-        }
-
         return [
             'level' => $this->level,
             'schoolClass' => $this->class,
             'subject' => $this->subject,
             'rows' => $rows,
             'edit' => $edit,
-            'fixedNumber' => $this->level === 'chapters' && $edit && $this->isBundled($edit),
             'remove' => $remove,
             'removeBlocked' => $remove ? $this->removalBlock($remove) : null,
             'parameters' => $this->parameters(),
@@ -74,9 +77,6 @@ class PracticeCatalogAdmin
             $values = [$field => $input['label'], 'updated_at' => now()];
             if ($this->level === 'chapters') {
                 $number = (int) $input['number'];
-                if ($entry && $this->isBundled($entry) && $number !== (int) $entry->number) {
-                    throw ValidationException::withMessages(['number' => 'The numbers of the existing Biology chapters are fixed.']);
-                }
                 if ((clone $other)->where('number', $number)->exists()) {
                     throw ValidationException::withMessages(['number' => 'This chapter number is already in use in this subject.']);
                 }
@@ -141,22 +141,8 @@ class PracticeCatalogAdmin
         return $this->entries()->find($id) ?? abort(404);
     }
 
-    private function isBundled(object $entry): bool
-    {
-        return match ($this->level) {
-            'classes' => $entry->slug === 'class-12',
-            'subjects' => $this->class->slug === 'class-12' && $entry->slug === 'biology',
-            'chapters' => $this->class->slug === 'class-12' && $this->subject->slug === 'biology'
-                && in_array($entry->slug, PracticeCatalog::biologyChapterSlugs(), true),
-        };
-    }
-
     private function removalBlock(object $entry): ?string
     {
-        if ($this->isBundled($entry)) {
-            return 'This entry belongs to the existing Biology catalogue and cannot be removed.';
-        }
-
         $references = match ($this->level) {
             'classes' => ['subjects' => 'class_id'],
             'subjects' => ['chapters' => 'subject_id', 'assignments' => 'subject_id'],
