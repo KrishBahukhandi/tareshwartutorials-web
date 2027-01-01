@@ -1,16 +1,16 @@
 @extends('layouts.public')
 
-@section('title', $test['title'].(isset($test['difficulty']) ? ' · '.ucfirst($test['difficulty']) : '').' | Class 12 '.$subjectName.' Practice')
+@section('title', $test['title'].(isset($test['difficulty']) ? ' · '.ucfirst($test['difficulty']) : '').' | '.($className ?? 'Class 12').' '.$subjectName.' Practice')
 @push('head')
     <meta name="robots" content="noindex">
 @endpush
 
 @section('content')
     <div class="page-heading max-w-[820px]">
-        <a class="text-link mb-4" href="{{ route('practice.index', ['subject' => $subject, 'mode' => $test['mode']]).(isset($test['chapter_slug']) ? '#'.$test['chapter_slug'] : '') }}">← Choose another test</a>
+        <a class="text-link mb-4" href="{{ route('practice.index', ['class' => $classLevel ?? null, 'subject' => $subject, 'mode' => $test['mode']]).(isset($test['chapter_slug']) ? '#'.$test['chapter_slug'] : '') }}">← Choose another test</a>
         <h1 lang="{{ $subject === 'hindi' && $test['mode'] === 'chapter' ? 'hi' : 'en' }}">{{ $test['title'] }}</h1>
         <div class="metadata">
-            <span>Class 12 {{ $subjectName }}</span>
+            <span>{{ $className ?? 'Class 12' }} {{ $subjectName }}</span>
             @if($test['mode'] === 'full')
                 <span>{{ isset($test['difficulty']) ? ucfirst($test['difficulty']).' · ' : '' }}Full syllabus</span>
             @else
@@ -25,8 +25,12 @@
         @endif
     </div>
 
-    <form method="post" action="{{ route('practice.tests.start', [$subject, $assignment]) }}" class="mb-12 grid max-w-[640px] gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6">
+    <form method="post" action="{{ isset($publication) ? route('practice.assignments.start', $publication) : route('practice.tests.start', [$subject, $assignment]) }}" class="mb-12 grid max-w-[640px] gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:p-6">
         @csrf
+        @isset($publication)
+            <input type="hidden" name="version" value="{{ $version }}">
+            @error('version')<p role="alert">{{ $message }}</p>@enderror
+        @endisset
         <h2>Test overview</h2>
         <dl class="grid grid-cols-2 gap-3">
             <div class="rounded-xl border border-(--line) bg-(--bg) p-4">

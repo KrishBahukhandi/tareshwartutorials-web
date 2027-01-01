@@ -1,12 +1,12 @@
 @extends('layouts.public')
 
-@section('title', 'Free Class 12 Practice Tests | Chapter and Full Syllabus')
-@section('description', 'Free Class 12 chapter quizzes and full-syllabus tests in '.implode(', ', $subjects).'. Get instant scores and explanations.')
+@section('title', 'Free '.$classes[$classLevel].' Practice Tests | Chapter and Full Syllabus')
+@section('description', 'Free '.$classes[$classLevel].' chapter quizzes and full-syllabus tests in '.implode(', ', $subjects).'. Get instant scores and explanations.')
 @section('canonical', route('practice.index'))
 
 @section('content')
     @php
-        $isBiology = $subject === 'biology';
+        $isBiology = $classLevel === '12' && $subject === 'biology';
         $isBiologyChapters = $isBiology && $mode === 'chapter';
     @endphp
     <div class="mt-8 max-w-[1040px] rounded-3xl bg-(--hero) px-5 py-8 sm:px-9 sm:py-10">
@@ -17,27 +17,29 @@
             <h1>Class 12 Biology full-syllabus tests</h1>
             <p class="mt-3 max-w-[590px]">Choose a free test at your level. After you submit, see your score for each chapter and where to practise next.</p>
         @else
-            <h1>Class 12 practice tests</h1>
+            <h1>{{ $classes[$classLevel] }} practice tests</h1>
             <p class="mt-3 max-w-[590px]">Choose a chapter or practise the full syllabus. Check your score and review the explanations after each test.</p>
         @endif
     </div>
 
+    @if(count($classes) > 1)
+        <nav class="mt-5 flex flex-wrap gap-2" aria-label="Practice classes">
+            @foreach($classes as $key => $label)
+                <a class="rounded-lg border border-(--line) px-4 py-2 font-semibold hover:underline aria-[current=page]:bg-(--hero)" href="{{ route('practice.index', ['class' => $key]) }}" @if((string) $key === $classLevel) aria-current="page" @endif>{{ $label }}</a>
+            @endforeach
+        </nav>
+    @endif
     @if($isBiology)
         <details class="mt-4 max-w-[1040px]">
             <summary class="cursor-pointer rounded-lg border border-(--line) bg-(--surface) px-4 py-3 font-semibold">{{ $isBiologyChapters ? 'Other subjects and full-syllabus tests' : 'Change subject or test type' }}</summary>
     @endif
-    <form action="{{ route('practice.index') }}" method="get" class="mt-5 grid max-w-[1040px] items-end gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:grid-cols-2 sm:p-6 lg:grid-cols-[minmax(95px,0.7fr)_minmax(130px,1fr)_minmax(256px,1.6fr)_auto]" aria-label="Filter practice tests">
-        <label for="practice-class" class="grid gap-2 font-semibold">
-            Class
-            <select id="practice-class" name="class" class="min-h-11 w-full rounded-lg border border-(--line) bg-(--bg) px-3 font-normal">
-                <option value="12">Class 12</option>
-            </select>
-        </label>
+    <form action="{{ route('practice.index') }}" method="get" class="mt-5 grid max-w-[1040px] items-end gap-4 rounded-2xl border border-(--line) bg-(--surface) p-4 sm:grid-cols-2 sm:p-6 lg:grid-cols-[minmax(160px,1fr)_minmax(256px,1.6fr)_auto]" aria-label="Filter practice tests">
+        <input type="hidden" name="class" value="{{ $classLevel }}">
         <label for="practice-subject" class="grid gap-2 font-semibold">
             Subject
             <select id="practice-subject" name="subject" class="min-h-11 w-full rounded-lg border border-(--line) bg-(--bg) px-3 font-normal">
                 @foreach($subjects as $key => $label)
-                    <option value="{{ $key }}" @selected($subject === $key)>{{ $label }}</option>
+                    <option value="{{ $key }}" @selected($subject === (string) $key)>{{ $label }}</option>
                 @endforeach
             </select>
         </label>
@@ -58,7 +60,31 @@
         </details>
     @endif
 
-    @if($isBiologyChapters)
+    @if($published->isNotEmpty())
+        <section class="home-section max-w-[1040px]" aria-labelledby="published-assignments">
+            <h2 id="published-assignments">New {{ $subjects[$subject] }} assignments</h2>
+            <div class="mt-4 grid gap-3 sm:grid-cols-2">
+                @foreach($published as $item)
+                    <a class="subject-card" href="{{ route('practice.assignments.show', $item->id) }}">
+                        <span class="min-w-0 grow wrap-anywhere">
+                            <strong>{{ $item->title }}</strong>
+                            <span class="muted mt-1 block text-sm">{{ $item->chapter !== null ? 'Ch. '.$item->number.' · '.$item->chapter : 'Full syllabus' }}</span>
+                            <span class="metadata"><span>{{ ucfirst($item->difficulty) }}</span><span>{{ $item->question_count }} {{ Str::plural('question', (int) $item->question_count) }}</span></span>
+                        </span>
+                        <x-icon name="arrow"/>
+                    </a>
+                @endforeach
+            </div>
+        </section>
+    @endif
+
+    @if(! $assignments)
+        @if($published->isEmpty())
+            <p class="mt-8">No {{ $mode === 'full' ? 'full-syllabus' : 'chapter' }} tests here yet.
+                <a class="text-link" href="{{ route('practice.index', ['class' => $classLevel, 'subject' => $subject, 'mode' => $mode === 'full' ? 'chapter' : 'full']) }}">See {{ $mode === 'full' ? 'chapter' : 'full-syllabus' }} tests <x-icon name="arrow"/></a>
+            </p>
+        @endif
+    @elseif($isBiologyChapters)
         <x-biology-assignments :chapters="$assignments"/>
     @else
         <section class="home-section" aria-labelledby="practice-assignments">

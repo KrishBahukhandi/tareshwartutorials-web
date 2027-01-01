@@ -7,14 +7,12 @@ use App\Support\PracticeCatalog;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
-use Illuminate\Support\Facades\URL;
 use Illuminate\View\View;
 
 class PracticeDashboardController extends Controller
 {
     public function index(Request $request): View
     {
-        URL::useAssetOrigin('https://'.config('practice.admin_host'));
         $chapters = DB::connection('supabase_progress')->table('chapters')
             ->join('subjects', 'subjects.id', '=', 'chapters.subject_id')
             ->join('classes', 'classes.id', '=', 'subjects.class_id')

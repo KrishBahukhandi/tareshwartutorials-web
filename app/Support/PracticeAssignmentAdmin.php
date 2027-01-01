@@ -35,6 +35,7 @@ class PracticeAssignmentAdmin
             'levels' => PracticeCatalog::DIFFICULTIES,
             'maxRows' => PracticeAssignmentCsv::MAX_ROWS,
             'maxMb' => PracticeAssignmentCsv::MAX_KB / 1024,
+            'published' => PracticePublications::listing()->simplePaginate(10, pageName: 'published'),
             'drafts' => $this->drafts()->selectSub($this->db->table('assignment_questions')
                 ->whereColumn('assignment_version_id', 'v.id')->selectRaw('count(*)'), 'question_count')
                 ->orderByDesc('a.id')->simplePaginate(10),
@@ -54,7 +55,9 @@ class PracticeAssignmentAdmin
 
     public function draft(int $id): object
     {
-        return $this->drafts()->where('a.id', $id)->first() ?? abort(404);
+        return $this->drafts()->where('a.id', $id)
+            ->selectSub($this->db->table('assignment_versions')->whereColumn('assignment_id', 'a.id')
+                ->selectRaw('max(version)'), 'latest_version')->first() ?? abort(404);
     }
 
     /** @return array<string, mixed> */
@@ -66,16 +69,66 @@ class PracticeAssignmentAdmin
             ->join('chapters as ch', 'ch.id', '=', 'q.chapter_id')
             ->where('aq.assignment_version_id', $draft->version_id)
             ->when($questionId !== null, fn (Builder $query) => $query->where('q.id', $questionId))
-            ->orderBy('aq.position')->get(['q.*', 'aq.position', 'ch.number', 'ch.title as chapter']);
+            ->orderBy('aq.position')->get(['q.*', 'aq.position', 'ch.number', 'ch.title as chapter', 'ch.subject_id']);
         abort_if($questionId !== null && $questions->isEmpty(), 404);
         $options = $this->db->table('question_options')->whereIn('question_id', $questions->pluck('id'))
             ->orderBy('label')->get(['question_id', 'label', 'content'])->groupBy('question_id');
 
         foreach ($questions as $question) {
-            $question->revision = hash('sha256', serialize([$question, $options[$question->id]->all()]));
+            $question->revision = hash('sha256', serialize([$question, $options->get($question->id, collect())->all()]));
         }
 
-        return compact('draft', 'questions', 'options');
+        $revision = hash('sha256', serialize([$draft, $questions->pluck('revision')->all()]));
+
+        return compact('draft', 'questions', 'options', 'revision');
+    }
+
+    public function publish(int $id, string $revision, int $admin): void
+    {
+        $this->db->transaction(function () use ($id, $revision, $admin): void {
+            $this->lockCatalog();
+            $data = $this->detail($id);
+            if ($data['questions']->isEmpty()) {
+                throw ValidationException::withMessages(['publish' => 'Add at least one question before publishing.']);
+            }
+            if ($data['revision'] !== $revision) {
+                throw ValidationException::withMessages(['publish' => 'This draft changed. Review the updated questions before publishing.']);
+            }
+
+            $version = $data['draft']->latest_version + 1;
+            $this->db->table('assignment_versions')->insert([
+                'assignment_id' => $id, 'version' => $version,
+                'snapshot' => json_encode(PracticeSnapshot::fromDraft($data), JSON_THROW_ON_ERROR),
+                'published_at' => now(), 'created_at' => now(), 'updated_at' => now(),
+            ]);
+            $this->setStatus($id, 'published', $version, $admin);
+        });
+    }
+
+    public function unpublish(int $id, int $version, int $admin): void
+    {
+        $this->db->transaction(function () use ($id, $version, $admin): void {
+            $this->lockCatalog();
+            $current = PracticePublications::listing()->where('a.id', $id)->first() ?? abort(404);
+            if ((int) $current->version !== $version) {
+                throw ValidationException::withMessages(['unpublish' => 'The published version changed. Check the latest version and try again.']);
+            }
+            $this->setStatus($id, 'draft', $version, $admin);
+        });
+    }
+
+    private function lockCatalog(): void
+    {
+        if ($this->db->getDriverName() === 'pgsql') {
+            $this->db->selectOne("SELECT pg_advisory_xact_lock(hashtext('tareshwar:practice:setup'))");
+        }
+    }
+
+    private function setStatus(int $id, string $status, int $version, int $admin): void
+    {
+        $this->db->table('assignments')->where('id', $id)->update(['status' => $status, 'updated_at' => now()]);
+        $action = $status === 'published' ? 'published' : 'unpublished';
+        $this->db->table('activity_logs')->insert(['admin_id' => $admin, 'action' => "assignment.{$id}.{$action}:{$version}"]);
     }
 
     /** @param array{class_id:int|string, subject_id:int|string, scope:string, chapter_id?:int|string|null, difficulty:string, title:string, source?:string, csv?:UploadedFile} $input */
@@ -84,9 +137,7 @@ class PracticeAssignmentAdmin
         $rows = ($input['source'] ?? 'csv') === 'manual' ? [] : $this->csv->read($input['csv'], $input['scope']);
 
         return $this->db->transaction(function () use ($input, $admin, $rows): int {
-            if ($this->db->getDriverName() === 'pgsql') {
-                $this->db->selectOne("SELECT pg_advisory_xact_lock(hashtext('tareshwar:practice:setup'))");
-            }
+            $this->lockCatalog();
             $subject = (int) $input['subject_id'];
             if (! $this->db->table('subjects')->where('class_id', $input['class_id'])->where('id', $subject)->exists()) {
                 throw ValidationException::withMessages(['subject_id' => 'Select a subject in this class.']);

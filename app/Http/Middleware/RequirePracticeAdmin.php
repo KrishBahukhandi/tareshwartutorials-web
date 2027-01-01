@@ -6,6 +6,7 @@ use App\Support\PracticeAdminAccess;
 use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\URL;
 use Symfony\Component\HttpFoundation\Response;
 use Throwable;
 
@@ -26,7 +27,12 @@ class RequirePracticeAdmin
         abort_unless($admin, 404);
 
         $request->attributes->set('practice_admin', $admin);
-        $response = $next($request);
+        URL::useAssetOrigin('https://'.config('practice.admin_host'));
+        try {
+            $response = $next($request);
+        } finally {
+            URL::useAssetOrigin(config('app.asset_url'));
+        }
         $response->headers->set('Cache-Control', 'private, no-store');
         $response->headers->set('X-Robots-Tag', 'noindex, nofollow');
         $response->headers->set('Referrer-Policy', 'no-referrer');

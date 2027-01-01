@@ -12,11 +12,14 @@
     @endphp
     <div class="flex flex-wrap items-center justify-between gap-3">
         <h1>New assignment</h1>
-        <a href="#drafts" class="flex items-center gap-2 text-sm font-semibold text-violet-800 hover:underline">View drafts <x-icon name="arrow"/></a>
+        <div class="flex flex-wrap items-center gap-5">
+            <a href="#published" class="text-sm font-semibold text-emerald-800 hover:underline">Published</a>
+            <a href="#drafts" class="flex items-center gap-2 text-sm font-semibold text-violet-800 hover:underline">View drafts <x-icon name="arrow"/></a>
+        </div>
     </div>
     <p class="mt-2 text-slate-600">Create a private draft for review. Students won’t see it.</p>
 
-    @if($errors->any())
+    @if($errors->any() && ! $errors->has('unpublish'))
         <div role="alert" class="mt-5 rounded-xl border border-rose-200 bg-rose-50 px-5 py-4 text-sm text-rose-900">
             <p class="font-bold">Draft wasn’t saved. Fix the issues below and try again.</p>
             <ul class="mt-2 list-inside list-disc">@foreach($errors->all() as $message)<li>{{ $message }}</li>@endforeach</ul>
@@ -111,6 +114,48 @@
             <button type="submit" class="mt-auto flex items-center justify-center gap-2 rounded-lg bg-violet-700 px-4 py-3 font-bold text-white hover:bg-violet-800 disabled:opacity-60"><span data-button-label>{{ $manual ? 'Create draft and add question' : 'Save draft' }}</span> <x-icon name="arrow"/></button>
         </section>
     </form>
+
+    <section id="published" class="mt-9 scroll-mt-6">
+        <h2>Published assignments</h2>
+        @if(session('publication_status'))
+            <p role="status" class="mt-4 rounded-lg bg-emerald-50 p-4 text-sm text-emerald-900">{{ session('publication_status') }}</p>
+        @endif
+        @error('unpublish')<p role="alert" class="mt-4 rounded-lg bg-rose-50 p-4 text-sm text-rose-900">{{ $message }}</p>@enderror
+        <div class="mt-4 divide-y divide-slate-100 rounded-2xl border border-slate-200 bg-white text-sm shadow-xs">
+            @forelse($published as $item)
+                @php($link = rtrim(config('app.url'), '/').route('practice.assignments.show', $item->id, false))
+                <article class="flex flex-wrap items-start justify-between gap-4 px-5 py-5">
+                    <div class="min-w-0 grow basis-80 wrap-anywhere">
+                        <h3 class="text-base">{{ $item->title }}</h3>
+                        <p class="mt-1 text-slate-600">{{ $item->school_class }} · {{ $item->subject }} · {{ $item->chapter ? 'Ch. '.$item->number.' '.$item->chapter : 'Full syllabus' }}</p>
+                        <p class="mt-1 text-slate-600">{{ ucfirst($item->difficulty) }} · {{ $item->question_count }} {{ Str::plural('question', (int) $item->question_count) }}</p>
+                        <div class="mt-3 flex flex-wrap items-center gap-3">
+                            <a class="font-semibold text-violet-800 hover:underline" href="{{ $link }}" target="_blank" rel="noopener noreferrer">Open student link ↗</a>
+                            <button type="button" class="rounded-lg bg-violet-50 px-3 py-2 font-semibold text-violet-800 hover:bg-violet-100" data-copy-link="{{ $link }}" aria-live="polite">Copy link</button>
+                        </div>
+                        <p class="mt-2 text-xs text-slate-600 select-all">{{ $link }}</p>
+                    </div>
+                    <details class="max-w-64">
+                        <summary class="cursor-pointer py-2 font-semibold text-rose-700 hover:underline">Unpublish</summary>
+                        <form method="POST" action="{{ route('practice-admin.assignments.unpublish', $item->id, false) }}" class="rounded-xl bg-rose-50 p-3">
+                            @csrf
+                            <input type="hidden" name="version" value="{{ $item->version }}">
+                            <p>Hide this test and pause its link? Students who already started can finish. Publishing again restores the same link.</p>
+                            <button class="mt-3 rounded-lg bg-rose-700 px-3 py-2 font-semibold text-white hover:bg-rose-800">Confirm unpublish</button>
+                        </form>
+                    </details>
+                </article>
+            @empty
+                <p class="p-5 text-slate-600">Open a saved draft to review and publish it here.</p>
+            @endforelse
+        </div>
+        @if($published->hasPages())
+            <nav class="mt-4 flex gap-5 text-sm font-semibold text-violet-800" aria-label="Published pages">
+                @unless($published->onFirstPage())<a href="{{ $index }}?published={{ $published->currentPage() - 1 }}#published">Previous</a>@endunless
+                @if($published->hasMorePages())<a href="{{ $index }}?published={{ $published->currentPage() + 1 }}#published">Next</a>@endif
+            </nav>
+        @endif
+    </section>
 
     <section id="drafts" class="mt-9 scroll-mt-6">
         <h2>Saved drafts</h2>

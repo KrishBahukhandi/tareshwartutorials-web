@@ -42,3 +42,15 @@ window.addEventListener('pageshow', () => {
     refresh();
 });
 refresh();
+
+for (const button of document.querySelectorAll('[data-copy-link]')) {
+    button.addEventListener('click', async () => {
+        try {
+            await navigator.clipboard.writeText(button.dataset.copyLink);
+            button.textContent = 'Link copied';
+        } catch {
+            button.textContent = 'Select the link below to copy';
+        }
+        setTimeout(() => { button.textContent = 'Copy link'; }, 3000);
+    });
+}

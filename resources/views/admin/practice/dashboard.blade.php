@@ -75,6 +75,6 @@
                     @endforeach
                 </ol>
             </div>
-            <p class="mt-4 text-sm text-slate-500">Chapter list from Supabase · Read-only view of current student assignments. Full tests reuse chapter questions.</p>
+            <p class="mt-4 text-sm text-slate-500">These counts cover the original Biology question bank. <a href="{{ route('practice-admin.assignments.index', absolute: false) }}#published" class="font-semibold text-violet-800 hover:underline">View published assignments</a></p>
         </section>
 @endsection

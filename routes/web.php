@@ -35,6 +35,8 @@ Route::domain(config('practice.admin_host'))->name('practice-admin.')
         });
 
         Route::prefix('assignments/{assignment}')->whereNumber(['assignment', 'question'])->name('assignments.')->group(function () {
+            Route::post('/publish', [PracticeAssignmentController::class, 'publish'])->name('publish');
+            Route::post('/unpublish', [PracticeAssignmentController::class, 'unpublish'])->name('unpublish');
             Route::get('/preview', [PracticePreviewController::class, 'show'])->name('preview');
             Route::post('/preview', [PracticePreviewController::class, 'grade'])->name('grade');
 
@@ -98,6 +100,8 @@ Route::withoutMiddleware([StartSession::class, ShareErrorsFromSession::class, Pr
     });
 
 Route::prefix('practice')->name('practice.')->controller(PracticeController::class)->group(function () {
+    Route::get('assignments/{assignment}', 'published')->whereNumber('assignment')->name('assignments.show')->block();
+    Route::post('assignments/{assignment}', 'startPublished')->whereNumber('assignment')->name('assignments.start')->middleware('throttle:15,1')->block();
     Route::get('tests/{subject}/{assignment}', 'test')->name('tests.show')->block();
     Route::post('tests/{subject}/{assignment}', 'start')->name('tests.start')->middleware('throttle:15,1')->block();
     Route::get('attempts/{attempt}', 'show')->whereUuid('attempt')->name('attempt.show')->block();

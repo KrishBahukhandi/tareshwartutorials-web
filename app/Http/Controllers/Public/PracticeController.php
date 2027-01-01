@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\StartPracticeRequest;
 use App\Mail\PracticeResult;
 use App\Support\PracticeCatalog;
+use App\Support\PracticePublications;
 use App\Support\PracticeScore;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -16,31 +17,57 @@ use Illuminate\Support\Facades\Mail;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
-use Illuminate\View\View;
 use Throwable;
 
 class PracticeController extends Controller
 {
-    public function index(Request $request): View
+    public function index(Request $request, PracticePublications $publications): Response
     {
         $classLevel = $request->query('class', '12');
-        $subject = $request->query('subject', 'biology');
         $mode = $request->query('mode', 'chapter');
+        abort_unless(is_string($classLevel) && in_array($mode, ['chapter', 'full'], true), 404);
 
-        abort_unless($classLevel === '12' && is_string($subject) && in_array($mode, ['chapter', 'full'], true), 404);
+        $catalog = $publications->catalog();
+        $classes = ['12' => 'Class 12'];
+        foreach ($catalog as $entry) {
+            $classes[PracticePublications::classLevel($entry->class_slug)] = $entry->school_class;
+        }
+        abort_unless(isset($classes[$classLevel]), 404);
+        $forClass = $catalog->filter(fn (object $row): bool => PracticePublications::classLevel($row->class_slug) === $classLevel);
+        $bundled = $classLevel === '12' ? PracticeCatalog::SUBJECTS : [];
+        $subjects = $bundled + $forClass->pluck('subject', 'subject_slug')->all();
+        $subject = $request->query('subject', $classLevel === '12' ? 'biology' : (string) array_key_first($subjects));
+        abort_unless(is_string($subject) && isset($subjects[$subject]), 404);
 
         $showDifficultyLevels = $subject === 'biology' && $mode === 'full';
-        $assignments = array_filter(
+        $assignments = ! isset($bundled[$subject]) ? [] : array_filter(
             PracticeCatalog::assignments($subject),
             fn (array $test): bool => $test['mode'] === $mode && isset($test['difficulty']) === $showDifficultyLevels,
         );
+        $published = $forClass->whereStrict('subject_slug', $subject)
+            ->filter(fn (object $row): bool => ($row->chapter === null) === ($mode === 'full'));
 
-        return view('public.practice.index', [
-            'subjects' => PracticeCatalog::SUBJECTS,
-            'subject' => $subject,
-            'mode' => $mode,
-            'assignments' => $assignments,
-        ]);
+        return response()->view('public.practice.index', compact(
+            'classes', 'classLevel', 'subjects', 'subject', 'mode', 'assignments', 'published',
+        ))->header('Cache-Control', 'private, no-store');
+    }
+
+    public function published(PracticePublications $publications, int $assignment): Response
+    {
+        $state = $publications->find($assignment);
+
+        return response()->view('public.practice.start', $state + ['emailAvailable' => $this->emailAvailable()])
+            ->header('Cache-Control', 'private, no-store');
+    }
+
+    public function startPublished(StartPracticeRequest $request, PracticePublications $publications, int $assignment): RedirectResponse
+    {
+        $state = $publications->find($assignment);
+        if ($request->integer('version') !== $state['version']) {
+            return to_route('practice.assignments.show', $assignment)->withErrors(['version' => 'This assignment has changed. Review it before starting.']);
+        }
+
+        return $this->begin($request, $state);
     }
 
     public function test(string $subject, string $assignment): Response
@@ -59,6 +86,16 @@ class PracticeController extends Controller
     public function start(StartPracticeRequest $request, string $subject, string $assignment): RedirectResponse
     {
         $test = PracticeCatalog::assignments($subject)[$assignment] ?? abort(404);
+
+        return $this->begin($request, [
+            'subject' => $subject, 'subjectName' => PracticeCatalog::SUBJECTS[$subject],
+            'assignment' => $assignment, 'test' => $test,
+        ]);
+    }
+
+    /** @param array<string, mixed> $state */
+    private function begin(StartPracticeRequest $request, array $state): RedirectResponse
+    {
         $data = $request->validated();
         $contact = null;
 
@@ -72,10 +109,7 @@ class PracticeController extends Controller
 
         $attempt = [
             'id' => (string) Str::uuid(),
-            'subject' => $subject,
-            'subjectName' => PracticeCatalog::SUBJECTS[$subject],
-            'assignment' => $assignment,
-            'test' => $test,
+            ...$state,
             'contact' => $contact,
         ];
         $request->session()->put('practice.attempt', $attempt);

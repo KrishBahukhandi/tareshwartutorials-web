@@ -7,7 +7,6 @@ use App\Http\Requests\Admin\SavePracticeQuestionRequest;
 use App\Support\PracticeQuestionAdmin;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\URL;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
 
@@ -15,8 +14,6 @@ class PracticeQuestionController extends Controller
 {
     public function form(Request $request, PracticeQuestionAdmin $questions, int $assignment, ?int $question = null): View
     {
-        URL::useAssetOrigin('https://'.config('practice.admin_host'));
-
         return view('admin.practice.question', $questions->form($assignment, $question) + [
             'email' => $request->attributes->get('practice_admin')->email,
         ]);

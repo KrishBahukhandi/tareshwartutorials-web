@@ -1,6 +1,6 @@
 @extends(isset($preview) ? 'admin.practice.layout' : 'layouts.public')
 
-@section('title', isset($preview) ? 'Preview result' : 'Your Class 12 practice result')
+@section('title', isset($preview) ? 'Preview result' : 'Your '.($attempt['className'] ?? 'Class 12').' practice result')
 @push('head')
     <meta name="robots" content="noindex">
 @endpush
@@ -25,9 +25,12 @@
             <p class="mt-4" role="status">Email delivery wasn’t confirmed. Your score and answer review are available here.</p>
         @endif
         <div class="mt-5 flex flex-wrap gap-3">
-            @isset($preview)
+            @if(isset($preview))
                 <a class="button" href="{{ route('practice-admin.assignments.preview', $preview->id, false) }}">Try again</a>
                 <a class="button secondary" href="{{ route('practice-admin.assignments.show', $preview->id, false) }}">Return to draft</a>
+            @elseif(isset($attempt['publication']))
+                <a class="button" href="{{ route('practice.assignments.show', $attempt['publication']) }}">Try this test again</a>
+                <a class="button secondary" href="{{ route('practice.index', ['class' => $attempt['classLevel'], 'subject' => $attempt['subject'], 'mode' => $attempt['test']['mode']]) }}">Choose another test <x-icon name="arrow"/></a>
             @else
                 @if(isset($attempt['test']['next_assignment']))
                     <a class="button" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['test']['next_assignment']]) }}">Try {{ ucfirst(\App\Support\PracticeCatalog::DIFFICULTIES[$attempt['test']['difficulty']]['next']) }} next <x-icon name="arrow"/></a>
@@ -36,7 +39,7 @@
                     <a class="button @if(isset($attempt['test']['next_assignment'])) secondary @endif" href="{{ route('practice.tests.show', [$attempt['subject'], $attempt['assignment']]) }}">Try this test again</a>
                 @endisset
                 <a class="button secondary" href="{{ route('practice.index', ['subject' => $attempt['subject'], 'mode' => isset($attempt['test']['chapter_count']) ? 'full' : null]).(isset($attempt['test']['chapter_slug']) ? '#'.$attempt['test']['chapter_slug'] : '') }}">Choose another test <x-icon name="arrow"/></a>
-            @endisset
+            @endif
         </div>
         @if(isset($attempt['test']['difficulty'], $attempt['test']['note_id']))
             <a class="text-link mt-4" href="{{ route('notes.show', $attempt['test']['note_id']) }}">Review the study notes <x-icon name="arrow"/></a>
@@ -49,13 +52,13 @@
             <ul class="mt-3 divide-y divide-(--line)">
                 @foreach($attempt['chapterScores'] as $slug => $chapterScore)
                     <li class="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-3 py-2">
-                        @isset($preview)
+                        @if(isset($preview) || isset($attempt['publication']))
                             <span class="text-sm">{{ $chapterScore['title'] }}</span>
                         @else
                             <a class="text-link min-w-0 text-sm" href="{{ route('practice.tests.show', [$attempt['subject'], $slug.'-'.$attempt['test']['difficulty']]) }}">
                                 <span class="sr-only">Practise </span>{{ $chapterScore['title'] }}
                             </a>
-                        @endisset
+                        @endif
                         <span class="font-semibold">{{ $chapterScore['score'] }} of {{ $chapterScore['total'] }}</span>
                     </li>
                 @endforeach

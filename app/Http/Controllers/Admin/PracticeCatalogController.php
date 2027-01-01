@@ -7,15 +7,12 @@ use App\Http\Requests\Admin\SavePracticeCatalogEntryRequest;
 use App\Support\PracticeCatalogAdmin;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\URL;
 use Illuminate\View\View;
 
 class PracticeCatalogController extends Controller
 {
     public function index(PracticeCatalogAdmin $catalog): View
     {
-        URL::useAssetOrigin('https://'.config('practice.admin_host'));
-
         return view('admin.practice.catalog', $catalog->page());
     }
 
